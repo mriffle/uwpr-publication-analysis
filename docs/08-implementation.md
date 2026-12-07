@@ -719,9 +719,11 @@ its R1 evidence moved with it".
 - `uwpr-pubs validate store` reports no error. `gh-pages` (998e70d) holds the committed export
   byte for byte, and the public site served run `2026-12-07T22-06-live` with 343 works.
 
-**Left open.** W-000787 and W-000936 look like one paper published twice by OMICS, under two
-titles and two DOIs. Both are now on the site. If they are one, a merge override on the two work
-IDs joins them (RUNBOOK §5); nothing in any source links them.
+**The two are one paper, joined by override** (the maintainer, 2026-12-07). W-000787 and W-000936
+are one paper published twice by OMICS, under two titles and two DOIs, and each carries only the
+resource code as funding. Nothing in any source links them, and the automatic rules join records
+that share an identifier, or a preprint and its article, never two articles. `overrides.yaml` has
+a merge on `[W-000787, W-000936]`: W-000787 survives and W-000936 becomes its alias.
 
 ## 4. Decisions taken during implementation
 

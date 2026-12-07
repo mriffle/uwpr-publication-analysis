@@ -16,6 +16,21 @@
   by: mriffle
   date: 2026-09-20
 
+# One paper published twice by OMICS in 2012, which the run of 2026-12-07 stored as two works
+# (docs/08 §3.9). The automatic rules join records that share an identifier, or a preprint and
+# its article; these are two articles with nothing shared.
+- target: [W-000787, W-000936]
+  action: merge
+  reason: >-
+    The same paper under two titles and two DOIs: 10.4172/scientificreports.149 ("Development of
+    a Novel LC/MS/MS Extraction Assay for Galanthamine in Guinea Pig Plasma and its Application
+    to Nerve Agent Countermeasures") and 10.4172/2155-9872.1000144 ("An Extraction Assay Analysis
+    for Galanthamine…", J Anal Bioanal Techniques 3:144, the one UWPR's list names). Same first
+    author, publisher and year, and both carry UWPR95794. Neither is a preprint and no source
+    links them, so no rule can. Confirmed by the maintainer on reading both.
+  by: mriffle
+  date: 2026-12-07
+
 # Reviewed 2026-09-20, against the works the rules found off the official list (docs/08 §3.3).
 # 33 of the 35 were confirmed. This one is the only drop that no rule can express: the
 # acknowledgement reads "for their excellent technical assistance", which is word for word what

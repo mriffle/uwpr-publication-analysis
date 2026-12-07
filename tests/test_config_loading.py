@@ -105,7 +105,12 @@ def test_missing_config_is_reported(tmp_path: Path) -> None:
 
 def test_the_projects_overrides_load() -> None:
     config = load_config(overrides_path=ROOT / "overrides.yaml")
-    assert [override["action"] for override in config.overrides] == ["merge", "exclude", *["grant"] * 24]
+    assert [override["action"] for override in config.overrides] == [
+        "merge",
+        "merge",
+        "exclude",
+        *["grant"] * 24,
+    ]
     grants = [override for override in config.overrides if override["action"] == "grant"]
     assert all(isinstance(override["raw"], str) for override in grants)  # "094352", "178013_1" stay strings
     assert "S10OD032290" not in {override["raw"] for override in grants}  # docs/09 §16 item 1
