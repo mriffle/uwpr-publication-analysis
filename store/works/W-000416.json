@@ -152,7 +152,7 @@
           ],
           "corresponding": false,
           "name": "Martin K. Jones",
-          "openalex": null,
+          "openalex": "A5106071313",
           "orcid": "0009-0000-0443-9086",
           "staff": null
         },
@@ -281,5 +281,5 @@
     "included": true,
     "since": "2026-09-20"
   },
-  "updated": "2026-11-21"
+  "updated": "2026-12-07"
 }

@@ -208,9 +208,9 @@
             }
           ],
           "corresponding": false,
-          "name": "T. Brown",
-          "openalex": null,
-          "orcid": null,
+          "name": "Tanya Brown",
+          "openalex": "A5001324670",
+          "orcid": "0000-0003-0103-7510",
           "staff": null
         },
         {
@@ -238,9 +238,9 @@
             }
           ],
           "corresponding": false,
-          "name": "C H Backstrom",
-          "openalex": "A5104428398",
-          "orcid": null,
+          "name": "Callum Hoyt Backstrom",
+          "openalex": "A5032519822",
+          "orcid": "0000-0002-5058-8207",
           "staff": null
         },
         {
@@ -268,9 +268,9 @@
             }
           ],
           "corresponding": false,
-          "name": "J. Dilworth",
-          "openalex": null,
-          "orcid": null,
+          "name": "Jenna Dilworth",
+          "openalex": "A5013990921",
+          "orcid": "0000-0001-5217-0851",
           "staff": null
         },
         {
@@ -619,5 +619,5 @@
     "included": true,
     "since": "2026-09-20"
   },
-  "updated": "2026-11-21"
+  "updated": "2026-12-07"
 }

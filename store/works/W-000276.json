@@ -43,16 +43,16 @@
         {
           "affiliations": [
             {
-              "country": null,
-              "name": null,
+              "country": "CL",
+              "name": "Universidad de Chile",
               "raw": "Facultad de Ciencias Químicas y Farmacéuticas, Universidad de Chile, Centro Avanzado para Estudios en Enfermedades Crónicas (ACCDIS), Santiago, Chile",
-              "ror": null
+              "ror": "047gc3g35"
             },
             {
-              "country": null,
-              "name": null,
+              "country": "CL",
+              "name": "Universidad de Chile",
               "raw": "Laboratorio de Comunicaciones Celulares, Centro de Estudios en Ejercicio, Metabolismo y Cáncer (CEMC), Programa de Biología Celular y Molecular, Facultad de Medicina, Universidad de Chile, Santiago, Chile",
-              "ror": null
+              "ror": "047gc3g35"
             }
           ],
           "corresponding": false,
@@ -64,16 +64,16 @@
         {
           "affiliations": [
             {
-              "country": null,
-              "name": null,
+              "country": "CL",
+              "name": "Universidad de Chile",
               "raw": "Facultad de Ciencias Químicas y Farmacéuticas, Universidad de Chile, Centro Avanzado para Estudios en Enfermedades Crónicas (ACCDIS), Santiago, Chile",
-              "ror": null
+              "ror": "047gc3g35"
             },
             {
-              "country": null,
-              "name": null,
+              "country": "CL",
+              "name": "Universidad de Chile",
               "raw": "Laboratorio de Comunicaciones Celulares, Centro de Estudios en Ejercicio, Metabolismo y Cáncer (CEMC), Programa de Biología Celular y Molecular, Facultad de Medicina, Universidad de Chile, Santiago, Chile",
-              "ror": null
+              "ror": "047gc3g35"
             }
           ],
           "corresponding": false,
@@ -115,10 +115,10 @@
         {
           "affiliations": [
             {
-              "country": null,
-              "name": null,
+              "country": "CL",
+              "name": "Universidad de Chile",
               "raw": "Facultad de Ciencias Químicas y Farmacéuticas, Universidad de Chile, Centro Avanzado para Estudios en Enfermedades Crónicas (ACCDIS), Santiago, Chile",
-              "ror": null
+              "ror": "047gc3g35"
             },
             {
               "country": "CL",
@@ -142,10 +142,10 @@
               "ror": "04teye511"
             },
             {
-              "country": null,
-              "name": null,
+              "country": "CL",
+              "name": "Universidad de Chile",
               "raw": "Facultad de Ciencias Químicas y Farmacéuticas, Universidad de Chile, Centro Avanzado para Estudios en Enfermedades Crónicas (ACCDIS), Santiago, Chile",
-              "ror": null
+              "ror": "047gc3g35"
             }
           ],
           "corresponding": false,
@@ -157,16 +157,16 @@
         {
           "affiliations": [
             {
-              "country": null,
-              "name": null,
+              "country": "CL",
+              "name": "Universidad de Chile",
               "raw": "Facultad de Ciencias Químicas y Farmacéuticas, Universidad de Chile, Centro Avanzado para Estudios en Enfermedades Crónicas (ACCDIS), Santiago, Chile",
-              "ror": null
+              "ror": "047gc3g35"
             },
             {
-              "country": null,
-              "name": null,
+              "country": "CL",
+              "name": "Universidad de Chile",
               "raw": "Laboratorio de Comunicaciones Celulares, Centro de Estudios en Ejercicio, Metabolismo y Cáncer (CEMC), Programa de Biología Celular y Molecular, Facultad de Medicina, Universidad de Chile, Santiago, Chile",
-              "ror": null
+              "ror": "047gc3g35"
             }
           ],
           "corresponding": true,
@@ -240,5 +240,5 @@
     "included": true,
     "since": "2026-09-20"
   },
-  "updated": "2026-11-21"
+  "updated": "2026-12-07"
 }

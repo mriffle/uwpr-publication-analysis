@@ -273,12 +273,6 @@
             {
               "country": "US",
               "name": "University of Washington",
-              "raw": "Department of Microbiology, University of Washington School of Medicine, Seattle, WA, United States of America",
-              "ror": "00cvxb145"
-            },
-            {
-              "country": "US",
-              "name": "University of Washington",
               "raw": "Department of Microbiology, University of Washington School of Medicine, Seattle, Washington, United States of America",
               "ror": "00cvxb145"
             }
@@ -291,12 +285,6 @@
         },
         {
           "affiliations": [
-            {
-              "country": "US",
-              "name": "University of Washington",
-              "raw": "Department of Microbiology, University of Washington School of Medicine, Seattle, WA, United States of America",
-              "ror": "00cvxb145"
-            },
             {
               "country": "US",
               "name": "University of Washington",
@@ -480,5 +468,5 @@
     "included": true,
     "since": "2026-09-20"
   },
-  "updated": "2026-11-21"
+  "updated": "2026-12-07"
 }

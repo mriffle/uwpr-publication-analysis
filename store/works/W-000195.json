@@ -129,7 +129,7 @@
           "corresponding": false,
           "name": "Blythe P Durbin-Johnson",
           "openalex": "A5062912806",
-          "orcid": null,
+          "orcid": "0000-0002-3961-4136",
           "staff": null
         },
         {
@@ -157,7 +157,7 @@
             }
           ],
           "corresponding": false,
-          "name": "Ilona Babenko",
+          "name": "Ilona M. Babenko",
           "openalex": "A5112384425",
           "orcid": null,
           "staff": null
@@ -237,21 +237,21 @@
         {
           "domain": "Health Sciences",
           "field": "Medicine",
-          "score": 0.8730000257492065,
+          "score": 0.9380000233650208,
           "subfield": "Nephrology",
           "topic": "Chronic Kidney Disease and Diabetes"
         },
         {
           "domain": "Life Sciences",
           "field": "Immunology and Microbiology",
-          "score": 0.11569999903440475,
+          "score": 0.053300000727176666,
           "subfield": "Immunology",
           "topic": "Complement system in diseases"
         },
         {
           "domain": "Health Sciences",
           "field": "Medicine",
-          "score": 0.003100000089034438,
+          "score": 0.0034000000450760126,
           "subfield": "Nephrology",
           "topic": "Renal Diseases and Glomerulopathies"
         }
@@ -272,5 +272,5 @@
     "included": true,
     "since": "2026-09-20"
   },
-  "updated": "2026-11-21"
+  "updated": "2026-12-07"
 }

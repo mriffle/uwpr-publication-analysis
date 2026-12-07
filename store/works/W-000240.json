@@ -42,7 +42,7 @@
             {
               "country": "US",
               "name": "NASA Astrobiology Institute",
-              "raw": "NASA Astrobiology Institute, Alternative Earths Team, Mountain View, CA",
+              "raw": "NASA Astrobiology Institute, Alternative Earths Team, Mountain View, CA, USA",
               "ror": "01qxmdg18"
             },
             {
@@ -56,12 +56,6 @@
               "name": "Georgia Institute of Technology",
               "raw": "School of Earth and Atmospheric Sciences, Georgia Institute of Technology, Atlanta, GA, USA",
               "ror": "01zkghx44"
-            },
-            {
-              "country": "US",
-              "name": "NASA Astrobiology Institute",
-              "raw": "NASA Astrobiology Institute, Alternative Earths Team, Mountain View, CA, USA",
-              "ror": "01qxmdg18"
             }
           ],
           "corresponding": false,
@@ -105,18 +99,6 @@
             {
               "country": "CA",
               "name": "University of British Columbia",
-              "raw": "Department of Microbiology & Immunology and Department of Earth, Ocean, & Atmospheric Sciences, University of British Columbia, Vancouver, Canada",
-              "ror": "03rmrcq20"
-            },
-            {
-              "country": "US",
-              "name": "Georgia Institute of Technology",
-              "raw": "School of Earth and Atmospheric Sciences, Georgia Institute of Technology, Atlanta, GA, USA",
-              "ror": "01zkghx44"
-            },
-            {
-              "country": "CA",
-              "name": "University of British Columbia",
               "raw": "Department of Earth, Ocean, and Atmospheric Sciences, University of British Columbia, Vancouver, BC, Canada",
               "ror": "03rmrcq20"
             },
@@ -125,6 +107,12 @@
               "name": "University of British Columbia",
               "raw": "Department of Microbiology and Immunology, University of British Columbia, Vancouver, BC, Canada",
               "ror": "03rmrcq20"
+            },
+            {
+              "country": "US",
+              "name": "Georgia Institute of Technology",
+              "raw": "School of Earth and Atmospheric Sciences, Georgia Institute of Technology, Atlanta, GA, USA",
+              "ror": "01zkghx44"
             }
           ],
           "corresponding": false,
@@ -138,7 +126,7 @@
             {
               "country": "US",
               "name": "Montana State University",
-              "raw": "Department of Microbiology and Immunology, Montana State University, Bozeman, Montana",
+              "raw": "Department of Microbiology and Immunology, Montana State University, Bozeman, MT, USA",
               "ror": "02w0trx84"
             },
             {
@@ -146,12 +134,6 @@
               "name": "Georgia Institute of Technology",
               "raw": "School of Biological Sciences, Georgia Institute of Technology, Atlanta, GA, USA",
               "ror": "01zkghx44"
-            },
-            {
-              "country": "US",
-              "name": "Montana State University",
-              "raw": "Department of Microbiology and Immunology, Montana State University, Bozeman, MT, USA",
-              "ror": "02w0trx84"
             }
           ],
           "corresponding": false,
@@ -180,7 +162,7 @@
             {
               "country": "US",
               "name": "NASA Astrobiology Institute",
-              "raw": "NASA Astrobiology Institute, Alternative Earths Team, Mountain View, CA",
+              "raw": "NASA Astrobiology Institute, Alternative Earths Team, Mountain View, CA, USA",
               "ror": "01qxmdg18"
             },
             {
@@ -188,12 +170,6 @@
               "name": "Georgia Institute of Technology",
               "raw": "School of Earth and Atmospheric Sciences, Georgia Institute of Technology, Atlanta, GA, USA",
               "ror": "01zkghx44"
-            },
-            {
-              "country": "US",
-              "name": "NASA Astrobiology Institute",
-              "raw": "NASA Astrobiology Institute, Alternative Earths Team, Mountain View, CA, USA",
-              "ror": "01qxmdg18"
             }
           ],
           "corresponding": false,
@@ -207,7 +183,7 @@
             {
               "country": "US",
               "name": "NASA Astrobiology Institute",
-              "raw": "NASA Astrobiology Institute, Alternative Earths Team, Mountain View, CA",
+              "raw": "NASA Astrobiology Institute, Alternative Earths Team, Mountain View, CA, USA",
               "ror": "01qxmdg18"
             },
             {
@@ -215,12 +191,6 @@
               "name": "Georgia Institute of Technology",
               "raw": "School of Earth and Atmospheric Sciences, Georgia Institute of Technology, Atlanta, GA, USA",
               "ror": "01zkghx44"
-            },
-            {
-              "country": "US",
-              "name": "NASA Astrobiology Institute",
-              "raw": "NASA Astrobiology Institute, Alternative Earths Team, Mountain View, CA, USA",
-              "ror": "01qxmdg18"
             }
           ],
           "corresponding": true,
@@ -245,16 +215,16 @@
       },
       "kind": "article",
       "oa": {
-        "license": "cc-by-nd",
+        "license": null,
         "status": "green",
-        "url": "https://doi.org/10.1101/695007"
+        "url": "https://europepmc.org/articles/PMC7775658"
       },
       "published": "2020-08-16",
       "retracted": false,
       "sources": {
         "openalex": "2026-11-21"
       },
-      "title": "Novel insights into the taxonomic diversity and molecular mechanisms of bacterial Mn( III ) reduction",
+      "title": "Novel insights into the taxonomic diversity and molecular mechanisms of bacterial Mn(III) reduction",
       "topics": [
         {
           "domain": "Physical Sciences",
@@ -294,5 +264,5 @@
     "included": true,
     "since": "2026-09-20"
   },
-  "updated": "2026-11-21"
+  "updated": "2026-12-07"
 }

@@ -88,6 +88,12 @@
               "name": "Umeå University",
               "raw": "Laboratory for Molecular Infection Medicine Sweden (MIMS), Umeå University, Umeå, Sweden",
               "ror": "05kb8h459"
+            },
+            {
+              "country": null,
+              "name": null,
+              "raw": "Umeå university",
+              "ror": null
             }
           ],
           "corresponding": false,
@@ -109,6 +115,12 @@
               "name": "Umeå University",
               "raw": "Laboratory for Molecular Infection Medicine Sweden (MIMS), Umeå University, Umeå, Sweden",
               "ror": "05kb8h459"
+            },
+            {
+              "country": "SE",
+              "name": "Umeå University",
+              "raw": "Umeå University",
+              "ror": "05kb8h459"
             }
           ],
           "corresponding": false,
@@ -123,6 +135,12 @@
               "country": "SE",
               "name": "Uppsala University",
               "raw": "Department of Chemistry for Life Sciences, Uppsala University, Uppsala, Sweden",
+              "ror": "048a87296"
+            },
+            {
+              "country": "SE",
+              "name": "Uppsala University",
+              "raw": "Uppsala University",
               "ror": "048a87296"
             }
           ],
@@ -145,6 +163,12 @@
               "name": "Umeå University",
               "raw": "Laboratory for Molecular Infection Medicine Sweden (MIMS), Umeå University, Umeå, Sweden",
               "ror": "05kb8h459"
+            },
+            {
+              "country": "SE",
+              "name": "Umeå University",
+              "raw": "Umeå University",
+              "ror": "05kb8h459"
             }
           ],
           "corresponding": false,
@@ -159,6 +183,12 @@
               "country": "SE",
               "name": "Umeå University",
               "raw": "Department of Medical Biochemistry and Biophysics, Umeå University, Umeå, Sweden",
+              "ror": "05kb8h459"
+            },
+            {
+              "country": "SE",
+              "name": "Umeå University",
+              "raw": "Umeå University",
               "ror": "05kb8h459"
             }
           ],
@@ -211,6 +241,12 @@
               "name": "Science for Life Laboratory",
               "raw": "Science for Life Laboratory, Umeå University, Umeå, Sweden",
               "ror": "04ev03g22"
+            },
+            {
+              "country": "SE",
+              "name": "Umeå University",
+              "raw": "Umeå University",
+              "ror": "05kb8h459"
             }
           ],
           "corresponding": false,
@@ -225,6 +261,12 @@
               "country": "SE",
               "name": "Uppsala University",
               "raw": "Department of Chemistry for Life Sciences, Uppsala University, Uppsala, Sweden",
+              "ror": "048a87296"
+            },
+            {
+              "country": "SE",
+              "name": "Uppsala University",
+              "raw": "Uppsala University",
               "ror": "048a87296"
             }
           ],
@@ -247,6 +289,12 @@
               "name": "Umeå University",
               "raw": "Laboratory for Molecular Infection Medicine Sweden (MIMS), Umeå University, Umeå, Sweden",
               "ror": "05kb8h459"
+            },
+            {
+              "country": "SE",
+              "name": "Umeå University",
+              "raw": "Umeå University",
+              "ror": "05kb8h459"
             }
           ],
           "corresponding": false,
@@ -268,6 +316,12 @@
               "name": "Umeå University",
               "raw": "Laboratory for Molecular Infection Medicine Sweden (MIMS), Umeå University, Umeå, Sweden. anna.overby@umu.se",
               "ror": "05kb8h459"
+            },
+            {
+              "country": "SE",
+              "name": "Umeå University",
+              "raw": "Umeå University",
+              "ror": "05kb8h459"
             }
           ],
           "corresponding": true,
@@ -286,7 +340,7 @@
       "id": "R-000329",
       "ids": {
         "doi": "10.1038/s41467-026-71449-1",
-        "openalex": "W7152076691",
+        "openalex": "W4400897155",
         "pmcid": "PMC13068965",
         "pmid": "41951628"
       },
@@ -569,5 +623,5 @@
     "included": true,
     "since": "2026-09-20"
   },
-  "updated": "2026-11-21"
+  "updated": "2026-12-07"
 }

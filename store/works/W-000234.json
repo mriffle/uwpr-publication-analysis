@@ -276,7 +276,7 @@
       "oa": {
         "license": null,
         "status": "green",
-        "url": "https://doi.org/10.1101/668533"
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7295121/"
       },
       "published": "2020-03-03",
       "retracted": false,
@@ -536,5 +536,5 @@
     "included": true,
     "since": "2026-09-20"
   },
-  "updated": "2026-11-21"
+  "updated": "2026-12-07"
 }

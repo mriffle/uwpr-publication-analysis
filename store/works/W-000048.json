@@ -10,6 +10,12 @@
       "record": "R-000048"
     },
     {
+      "channel": "B1",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07",
+      "record": "R-000048"
+    },
+    {
       "channel": "C2",
       "first_seen": "2026-09-20",
       "last_seen": "2026-11-21",
@@ -56,6 +62,26 @@
         "name": "UWPR website",
         "retrieved": "2026-11-21",
         "url": "https://proteomicsresource.washington.edu/publications/older/"
+      }
+    },
+    {
+      "criterion": 2,
+      "detail": {
+        "field": "awards[].funder_award_id"
+      },
+      "excerpt": "UWPR95794",
+      "first_seen": "2026-12-07",
+      "label": "UWPR award code (UWPR95794) in the publication's funding metadata",
+      "last_seen": "2026-12-07",
+      "record": "R-000048",
+      "rule": "R2",
+      "rule_version": "2026-09-26.1",
+      "section": "metadata",
+      "source": {
+        "cache": null,
+        "name": "OpenAlex",
+        "retrieved": "2026-12-07",
+        "url": "https://api.openalex.org/works/W1968436111"
       }
     },
     {
@@ -158,12 +184,6 @@
               "name": "Seattle Children's Research Institute",
               "raw": "Bioinformatics & High-throughput Analysis Laboratory, Seattle Children's Research Institute, Seattle, WA, USA",
               "ror": "00cz0md82"
-            },
-            {
-              "country": "US",
-              "name": "Seattle Children's Research Institute",
-              "raw": "High-throughput Analysis Core, Seattle Children's Research Institute, Seattle, WA, USA",
-              "ror": "00cz0md82"
             }
           ],
           "corresponding": false,
@@ -215,8 +235,8 @@
             }
           ],
           "corresponding": false,
-          "name": "Andrew Bauman",
-          "openalex": "A5113683371",
+          "name": "Andrew T. Bauman",
+          "openalex": "A5105212602",
           "orcid": null,
           "staff": null
         },
@@ -339,5 +359,5 @@
     "included": true,
     "since": "2026-09-20"
   },
-  "updated": "2026-11-21"
+  "updated": "2026-12-07"
 }

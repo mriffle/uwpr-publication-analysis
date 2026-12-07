@@ -347,8 +347,8 @@
       "kind": "article",
       "oa": {
         "license": null,
-        "status": "bronze",
-        "url": "https://doi.org/10.1038/s41594-019-0308-9"
+        "status": "green",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6858553/"
       },
       "published": "2019-09-30",
       "retracted": false,
@@ -372,11 +372,11 @@
           "topic": "SARS-CoV-2 and COVID-19 Research"
         },
         {
-          "domain": "Life Sciences",
-          "field": "Immunology and Microbiology",
+          "domain": "Health Sciences",
+          "field": "Medicine",
           "score": 0.00019999999494757503,
-          "subfield": "Immunology",
-          "topic": "Monoclonal and Polyclonal Antibodies Research"
+          "subfield": "Infectious Diseases",
+          "topic": "Viral Infections and Outbreaks Research"
         }
       ],
       "venue": {
@@ -395,5 +395,5 @@
     "included": true,
     "since": "2026-09-20"
   },
-  "updated": "2026-11-21"
+  "updated": "2026-12-07"
 }

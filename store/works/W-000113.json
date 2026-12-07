@@ -207,12 +207,6 @@
               "name": "University of Washington",
               "raw": "University of Washington School of Medicine , , 325 9th Avenue, HMC 359635, Seattle, Washington, United States, 98104",
               "ror": "00cvxb145"
-            },
-            {
-              "country": "US",
-              "name": "University of Washington",
-              "raw": "Department\rof Pathology, University of Washington School of Medicine, 325 9th\rAvenue, HMC 359635, Seattle, Washington 98104, United States",
-              "ror": "00cvxb145"
             }
           ],
           "corresponding": false,
@@ -227,12 +221,6 @@
               "country": "US",
               "name": "University of Washington",
               "raw": "University of Washington School of Medicine , , 325 9th Avenue, HMC 359635, Seattle, Washington, United States, 98104",
-              "ror": "00cvxb145"
-            },
-            {
-              "country": "US",
-              "name": "University of Washington",
-              "raw": "Department\rof Pathology, University of Washington School of Medicine, 325 9th\rAvenue, HMC 359635, Seattle, Washington 98104, United States",
               "ror": "00cvxb145"
             }
           ],
@@ -249,12 +237,6 @@
               "name": "University of Washington",
               "raw": "University of Washington School of Medicine , , 325 9th Avenue, HMC 359635, Seattle, Washington, United States, 98104",
               "ror": "00cvxb145"
-            },
-            {
-              "country": "US",
-              "name": "University of Washington",
-              "raw": "Department\rof Pathology, University of Washington School of Medicine, 325 9th\rAvenue, HMC 359635, Seattle, Washington 98104, United States",
-              "ror": "00cvxb145"
             }
           ],
           "corresponding": false,
@@ -269,12 +251,6 @@
               "country": "US",
               "name": "University of Washington",
               "raw": "University of Washington School of Medicine , , 325 9th Avenue, HMC 359635, Seattle, Washington, United States, 98104",
-              "ror": "00cvxb145"
-            },
-            {
-              "country": "US",
-              "name": "University of Washington",
-              "raw": "Department\rof Pathology, University of Washington School of Medicine, 325 9th\rAvenue, HMC 359635, Seattle, Washington 98104, United States",
               "ror": "00cvxb145"
             }
           ],
@@ -399,12 +375,6 @@
               "name": "University of Washington",
               "raw": "University of Washington School of Medicine , , 325 9th Avenue, HMC 359635, Seattle, Washington, United States, 98104",
               "ror": "00cvxb145"
-            },
-            {
-              "country": "US",
-              "name": "University of Washington",
-              "raw": "Department\rof Pathology, University of Washington School of Medicine, 325 9th\rAvenue, HMC 359635, Seattle, Washington 98104, United States",
-              "ror": "00cvxb145"
             }
           ],
           "corresponding": false,
@@ -420,12 +390,6 @@
               "name": "University of Washington",
               "raw": "University of Washington School of Medicine , , 325 9th Avenue, HMC 359635, Seattle, Washington, United States, 98104",
               "ror": "00cvxb145"
-            },
-            {
-              "country": "US",
-              "name": "University of Washington",
-              "raw": "Department\rof Pathology, University of Washington School of Medicine, 325 9th\rAvenue, HMC 359635, Seattle, Washington 98104, United States",
-              "ror": "00cvxb145"
             }
           ],
           "corresponding": false,
@@ -440,12 +404,6 @@
               "country": "US",
               "name": "University of Washington",
               "raw": "University of Washington School of Medicine , , 325 9th Avenue, HMC 359635, Seattle, Washington, United States, 98104",
-              "ror": "00cvxb145"
-            },
-            {
-              "country": "US",
-              "name": "University of Washington",
-              "raw": "Department\rof Pathology, University of Washington School of Medicine, 325 9th\rAvenue, HMC 359635, Seattle, Washington 98104, United States",
               "ror": "00cvxb145"
             }
           ],
@@ -520,5 +478,5 @@
     "included": true,
     "since": "2026-09-20"
   },
-  "updated": "2026-11-21"
+  "updated": "2026-12-07"
 }

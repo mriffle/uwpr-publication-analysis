@@ -8,6 +8,12 @@
       "first_seen": "2026-09-20",
       "last_seen": "2026-09-26",
       "record": "R-000619"
+    },
+    {
+      "channel": "D2",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07",
+      "record": "R-000846"
     }
   ],
   "evidence": [
@@ -54,6 +60,48 @@
         "retrieved": "2026-09-26",
         "url": "https://api.openalex.org/works?filter=fulltext.search:%22Washington%20Proteomics%20Resource%22,doi:10.1101%2F460204"
       }
+    },
+    {
+      "criterion": 4,
+      "detail": {
+        "phrase": "Washington Proteomics Resource",
+        "query_date": "2026-12-07"
+      },
+      "excerpt": null,
+      "first_seen": "2026-12-07",
+      "label": "Phrase found in OpenAlex's full-text index of the paper",
+      "last_seen": "2026-12-07",
+      "record": "R-000846",
+      "rule": "R6",
+      "rule_version": "2026-09-26.1",
+      "section": "full-text index",
+      "source": {
+        "cache": null,
+        "name": "OpenAlex",
+        "retrieved": "2026-12-07",
+        "url": "https://api.openalex.org/works?filter=fulltext.search:%22Washington%20Proteomics%20Resource%22,doi:10.3354%2Fmeps12858"
+      }
+    },
+    {
+      "criterion": 4,
+      "detail": {
+        "phrase": "Washington's Proteomics Resource",
+        "query_date": "2026-12-07"
+      },
+      "excerpt": null,
+      "first_seen": "2026-12-07",
+      "label": "Phrase found in OpenAlex's full-text index of the paper",
+      "last_seen": "2026-12-07",
+      "record": "R-000846",
+      "rule": "R6",
+      "rule_version": "2026-09-26.1",
+      "section": "full-text index",
+      "source": {
+        "cache": null,
+        "name": "OpenAlex",
+        "retrieved": "2026-12-07",
+        "url": "https://api.openalex.org/works?filter=fulltext.search:%22Washington%27s%20Proteomics%20Resource%22,doi:10.3354%2Fmeps12858"
+      }
     }
   ],
   "id": "W-000619",
@@ -62,7 +110,14 @@
       "abstract": null,
       "authors": [
         {
-          "affiliations": [],
+          "affiliations": [
+            {
+              "country": "US",
+              "name": "University of Washington",
+              "raw": "School of Aquatic and Fishery Sciences , University of Washington , Seattle , Washington 98105 , United States",
+              "ror": "00cvxb145"
+            }
+          ],
           "corresponding": false,
           "name": "Yaamini R. Venkataraman",
           "openalex": "A5036257990",
@@ -70,7 +125,14 @@
           "staff": null
         },
         {
-          "affiliations": [],
+          "affiliations": [
+            {
+              "country": "US",
+              "name": "University of Washington",
+              "raw": "Department of Genome Sciences , University of Washington , Seattle , Washington 98105 , United States",
+              "ror": "00cvxb145"
+            }
+          ],
           "corresponding": false,
           "name": "Emma Timmins‐Schiffman",
           "openalex": "A5038885394",
@@ -78,23 +140,50 @@
           "staff": null
         },
         {
-          "affiliations": [],
+          "affiliations": [
+            {
+              "country": "US",
+              "name": "Washington Department of Natural Resources",
+              "raw": "Washington Department of Natural Resources , Olympia , Washington 98504 , United States",
+              "ror": "01876xy81"
+            }
+          ],
           "corresponding": false,
-          "name": "MJ Horwith",
-          "openalex": "A5097159332",
+          "name": "Micah Horwith",
+          "openalex": "A5077083381",
           "orcid": null,
           "staff": null
         },
         {
-          "affiliations": [],
+          "affiliations": [
+            {
+              "country": "US",
+              "name": "University of Washington",
+              "raw": "Department of Biology , University of Washington , Seattle , Washington 98105 , United States",
+              "ror": "00cvxb145"
+            },
+            {
+              "country": "US",
+              "name": "Smithsonian Institution",
+              "raw": "Tennenbaum Marine Observatories Network , Smithsonian Institution , Edgewater , Maryland 21307 , United States",
+              "ror": "01pp8nd67"
+            }
+          ],
           "corresponding": false,
-          "name": "AT Lowe",
-          "openalex": "A5111921134",
-          "orcid": null,
+          "name": "Alexander T. Lowe",
+          "openalex": "A5051730718",
+          "orcid": "0000-0002-0721-4349",
           "staff": null
         },
         {
-          "affiliations": [],
+          "affiliations": [
+            {
+              "country": "US",
+              "name": "University of Washington",
+              "raw": "Department of Genome Sciences , University of Washington , Seattle , Washington 98105 , United States",
+              "ror": "00cvxb145"
+            }
+          ],
           "corresponding": false,
           "name": "Brook L. Nunn",
           "openalex": "A5082833460",
@@ -102,7 +191,14 @@
           "staff": null
         },
         {
-          "affiliations": [],
+          "affiliations": [
+            {
+              "country": "US",
+              "name": "University of Washington",
+              "raw": "School of Aquatic and Fishery Sciences , University of Washington , Seattle , Washington 98105 , United States",
+              "ror": "00cvxb145"
+            }
+          ],
           "corresponding": false,
           "name": "Brent Vadopalas",
           "openalex": "A5083022883",
@@ -110,15 +206,29 @@
           "staff": null
         },
         {
-          "affiliations": [],
+          "affiliations": [
+            {
+              "country": "US",
+              "name": "University of Washington",
+              "raw": "School of Aquatic and Fishery Sciences , University of Washington , Seattle , Washington 98105 , United States",
+              "ror": "00cvxb145"
+            }
+          ],
           "corresponding": false,
-          "name": "LH Spencer",
-          "openalex": "A5108684916",
-          "orcid": null,
+          "name": "Laura H. Spencer",
+          "openalex": "A5065447222",
+          "orcid": "0000-0002-3478-8954",
           "staff": null
         },
         {
-          "affiliations": [],
+          "affiliations": [
+            {
+              "country": "US",
+              "name": "University of Washington",
+              "raw": "School of Aquatic and Fishery Sciences , University of Washington , Seattle , Washington 98105 , United States",
+              "ror": "00cvxb145"
+            }
+          ],
           "corresponding": true,
           "name": "Steven Roberts",
           "openalex": "A5022496160",
@@ -142,36 +252,36 @@
       "kind": "article",
       "oa": {
         "license": null,
-        "status": "closed",
-        "url": null
+        "status": "green",
+        "url": "https://doi.org/10.1101/460204"
       },
       "published": "2019-01-07",
       "retracted": false,
       "sources": {
-        "openalex": "2026-09-20"
+        "openalex": "2026-12-07"
       },
       "title": "Characterization of Pacific oyster Crassostrea gigas proteomic response to natural environmental differences",
       "topics": [
         {
           "domain": "Physical Sciences",
+          "field": "Environmental Science",
+          "score": 0.5131999850273132,
+          "subfield": "Ecology",
+          "topic": "Physiological and biochemical adaptations"
+        },
+        {
+          "domain": "Physical Sciences",
           "field": "Earth and Planetary Sciences",
-          "score": 0.9976000189781189,
+          "score": 0.28760001063346863,
           "subfield": "Oceanography",
           "topic": "Ocean Acidification Effects and Responses"
         },
         {
-          "domain": "Physical Sciences",
-          "field": "Environmental Science",
-          "score": 0.9957000017166138,
-          "subfield": "Global and Planetary Change",
+          "domain": "Life Sciences",
+          "field": "Agricultural and Biological Sciences",
+          "score": 0.16140000522136688,
+          "subfield": "Aquatic Science",
           "topic": "Marine Bivalve and Aquaculture Studies"
-        },
-        {
-          "domain": "Physical Sciences",
-          "field": "Environmental Science",
-          "score": 0.986299991607666,
-          "subfield": "Ecology",
-          "topic": "Physiological and biochemical adaptations"
         }
       ],
       "venue": {
@@ -433,5 +543,5 @@
     "included": true,
     "since": "2026-09-20"
   },
-  "updated": "2026-11-21"
+  "updated": "2026-12-07"
 }

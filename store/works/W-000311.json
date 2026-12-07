@@ -49,10 +49,10 @@
               "ror": "036mwh061"
             },
             {
-              "country": "CL",
-              "name": "University of Chile",
+              "country": null,
+              "name": null,
               "raw": "Cellular Communication Laboratory, Center for Studies on Exercise, Metabolism and Cancer (CEMC), Institute of Biomedical Sciences (ICBM), Faculty of Medicine, University of Chile, Santiago, Chile",
-              "ror": "047gc3g35"
+              "ror": null
             },
             {
               "country": null,
@@ -82,10 +82,10 @@
               "ror": "03pv69j64"
             },
             {
-              "country": "CL",
-              "name": "University of Chile",
+              "country": null,
+              "name": null,
               "raw": "Cellular Communication Laboratory, Center for Studies on Exercise, Metabolism and Cancer (CEMC), Institute of Biomedical Sciences (ICBM), Faculty of Medicine, University of Chile, Santiago, Chile",
-              "ror": "047gc3g35"
+              "ror": null
             }
           ],
           "corresponding": false,
@@ -97,16 +97,16 @@
         {
           "affiliations": [
             {
-              "country": "CL",
-              "name": "University of Chile",
+              "country": null,
+              "name": null,
               "raw": "Cellular Communication Laboratory, Center for Studies on Exercise, Metabolism and Cancer (CEMC), Institute of Biomedical Sciences (ICBM), Faculty of Medicine, University of Chile, Santiago, Chile",
-              "ror": "047gc3g35"
+              "ror": null
             }
           ],
           "corresponding": false,
-          "name": "P. Contreras",
-          "openalex": null,
-          "orcid": null,
+          "name": "Pamela Contreras",
+          "openalex": "A5001220043",
+          "orcid": "0009-0007-2647-916X",
           "staff": null
         },
         {
@@ -118,16 +118,16 @@
               "ror": "036mwh061"
             },
             {
-              "country": "CL",
-              "name": "University of Chile",
-              "raw": "Cellular Communication Laboratory, Center for Studies on Exercise, Metabolism and Cancer (CEMC), Institute of Biomedical Sciences (ICBM), Faculty of Medicine, University of Chile, Santiago, Chile",
-              "ror": "047gc3g35"
-            },
-            {
               "country": null,
               "name": null,
-              "raw": "Nutrition and Dietetic School, Universidad Finis Terrae, Santiago, Chile",
+              "raw": "Cellular Communication Laboratory, Center for Studies on Exercise, Metabolism and Cancer (CEMC), Institute of Biomedical Sciences (ICBM), Faculty of Medicine, University of Chile, Santiago, Chile",
               "ror": null
+            },
+            {
+              "country": "CL",
+              "name": "Universidad Finis Terrae",
+              "raw": "Nutrition and Dietetic School, Universidad Finis Terrae, Santiago, Chile",
+              "ror": "0225snd59"
             }
           ],
           "corresponding": false,
@@ -158,7 +158,7 @@
             }
           ],
           "corresponding": false,
-          "name": "Manuel Varas‐Godoy",
+          "name": "Manuel A. Varas-Godoy",
           "openalex": "A5072131030",
           "orcid": "0000-0001-5857-4793",
           "staff": null
@@ -217,10 +217,10 @@
               "ror": "036mwh061"
             },
             {
-              "country": "CL",
-              "name": "University of Chile",
+              "country": null,
+              "name": null,
               "raw": "Cellular Communication Laboratory, Center for Studies on Exercise, Metabolism and Cancer (CEMC), Institute of Biomedical Sciences (ICBM), Faculty of Medicine, University of Chile, Santiago, Chile",
-              "ror": "047gc3g35"
+              "ror": null
             }
           ],
           "corresponding": false,
@@ -238,10 +238,10 @@
               "ror": "036mwh061"
             },
             {
-              "country": "CL",
-              "name": "University of Chile",
+              "country": null,
+              "name": null,
               "raw": "Cellular Communication Laboratory, Center for Studies on Exercise, Metabolism and Cancer (CEMC), Institute of Biomedical Sciences (ICBM), Faculty of Medicine, University of Chile, Santiago, Chile. lleyton@med.uchile.cl",
-              "ror": "047gc3g35"
+              "ror": null
             },
             {
               "country": "CL",
@@ -250,10 +250,10 @@
               "ror": "036mwh061"
             },
             {
-              "country": "CL",
-              "name": "University of Chile",
+              "country": null,
+              "name": null,
               "raw": "Cellular Communication Laboratory, Center for Studies on Exercise, Metabolism and Cancer (CEMC), Institute of Biomedical Sciences (ICBM), Faculty of Medicine, University of Chile, Santiago, Chile",
-              "ror": "047gc3g35"
+              "ror": null
             }
           ],
           "corresponding": true,
@@ -271,10 +271,10 @@
               "ror": "036mwh061"
             },
             {
-              "country": "CL",
-              "name": "University of Chile",
+              "country": null,
+              "name": null,
               "raw": "Cellular Communication Laboratory, Center for Studies on Exercise, Metabolism and Cancer (CEMC), Institute of Biomedical Sciences (ICBM), Faculty of Medicine, University of Chile, Santiago, Chile. aquest@med.uchile.cl",
-              "ror": "047gc3g35"
+              "ror": null
             },
             {
               "country": "CL",
@@ -283,10 +283,10 @@
               "ror": "036mwh061"
             },
             {
-              "country": "CL",
-              "name": "University of Chile",
+              "country": null,
+              "name": null,
               "raw": "Cellular Communication Laboratory, Center for Studies on Exercise, Metabolism and Cancer (CEMC), Institute of Biomedical Sciences (ICBM), Faculty of Medicine, University of Chile, Santiago, Chile",
-              "ror": "047gc3g35"
+              "ror": null
             }
           ],
           "corresponding": true,
@@ -360,5 +360,5 @@
     "included": true,
     "since": "2026-09-20"
   },
-  "updated": "2026-11-21"
+  "updated": "2026-12-07"
 }

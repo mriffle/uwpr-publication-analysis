@@ -10,6 +10,12 @@
       "record": "R-000300"
     },
     {
+      "channel": "B1",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07",
+      "record": "R-000300"
+    },
+    {
       "channel": "C1",
       "first_seen": "2026-09-20",
       "last_seen": "2026-11-15",
@@ -79,6 +85,26 @@
       }
     },
     {
+      "criterion": 2,
+      "detail": {
+        "field": "awards[].funder_award_id"
+      },
+      "excerpt": "UWPR95794",
+      "first_seen": "2026-12-07",
+      "label": "UWPR award code (UWPR95794) in the publication's funding metadata",
+      "last_seen": "2026-12-07",
+      "record": "R-000300",
+      "rule": "R2",
+      "rule_version": "2026-09-26.1",
+      "section": "metadata",
+      "source": {
+        "cache": null,
+        "name": "OpenAlex",
+        "retrieved": "2026-12-07",
+        "url": "https://api.openalex.org/works/W4401549716"
+      }
+    },
+    {
       "criterion": 4,
       "detail": {},
       "excerpt": "Proteomics analysis was performed at the University of Washington Proteomics Resource in part with the support of UWPR95794.",
@@ -127,7 +153,7 @@
             }
           ],
           "corresponding": false,
-          "name": "Ilona Babenko",
+          "name": "Ilona M. Babenko",
           "openalex": "A5112384425",
           "orcid": null,
           "staff": null
@@ -207,21 +233,21 @@
         {
           "domain": "Life Sciences",
           "field": "Biochemistry, Genetics and Molecular Biology",
-          "score": 0.9307000041007996,
+          "score": 0.9253000020980835,
           "subfield": "Biochemistry",
           "topic": "Cholesterol and Lipid Metabolism"
         },
         {
           "domain": "Health Sciences",
           "field": "Medicine",
-          "score": 0.03959999978542328,
+          "score": 0.040699999779462814,
           "subfield": "Cardiology and Cardiovascular Medicine",
           "topic": "Lipoproteins and Cardiovascular Health"
         },
         {
           "domain": "Life Sciences",
           "field": "Biochemistry, Genetics and Molecular Biology",
-          "score": 0.019099999219179153,
+          "score": 0.02250000089406967,
           "subfield": "Clinical Biochemistry",
           "topic": "Paraoxonase enzyme and polymorphisms"
         }
@@ -242,5 +268,5 @@
     "included": true,
     "since": "2026-09-20"
   },
-  "updated": "2026-11-21"
+  "updated": "2026-12-07"
 }

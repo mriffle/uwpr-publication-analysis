@@ -168,17 +168,11 @@
               "name": "University of Washington",
               "raw": "Department of Genome Sciences, University of Washington",
               "ror": "00cvxb145"
-            },
-            {
-              "country": "US",
-              "name": "University of Washington",
-              "raw": "Paul G. Allen School of Computer Science and Engineering, University of Washington",
-              "ror": "00cvxb145"
             }
           ],
           "corresponding": false,
           "name": "Nicholas Shulman",
-          "openalex": null,
+          "openalex": "A5041963504",
           "orcid": "0000-0003-1674-0794",
           "staff": null
         },
@@ -189,17 +183,11 @@
               "name": null,
               "raw": "Talus Bioscience",
               "ror": null
-            },
-            {
-              "country": "US",
-              "name": "University of Washington",
-              "raw": "Department of Genome Sciences, University of Washington",
-              "ror": "00cvxb145"
             }
           ],
           "corresponding": false,
           "name": "William E. Fondrie",
-          "openalex": null,
+          "openalex": "A5008348714",
           "orcid": "0000-0002-1554-3716",
           "staff": null
         },
@@ -229,7 +217,7 @@
           ],
           "corresponding": false,
           "name": "Danielle P. Johnson Erickson",
-          "openalex": null,
+          "openalex": "A5020874946",
           "orcid": "0000-0001-7997-5350",
           "staff": null
         },
@@ -244,7 +232,7 @@
           ],
           "corresponding": false,
           "name": "Alec Morimoto",
-          "openalex": null,
+          "openalex": "A5111285439",
           "orcid": null,
           "staff": null
         },
@@ -259,7 +247,7 @@
           ],
           "corresponding": false,
           "name": "Benjamin A. Shaver",
-          "openalex": null,
+          "openalex": "A5111048259",
           "orcid": "0009-0009-6040-6401",
           "staff": null
         },
@@ -289,7 +277,7 @@
           ],
           "corresponding": false,
           "name": "Ning Cao",
-          "openalex": null,
+          "openalex": "A5133210630",
           "orcid": "0000-0002-3929-8604",
           "staff": null
         },
@@ -409,5 +397,5 @@
     "included": true,
     "since": "2026-09-20"
   },
-  "updated": "2026-11-21"
+  "updated": "2026-12-07"
 }

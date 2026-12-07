@@ -252,7 +252,7 @@
       "oa": {
         "license": "other-oa",
         "status": "green",
-        "url": "https://www.research.ed.ac.uk/en/publications/c70d260d-b255-42fd-9d12-234bc03bb2ce"
+        "url": "https://hdl.handle.net/20.500.11820/c70d260d-b255-42fd-9d12-234bc03bb2ce"
       },
       "published": "2011-09-21",
       "retracted": false,
@@ -299,5 +299,5 @@
     "included": true,
     "since": "2026-09-20"
   },
-  "updated": "2026-11-21"
+  "updated": "2026-12-07"
 }

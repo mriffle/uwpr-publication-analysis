@@ -201,7 +201,7 @@
             {
               "country": "US",
               "name": "University of Washington",
-              "raw": "Department of Medicine, University of Washington, Seattle, WA, 98109, USA",
+              "raw": "Department of Medicine, University of Washington, Seattle (Y.H., P.M.H., C.T., T.V., K.E.B., J.W.H.)",
               "ror": "00cvxb145"
             },
             {
@@ -222,12 +222,6 @@
             {
               "country": null,
               "name": null,
-              "raw": "Centro Grossi Paoletti, Dipartimento di Scienze Farmacologiche e Biomolecolari, Università degli Studi di Milano, Milano, Italy",
-              "ror": null
-            },
-            {
-              "country": null,
-              "name": null,
               "raw": "Centro Grossi Paoletti, Dipartimento di Scienze Farmacologiche e Biomolecolari, Università degli Studi di Milano, Italy (C.P., L.C.)",
               "ror": null
             }
@@ -243,7 +237,7 @@
             {
               "country": "US",
               "name": "University of Washington",
-              "raw": "Department of Medicine, University of Washington, Seattle, WA, 98109, USA",
+              "raw": "Department of Medicine, University of Washington, Seattle (Y.H., P.M.H., C.T., T.V., K.E.B., J.W.H.)",
               "ror": "00cvxb145"
             },
             {
@@ -264,7 +258,7 @@
             {
               "country": "US",
               "name": "University of Washington",
-              "raw": "Department of Medicine, University of Washington, Seattle, WA, 98109, USA",
+              "raw": "Department of Medicine, University of Washington, Seattle (Y.H., P.M.H., C.T., T.V., K.E.B., J.W.H.)",
               "ror": "00cvxb145"
             },
             {
@@ -285,7 +279,7 @@
             {
               "country": "US",
               "name": "National Institutes of Health",
-              "raw": "Laboratory of Computational Biology, National Heart, Lung, and Blood Institute, National Institutes of Health, Bethesda, MD 20892",
+              "raw": "Laboratory of Computational Biology, National Heart, Lung, and Blood Institute (M.P., R.W.P.), National Institutes of Health, Bethesda, MD",
               "ror": "01cwqze88"
             },
             {
@@ -306,7 +300,7 @@
             {
               "country": "US",
               "name": "University of Washington",
-              "raw": "Department of Medicine, University of Washington, Seattle, WA, 98109, USA",
+              "raw": "Department of Medicine, University of Washington, Seattle (Y.H., P.M.H., C.T., T.V., K.E.B., J.W.H.)",
               "ror": "00cvxb145"
             },
             {
@@ -327,7 +321,7 @@
             {
               "country": "US",
               "name": "Vanderbilt University Medical Center",
-              "raw": "Department of Medicine, Vanderbilt University Medical Center, Nashville, TN, 37240, USA",
+              "raw": "Department of Medicine, Vanderbilt University Medical Center, Nashville, TN (H.D.S., J.P.S.)",
               "ror": "05dq2gs74"
             },
             {
@@ -348,7 +342,7 @@
             {
               "country": "US",
               "name": "National Institutes of Health",
-              "raw": "Laboratory of Computational Biology, National Heart, Lung, and Blood Institute, National Institutes of Health, Bethesda, MD 20892",
+              "raw": "Laboratory of Computational Biology, National Heart, Lung, and Blood Institute (M.P., R.W.P.), National Institutes of Health, Bethesda, MD",
               "ror": "01cwqze88"
             },
             {
@@ -369,7 +363,7 @@
             {
               "country": "US",
               "name": "National Institutes of Health",
-              "raw": "Department of Laboratory Medicine, National Institutes of Health, Bethesda, MD 20892",
+              "raw": "Department of Laboratory Medicine (A.T.R.), National Institutes of Health, Bethesda, MD",
               "ror": "01cwqze88"
             },
             {
@@ -390,7 +384,7 @@
             {
               "country": "US",
               "name": "New York University",
-              "raw": "Department of Medicine, New York University, New York, NY, 10016, USA",
+              "raw": "Department of Medicine, New York University, New York, NY (I.J.G.)",
               "ror": "0190ak572"
             },
             {
@@ -411,7 +405,7 @@
             {
               "country": "US",
               "name": "University of Pittsburgh",
-              "raw": "Department of Epidemiology, University of Pittsburgh, Pittsburgh, PA, 15261, USA",
+              "raw": "Department of Epidemiology, University of Pittsburgh, PA (T.C.)",
               "ror": "01an3r305"
             },
             {
@@ -432,7 +426,7 @@
             {
               "country": "US",
               "name": "University of Cincinnati",
-              "raw": "Department of Pathology and Laboratory Medicine, University of Cincinnati College of Medicine, Cincinnati, OH, 45237, USA",
+              "raw": "Department of Pathology and Laboratory Medicine, University of Cincinnati College of Medicine, OH (W.S.D.)",
               "ror": "01e3m7079"
             },
             {
@@ -453,7 +447,7 @@
             {
               "country": "US",
               "name": "University of Washington",
-              "raw": "Department of Medicine, University of Washington, Seattle, WA, 98109, USA",
+              "raw": "Department of Medicine, University of Washington, Seattle (Y.H., P.M.H., C.T., T.V., K.E.B., J.W.H.)",
               "ror": "00cvxb145"
             },
             {
@@ -474,12 +468,6 @@
             {
               "country": null,
               "name": null,
-              "raw": "Centro Grossi Paoletti, Dipartimento di Scienze Farmacologiche e Biomolecolari, Università degli Studi di Milano, Milano, Italy",
-              "ror": null
-            },
-            {
-              "country": null,
-              "name": null,
               "raw": "Centro Grossi Paoletti, Dipartimento di Scienze Farmacologiche e Biomolecolari, Università degli Studi di Milano, Italy (C.P., L.C.)",
               "ror": null
             }
@@ -495,7 +483,7 @@
             {
               "country": "US",
               "name": "Vanderbilt University Medical Center",
-              "raw": "Department of Medicine, Vanderbilt University Medical Center, Nashville, TN, 37240, USA",
+              "raw": "Department of Medicine, Vanderbilt University Medical Center, Nashville, TN (H.D.S., J.P.S.)",
               "ror": "05dq2gs74"
             },
             {
@@ -516,7 +504,7 @@
             {
               "country": "US",
               "name": "University of Washington",
-              "raw": "Department of Medicine, University of Washington, Seattle, WA, 98109, USA",
+              "raw": "Department of Medicine, University of Washington, Seattle (Y.H., P.M.H., C.T., T.V., K.E.B., J.W.H.)",
               "ror": "00cvxb145"
             },
             {
@@ -536,12 +524,6 @@
               "name": "New York University",
               "raw": "Department of Medicine, New York University, New York, NY (I.J.G.). Department of Epidemiology,",
               "ror": "0190ak572"
-            },
-            {
-              "country": "US",
-              "name": "University of Washington",
-              "raw": "Department of Medicine, University of Washington, Seattle (Y.H., P.M.H., C.T., T.V., K.E.B., J.W.H.)",
-              "ror": "00cvxb145"
             },
             {
               "country": "US",
@@ -1032,5 +1014,5 @@
     "included": true,
     "since": "2026-09-20"
   },
-  "updated": "2026-11-21"
+  "updated": "2026-12-07"
 }

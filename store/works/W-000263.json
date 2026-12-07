@@ -65,8 +65,8 @@
             }
           ],
           "corresponding": false,
-          "name": "Jamie Morris",
-          "openalex": null,
+          "name": "Jamie C Morris",
+          "openalex": "A5025937616",
           "orcid": null,
           "staff": null
         },
@@ -80,7 +80,7 @@
             }
           ],
           "corresponding": false,
-          "name": "AMY SANGHAVI SHAH",
+          "name": "Amy Sanghavi Shah",
           "openalex": "A5047114937",
           "orcid": "0000-0001-7297-139X",
           "staff": null
@@ -96,8 +96,8 @@
           ],
           "corresponding": false,
           "name": "Rachel C. Hart",
-          "openalex": null,
-          "orcid": null,
+          "openalex": "A5037019470",
+          "orcid": "0009-0005-3454-7922",
           "staff": null
         },
         {
@@ -111,7 +111,7 @@
           ],
           "corresponding": false,
           "name": "W. Gray Jerome",
-          "openalex": null,
+          "openalex": "A5049038844",
           "orcid": "0000-0002-9933-4558",
           "staff": null
         },
@@ -141,7 +141,7 @@
           ],
           "corresponding": false,
           "name": "Chongren Tang",
-          "openalex": null,
+          "openalex": "A5110446029",
           "orcid": null,
           "staff": null
         },
@@ -201,8 +201,8 @@
           ],
           "corresponding": false,
           "name": "Jay W. Heinecke",
-          "openalex": null,
-          "orcid": null,
+          "openalex": "A5035595391",
+          "orcid": "0000-0001-5246-0007",
           "staff": null
         },
         {
@@ -215,8 +215,8 @@
             }
           ],
           "corresponding": true,
-          "name": "W. Sean Davidson",
-          "openalex": null,
+          "name": "William Sean Davidson",
+          "openalex": "A5008316828",
           "orcid": "0000-0003-2756-2989",
           "staff": null
         }
@@ -285,5 +285,5 @@
     "included": true,
     "since": "2026-09-20"
   },
-  "updated": "2026-11-21"
+  "updated": "2026-12-07"
 }

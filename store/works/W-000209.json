@@ -233,7 +233,7 @@
             }
           ],
           "corresponding": false,
-          "name": "Egon Anderson Ozer",
+          "name": "Egon A. Ozer",
           "openalex": "A5009813502",
           "orcid": "0000-0002-7131-3691",
           "staff": null
@@ -378,5 +378,5 @@
     "included": true,
     "since": "2026-09-20"
   },
-  "updated": "2026-11-21"
+  "updated": "2026-12-07"
 }

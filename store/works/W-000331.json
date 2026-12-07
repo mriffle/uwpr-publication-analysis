@@ -22,9 +22,21 @@
       "record": "R-000331"
     },
     {
+      "channel": "C2",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07",
+      "record": "R-000331"
+    },
+    {
       "channel": "D1",
       "first_seen": "2026-09-20",
       "last_seen": "2026-11-15",
+      "record": "R-000331"
+    },
+    {
+      "channel": "D2",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07",
       "record": "R-000331"
     },
     {
@@ -412,5 +424,5 @@
     "included": true,
     "since": "2026-09-20"
   },
-  "updated": "2026-11-21"
+  "updated": "2026-12-07"
 }

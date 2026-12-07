@@ -68,18 +68,12 @@
               "name": "University of Alabama at Birmingham",
               "raw": "University of Alabama at Birmingham, Birmingham, Alabama, United States, 35294",
               "ror": "008s83205"
-            },
-            {
-              "country": "US",
-              "name": "University of Alabama at Birmingham",
-              "raw": "Department of Medicine, Atherosclerosis Research Unit, and Center for Computational and Structural Dynamics, University of Alabama at Birmingham, Birmingham, Alabama 35294, United States",
-              "ror": "008s83205"
             }
           ],
           "corresponding": false,
           "name": "Martin K. Jones",
-          "openalex": null,
-          "orcid": null,
+          "openalex": "A5106071313",
+          "orcid": "0009-0000-0443-9086",
           "staff": null
         },
         {
@@ -88,12 +82,6 @@
               "country": "US",
               "name": "University of Washington",
               "raw": "University of Washington, Seattle, Washington, United States, 98109",
-              "ror": "00cvxb145"
-            },
-            {
-              "country": "US",
-              "name": "University of Washington",
-              "raw": "Department of Medicine, University of Washington, Seattle, Washington 98109, United States",
               "ror": "00cvxb145"
             }
           ],
@@ -109,12 +97,6 @@
               "country": "US",
               "name": "University of Washington",
               "raw": "University of Washington, Seattle, Washington, United States, 98109",
-              "ror": "00cvxb145"
-            },
-            {
-              "country": "US",
-              "name": "University of Washington",
-              "raw": "Department of Medicine, University of Washington, Seattle, Washington 98109, United States",
               "ror": "00cvxb145"
             }
           ],
@@ -189,5 +171,5 @@
     "included": true,
     "since": "2026-09-20"
   },
-  "updated": "2026-11-21"
+  "updated": "2026-12-07"
 }

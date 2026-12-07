@@ -211,12 +211,6 @@
             },
             {
               "country": "US",
-              "name": "Institute for Systems Biology",
-              "raw": "Institute for Systems Biology, Seattle, Washington",
-              "ror": "02tpgw303"
-            },
-            {
-              "country": "US",
               "name": "University of Washington",
               "raw": "Molecular and Cellular Biology Program, University of Washington, Seattle, Washington",
               "ror": "00cvxb145"
@@ -238,7 +232,7 @@
             }
           ],
           "corresponding": false,
-          "name": "Jennifer J. Smith",
+          "name": "Jennifer Joy Smith",
           "openalex": "A5102771689",
           "orcid": "0000-0001-5780-7209",
           "staff": null
@@ -431,5 +425,5 @@
     "included": true,
     "since": "2026-09-20"
   },
-  "updated": "2026-11-21"
+  "updated": "2026-12-07"
 }

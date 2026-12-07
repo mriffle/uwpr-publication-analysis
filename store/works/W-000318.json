@@ -168,8 +168,8 @@
           ],
           "corresponding": false,
           "name": "Jack Freestone",
-          "openalex": "A5088573105",
-          "orcid": "0009-0008-2983-6676",
+          "openalex": "A5084489991",
+          "orcid": "0000-0002-7503-7540",
           "staff": null
         },
         {
@@ -498,5 +498,5 @@
     "included": true,
     "since": "2026-09-20"
   },
-  "updated": "2026-11-21"
+  "updated": "2026-12-07"
 }

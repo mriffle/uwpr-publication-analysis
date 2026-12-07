@@ -253,7 +253,7 @@
           "corresponding": false,
           "name": "Guillaume B. E. Stewart-Jones",
           "openalex": "A5012439935",
-          "orcid": "0000-0002-2440-3790",
+          "orcid": "0009-0009-9645-9556",
           "staff": null
         },
         {
@@ -374,7 +374,7 @@
       },
       "kind": "article",
       "oa": {
-        "license": "cc-by",
+        "license": "public-domain",
         "status": "gold",
         "url": "https://doi.org/10.7554/elife.37688"
       },
@@ -388,7 +388,7 @@
         {
           "domain": "Life Sciences",
           "field": "Immunology and Microbiology",
-          "score": 0.9945999979972839,
+          "score": 0.9940999746322632,
           "subfield": "Virology",
           "topic": "HIV Research and Treatment"
         },
@@ -423,5 +423,5 @@
     "included": true,
     "since": "2026-09-20"
   },
-  "updated": "2026-11-21"
+  "updated": "2026-12-07"
 }

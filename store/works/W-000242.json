@@ -175,7 +175,7 @@
               "ror": "00cvxb145"
             }
           ],
-          "corresponding": false,
+          "corresponding": true,
           "name": "Yi He",
           "openalex": "A5054938728",
           "orcid": "0000-0002-5565-5579",
@@ -196,7 +196,7 @@
               "ror": null
             }
           ],
-          "corresponding": false,
+          "corresponding": true,
           "name": "Graziella E. Ronsein",
           "openalex": "A5078844747",
           "orcid": "0000-0002-2340-6770",
@@ -381,8 +381,8 @@
       "kind": "article",
       "oa": {
         "license": null,
-        "status": "bronze",
-        "url": "https://doi.org/10.1161/circresaha.120.317178"
+        "status": "green",
+        "url": "https://europepmc.org/articles/PMC7554159"
       },
       "published": "2020-08-21",
       "retracted": false,
@@ -429,5 +429,5 @@
     "included": true,
     "since": "2026-09-20"
   },
-  "updated": "2026-11-21"
+  "updated": "2026-12-07"
 }

@@ -300,8 +300,8 @@
       "kind": "article",
       "oa": {
         "license": null,
-        "status": "bronze",
-        "url": "https://doi.org/10.1038/nsmb.3293"
+        "status": "green",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5515730/"
       },
       "published": "2016-09-12",
       "retracted": false,
@@ -348,5 +348,5 @@
     "included": true,
     "since": "2026-09-20"
   },
-  "updated": "2026-11-21"
+  "updated": "2026-12-07"
 }

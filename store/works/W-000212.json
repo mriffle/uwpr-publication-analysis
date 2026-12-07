@@ -341,8 +341,8 @@
       "kind": "article",
       "oa": {
         "license": null,
-        "status": "bronze",
-        "url": "https://doi.org/10.1038/s41594-019-0233-y"
+        "status": "green",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6554059/"
       },
       "published": "2019-06-01",
       "retracted": false,
@@ -389,5 +389,5 @@
     "included": true,
     "since": "2026-09-20"
   },
-  "updated": "2026-11-21"
+  "updated": "2026-12-07"
 }

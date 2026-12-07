@@ -120,7 +120,7 @@
             }
           ],
           "corresponding": false,
-          "name": "Ilona Babenko",
+          "name": "Ilona M. Babenko",
           "openalex": "A5112384425",
           "orcid": null,
           "staff": null
@@ -278,7 +278,7 @@
         {
           "domain": "Life Sciences",
           "field": "Biochemistry, Genetics and Molecular Biology",
-          "score": 0.38749998807907104,
+          "score": 0.37869998812675476,
           "subfield": "Molecular Biology",
           "topic": "Bioinformatics and Genomic Networks"
         },
@@ -287,12 +287,12 @@
           "field": "Biochemistry, Genetics and Molecular Biology",
           "score": 0.15440000593662262,
           "subfield": "Molecular Biology",
-          "topic": "Epigenetics and DNA Methylation"
+          "topic": "Genomics and Chromatin Dynamics"
         },
         {
           "domain": "Life Sciences",
           "field": "Biochemistry, Genetics and Molecular Biology",
-          "score": 0.15209999680519104,
+          "score": 0.15230000019073486,
           "subfield": "Molecular Biology",
           "topic": "Single-cell and spatial transcriptomics"
         }
@@ -529,5 +529,5 @@
     "included": true,
     "since": "2026-09-20"
   },
-  "updated": "2026-11-21"
+  "updated": "2026-12-07"
 }

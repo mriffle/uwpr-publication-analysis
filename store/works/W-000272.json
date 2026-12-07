@@ -246,21 +246,21 @@
         {
           "domain": "Physical Sciences",
           "field": "Engineering",
-          "score": 0.9984999895095825,
+          "score": 0.9980000257492065,
           "subfield": "Biomedical Engineering",
           "topic": "Biosensors and Analytical Detection"
         },
         {
           "domain": "Health Sciences",
           "field": "Medicine",
-          "score": 0.0007999999797903001,
+          "score": 0.000699999975040555,
           "subfield": "Infectious Diseases",
           "topic": "SARS-CoV-2 detection and testing"
         },
         {
           "domain": "Physical Sciences",
           "field": "Engineering",
-          "score": 0.0005000000237487257,
+          "score": 0.0006000000284984708,
           "subfield": "Biomedical Engineering",
           "topic": "Microfluidic and Capillary Electrophoresis Applications"
         }
@@ -281,5 +281,5 @@
     "included": true,
     "since": "2026-09-20"
   },
-  "updated": "2026-11-21"
+  "updated": "2026-12-07"
 }

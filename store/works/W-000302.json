@@ -256,8 +256,8 @@
             }
           ],
           "corresponding": false,
-          "name": "Ellen B. Riddle",
-          "openalex": null,
+          "name": "Ellen Riddle",
+          "openalex": "A5055429508",
           "orcid": null,
           "staff": null
         },
@@ -428,5 +428,5 @@
     "included": true,
     "since": "2026-09-20"
   },
-  "updated": "2026-11-21"
+  "updated": "2026-12-07"
 }

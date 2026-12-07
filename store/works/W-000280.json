@@ -223,9 +223,9 @@
       },
       "kind": "article",
       "oa": {
-        "license": "cc-by",
+        "license": null,
         "status": "green",
-        "url": "https://doi.org/10.26434/chemrxiv-2022-3c75n"
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/10166710"
       },
       "published": "2023-01-17",
       "retracted": false,
@@ -440,5 +440,5 @@
     "included": true,
     "since": "2026-09-20"
   },
-  "updated": "2026-11-21"
+  "updated": "2026-12-07"
 }

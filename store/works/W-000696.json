@@ -86,12 +86,6 @@
             {
               "country": "US",
               "name": "University of Wyoming",
-              "raw": "Department of Molecular Biology, College of Agriculture, Life Sciences and Natural Resources, University of Wyoming, Laramie, Wyoming, United States of America",
-              "ror": "01485tq96"
-            },
-            {
-              "country": "US",
-              "name": "University of Wyoming",
               "raw": "College of Agriculture, Life Sciences and Natural Resources, University of Wyoming 1 Department of Molecular Biology , , Laramie 82071-3944, WY , USA",
               "ror": "01485tq96"
             }
@@ -104,12 +98,6 @@
         },
         {
           "affiliations": [
-            {
-              "country": "US",
-              "name": "University of Washington",
-              "raw": "Department of Biochemistry, University of Washington, Seattle, United States of America",
-              "ror": "00cvxb145"
-            },
             {
               "country": "US",
               "name": "University of Washington",
@@ -128,12 +116,6 @@
             {
               "country": "US",
               "name": "University of Wyoming",
-              "raw": "Department of Molecular Biology, College of Agriculture, Life Sciences and Natural Resources, University of Wyoming, Laramie, Wyoming, United States of America",
-              "ror": "01485tq96"
-            },
-            {
-              "country": "US",
-              "name": "University of Wyoming",
               "raw": "College of Agriculture, Life Sciences and Natural Resources, University of Wyoming 1 Department of Molecular Biology , , Laramie 82071-3944, WY , USA",
               "ror": "01485tq96"
             }
@@ -146,12 +128,6 @@
         },
         {
           "affiliations": [
-            {
-              "country": "US",
-              "name": "University of Wyoming",
-              "raw": "Department of Molecular Biology, College of Agriculture, Life Sciences and Natural Resources, University of Wyoming, Laramie, Wyoming, United States of America",
-              "ror": "01485tq96"
-            },
             {
               "country": "US",
               "name": "University of Wyoming",
@@ -170,12 +146,6 @@
             {
               "country": "US",
               "name": "University of Wyoming",
-              "raw": "Department of Molecular Biology, College of Agriculture, Life Sciences and Natural Resources, University of Wyoming, Laramie, Wyoming, United States of America",
-              "ror": "01485tq96"
-            },
-            {
-              "country": "US",
-              "name": "University of Wyoming",
               "raw": "College of Agriculture, Life Sciences and Natural Resources, University of Wyoming 1 Department of Molecular Biology , , Laramie 82071-3944, WY , USA",
               "ror": "01485tq96"
             }
@@ -191,12 +161,6 @@
             {
               "country": "US",
               "name": "University of Washington",
-              "raw": "Department of Biochemistry, University of Washington, Seattle, United States of America",
-              "ror": "00cvxb145"
-            },
-            {
-              "country": "US",
-              "name": "University of Washington",
               "raw": "University of Washington 2 Department of Biochemistry , , Seattle 98195-7350 , WA, USA",
               "ror": "00cvxb145"
             }
@@ -209,12 +173,6 @@
         },
         {
           "affiliations": [
-            {
-              "country": "US",
-              "name": "University of Wyoming",
-              "raw": "Department of Molecular Biology, College of Agriculture, Life Sciences and Natural Resources, University of Wyoming, Laramie, Wyoming, United States of America",
-              "ror": "01485tq96"
-            },
             {
               "country": "US",
               "name": "University of Wyoming",
@@ -293,5 +251,5 @@
     "included": true,
     "since": "2026-09-20"
   },
-  "updated": "2026-11-21"
+  "updated": "2026-12-07"
 }

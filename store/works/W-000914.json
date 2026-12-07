@@ -185,23 +185,23 @@
         {
           "domain": "Life Sciences",
           "field": "Neuroscience",
-          "score": 0.9848999977111816,
+          "score": 0.9833999872207642,
           "subfield": "Cellular and Molecular Neuroscience",
           "topic": "Alzheimer's disease research and treatments"
         },
         {
           "domain": "Health Sciences",
           "field": "Medicine",
-          "score": 0.009800000116229057,
+          "score": 0.008200000040233135,
           "subfield": "Psychiatry and Mental health",
           "topic": "Dementia and Cognitive Impairment Research"
         },
         {
           "domain": "Life Sciences",
           "field": "Neuroscience",
-          "score": 0.00139999995008111,
+          "score": 0.0020000000949949026,
           "subfield": "Neurology",
-          "topic": "Neuroinflammation and Neurodegeneration Mechanisms"
+          "topic": "Barrier Structure and Function Studies"
         }
       ],
       "venue": {
@@ -220,5 +220,5 @@
     "included": true,
     "since": "2026-11-21"
   },
-  "updated": "2026-11-21"
+  "updated": "2026-12-07"
 }

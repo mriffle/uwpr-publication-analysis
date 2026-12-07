@@ -309,7 +309,7 @@
       "sources": {
         "openalex": "2026-11-21"
       },
-      "title": "Pacific geoduck ( Panopea generosa ) resilience to natural pH variation",
+      "title": "Pacific geoduck (Panopea generosa) resilience to natural pH variation",
       "topics": [
         {
           "domain": "Physical Sciences",
@@ -349,5 +349,5 @@
     "included": true,
     "since": "2026-09-20"
   },
-  "updated": "2026-11-21"
+  "updated": "2026-12-07"
 }

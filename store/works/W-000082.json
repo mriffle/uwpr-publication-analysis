@@ -372,8 +372,8 @@
       },
       "kind": "article",
       "oa": {
-        "license": "cc-by",
-        "status": "hybrid",
+        "license": null,
+        "status": "bronze",
         "url": "https://doi.org/10.1021/pr201117w"
       },
       "published": "2012-02-08",
@@ -421,5 +421,5 @@
     "included": true,
     "since": "2026-09-20"
   },
-  "updated": "2026-11-21"
+  "updated": "2026-12-07"
 }

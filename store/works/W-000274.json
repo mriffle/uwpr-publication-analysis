@@ -269,26 +269,26 @@
       "sources": {
         "openalex": "2026-11-21"
       },
-      "title": "Proteomic response of early juvenile Pacific oysters ( Crassostrea gigas ) to temperature",
+      "title": "Proteomic response of early juvenile Pacific oysters (Crassostrea gigas) to temperature",
       "topics": [
         {
           "domain": "Life Sciences",
           "field": "Agricultural and Biological Sciences",
-          "score": 0.6021000146865845,
+          "score": 0.5547000169754028,
           "subfield": "Aquatic Science",
           "topic": "Marine Bivalve and Aquaculture Studies"
         },
         {
           "domain": "Physical Sciences",
           "field": "Environmental Science",
-          "score": 0.38499999046325684,
+          "score": 0.4323999881744385,
           "subfield": "Ecology",
           "topic": "Physiological and biochemical adaptations"
         },
         {
           "domain": "Physical Sciences",
           "field": "Environmental Science",
-          "score": 0.0031999999191612005,
+          "score": 0.0032999999821186066,
           "subfield": "Health, Toxicology and Mutagenesis",
           "topic": "Environmental Toxicology and Ecotoxicology"
         }
@@ -309,5 +309,5 @@
     "included": true,
     "since": "2026-09-20"
   },
-  "updated": "2026-11-21"
+  "updated": "2026-12-07"
 }

@@ -117,7 +117,7 @@
           "corresponding": false,
           "name": "Veronika A. Glukhova",
           "openalex": "A5040676733",
-          "orcid": "0000-0001-7611-5419",
+          "orcid": null,
           "staff": null
         },
         {
@@ -146,7 +146,7 @@
           ],
           "corresponding": false,
           "name": "Phuong Truong",
-          "openalex": null,
+          "openalex": "A5113862628",
           "orcid": null,
           "staff": null
         },
@@ -371,5 +371,5 @@
     "included": true,
     "since": "2026-09-20"
   },
-  "updated": "2026-11-21"
+  "updated": "2026-12-07"
 }

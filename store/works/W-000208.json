@@ -92,7 +92,7 @@
             }
           ],
           "corresponding": true,
-          "name": "Stefan J. Green",
+          "name": "Stefan Joshua Green",
           "openalex": "A5043914301",
           "orcid": "0000-0003-2781-359X",
           "staff": null
@@ -713,7 +713,7 @@
             }
           ],
           "corresponding": false,
-          "name": "VIVIAN Y. H. HOOK",
+          "name": "Vivian Y. H. Hook",
           "openalex": "A5075467879",
           "orcid": "0000-0001-6461-7024",
           "staff": null
@@ -803,8 +803,8 @@
             }
           ],
           "corresponding": false,
-          "name": "Sarah B. Lumpkins",
-          "openalex": "A5023113387",
+          "name": "Sarah Lumpkins",
+          "openalex": "A5046942419",
           "orcid": null,
           "staff": null
         },
@@ -1407,5 +1407,5 @@
     "included": true,
     "since": "2026-09-20"
   },
-  "updated": "2026-11-21"
+  "updated": "2026-12-07"
 }

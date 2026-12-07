@@ -1,0 +1,260 @@
+{
+  "aliases": [],
+  "canonical": "R-000934",
+  "created": "2026-12-07",
+  "discovery": [
+    {
+      "channel": "D2",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07",
+      "record": "R-000934"
+    }
+  ],
+  "evidence": [
+    {
+      "criterion": 4,
+      "detail": {
+        "phrase": "Washington Proteomics Resource",
+        "query_date": "2026-12-07"
+      },
+      "excerpt": null,
+      "first_seen": "2026-12-07",
+      "label": "Phrase found in OpenAlex's full-text index of the paper",
+      "last_seen": "2026-12-07",
+      "record": "R-000934",
+      "rule": "R6",
+      "rule_version": "2026-09-26.1",
+      "section": "full-text index",
+      "source": {
+        "cache": null,
+        "name": "OpenAlex",
+        "retrieved": "2026-12-07",
+        "url": "https://api.openalex.org/works?filter=fulltext.search:%22Washington%20Proteomics%20Resource%22,doi:10.1101%2F501908"
+      }
+    },
+    {
+      "criterion": 4,
+      "detail": {
+        "phrase": "Washington's Proteomics Resource",
+        "query_date": "2026-12-07"
+      },
+      "excerpt": null,
+      "first_seen": "2026-12-07",
+      "label": "Phrase found in OpenAlex's full-text index of the paper",
+      "last_seen": "2026-12-07",
+      "record": "R-000934",
+      "rule": "R6",
+      "rule_version": "2026-09-26.1",
+      "section": "full-text index",
+      "source": {
+        "cache": null,
+        "name": "OpenAlex",
+        "retrieved": "2026-12-07",
+        "url": "https://api.openalex.org/works?filter=fulltext.search:%22Washington%27s%20Proteomics%20Resource%22,doi:10.1101%2F501908"
+      }
+    }
+  ],
+  "id": "W-000930",
+  "records": [
+    {
+      "abstract": null,
+      "authors": [
+        {
+          "affiliations": [
+            {
+              "country": null,
+              "name": null,
+              "raw": "Canada’s Michael Smith Genome Sciences Centre, BC Cancer, Vancouver, British Columbia, Canada, V5Z 1L3",
+              "ror": null
+            },
+            {
+              "country": null,
+              "name": null,
+              "raw": "Department of Molecular Oncology, BC Cancer, Vancouver, British Columbia, Canada, V5Z 1L3",
+              "ror": null
+            },
+            {
+              "country": null,
+              "name": null,
+              "raw": "Canada’s Michael Smith Genome Sciences Centre, BC Cancer, Vancouver, British Columbia, Canada, V5Z L3",
+              "ror": null
+            }
+          ],
+          "corresponding": false,
+          "name": "Christopher S. Hughes",
+          "openalex": "A5087381814",
+          "orcid": "0000-0002-6980-4459",
+          "staff": null
+        },
+        {
+          "affiliations": [
+            {
+              "country": "CA",
+              "name": "Vancouver Prostate Centre",
+              "raw": "Vancouver Prostate Centre, Vancouver, British Columbia, Canada, V6H 3Z6",
+              "ror": "04skhpe58"
+            },
+            {
+              "country": "CA",
+              "name": "Vancouver Prostate Centre",
+              "raw": "Vancouver Prostate Centre, Vancouver, British Columbia, Canada, V6H Z6",
+              "ror": "04skhpe58"
+            }
+          ],
+          "corresponding": false,
+          "name": "Hans H. Adomat",
+          "openalex": "A5052295498",
+          "orcid": "0009-0006-5673-9711",
+          "staff": null
+        },
+        {
+          "affiliations": [
+            {
+              "country": "CA",
+              "name": "Vancouver Prostate Centre",
+              "raw": "Vancouver Prostate Centre, Vancouver, British Columbia, Canada, V6H 3Z6",
+              "ror": "04skhpe58"
+            },
+            {
+              "country": "CA",
+              "name": "Vancouver Prostate Centre",
+              "raw": "Vancouver Prostate Centre, Vancouver, British Columbia, Canada, V6H Z6",
+              "ror": "04skhpe58"
+            }
+          ],
+          "corresponding": false,
+          "name": "Stéphane LeBihan",
+          "openalex": "A5112411603",
+          "orcid": "0000-0003-0648-8695",
+          "staff": null
+        },
+        {
+          "affiliations": [
+            {
+              "country": "CA",
+              "name": "University of British Columbia",
+              "raw": "Department of Urologic Sciences, University of British Columbia, Vancouver, British Columbia, Canada, V5Z 1M9",
+              "ror": "03rmrcq20"
+            },
+            {
+              "country": "CA",
+              "name": "Vancouver Prostate Centre",
+              "raw": "Vancouver Prostate Centre, Vancouver, British Columbia, Canada, V6H 3Z6",
+              "ror": "04skhpe58"
+            },
+            {
+              "country": "CA",
+              "name": "Vancouver Prostate Centre",
+              "raw": "Vancouver Prostate Centre, Vancouver, British Columbia, Canada, V6H Z6",
+              "ror": "04skhpe58"
+            }
+          ],
+          "corresponding": false,
+          "name": "Colin C. Collins",
+          "openalex": "A5050325886",
+          "orcid": "0000-0001-6148-6110",
+          "staff": null
+        },
+        {
+          "affiliations": [
+            {
+              "country": null,
+              "name": null,
+              "raw": "Department of Molecular Oncology, BC Cancer, Vancouver, British Columbia, Canada, V5Z 1L3",
+              "ror": null
+            }
+          ],
+          "corresponding": false,
+          "name": "Poul H. B. Sorensen",
+          "openalex": "A5083608565",
+          "orcid": "0000-0001-7447-2199",
+          "staff": null
+        },
+        {
+          "affiliations": [
+            {
+              "country": null,
+              "name": null,
+              "raw": "Canada’s Michael Smith Genome Sciences Centre, BC Cancer, Vancouver, British Columbia, Canada, V5Z 1L3",
+              "ror": null
+            },
+            {
+              "country": "CA",
+              "name": "University of British Columbia",
+              "raw": "Department of Medical Genetics, University of British Columbia, Vancouver, British Columbia, Canada, V6T 1Z3",
+              "ror": "03rmrcq20"
+            }
+          ],
+          "corresponding": true,
+          "name": "Gregg B. Morin",
+          "openalex": "A5036450315",
+          "orcid": "0000-0001-8949-4374",
+          "staff": null
+        }
+      ],
+      "fulltext": {
+        "cache": null,
+        "checked": "2026-12-07",
+        "recheck_after": "2027-03-07",
+        "status": "unavailable"
+      },
+      "id": "R-000934",
+      "ids": {
+        "doi": "10.1101/501908",
+        "openalex": "W2904132651",
+        "pmcid": null,
+        "pmid": null
+      },
+      "kind": "preprint",
+      "oa": {
+        "license": "cc-by-nc-nd",
+        "status": "green",
+        "url": "https://doi.org/10.1101/501908"
+      },
+      "published": "2018-12-19",
+      "retracted": false,
+      "sources": {
+        "openalex": "2026-12-07"
+      },
+      "title": "High-flow Nano-chromatography Columns Facilitate Rapid and High-quality Proteome Analysis on Standard Nano-LC Hardware",
+      "topics": [
+        {
+          "domain": "Physical Sciences",
+          "field": "Chemistry",
+          "score": 0.9976000189781189,
+          "subfield": "Spectroscopy",
+          "topic": "Advanced Proteomics Techniques and Applications"
+        },
+        {
+          "domain": "Physical Sciences",
+          "field": "Chemistry",
+          "score": 0.0013000000035390258,
+          "subfield": "Spectroscopy",
+          "topic": "Mass Spectrometry Techniques and Applications"
+        },
+        {
+          "domain": "Physical Sciences",
+          "field": "Chemistry",
+          "score": 0.0003000000142492354,
+          "subfield": "Analytical Chemistry",
+          "topic": "Analytical Chemistry and Chromatography"
+        }
+      ],
+      "venue": {
+        "issn_l": null,
+        "name": "bioRxiv (Cold Spring Harbor Laboratory)",
+        "publisher": "Cold Spring Harbor Laboratory"
+      },
+      "version_link": null,
+      "year": 2018
+    }
+  ],
+  "rule_version": "2026-09-26.1",
+  "schema": 1,
+  "status": {
+    "basis": "rules",
+    "included": true,
+    "since": "2026-12-07"
+  },
+  "updated": "2026-12-07"
+}

@@ -515,9 +515,9 @@
       },
       "kind": "article",
       "oa": {
-        "license": "cc-by",
+        "license": null,
         "status": "green",
-        "url": "https://doi.org/10.1101/2024.04.12.589318"
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11973981/"
       },
       "published": "2024-09-09",
       "retracted": false,
@@ -966,5 +966,5 @@
     "included": true,
     "since": "2026-09-20"
   },
-  "updated": "2026-11-21"
+  "updated": "2026-12-07"
 }

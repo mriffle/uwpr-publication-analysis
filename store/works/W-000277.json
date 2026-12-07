@@ -235,7 +235,7 @@
             }
           ],
           "corresponding": true,
-          "name": "Nuno Bandeira",
+          "name": "Nuno A. G. Bandeira",
           "openalex": "A5087034314",
           "orcid": "0000-0001-8385-3655",
           "staff": null
@@ -653,5 +653,5 @@
     "included": true,
     "since": "2026-09-20"
   },
-  "updated": "2026-11-21"
+  "updated": "2026-12-07"
 }

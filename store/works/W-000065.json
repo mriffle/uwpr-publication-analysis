@@ -189,7 +189,7 @@
       "oa": {
         "license": null,
         "status": "green",
-        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/3107871"
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3107871/"
       },
       "published": "2011-05-05",
       "retracted": false,
@@ -236,5 +236,5 @@
     "included": true,
     "since": "2026-09-20"
   },
-  "updated": "2026-11-21"
+  "updated": "2026-12-07"
 }

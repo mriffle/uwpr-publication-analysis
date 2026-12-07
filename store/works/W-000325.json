@@ -223,7 +223,7 @@
           "corresponding": false,
           "name": "Dorothy Lartey",
           "openalex": "A5116826247",
-          "orcid": null,
+          "orcid": "0000-0002-3655-9987",
           "staff": null
         },
         {
@@ -313,7 +313,7 @@
           "corresponding": false,
           "name": "Grace Siauw",
           "openalex": "A5116826248",
-          "orcid": null,
+          "orcid": "0009-0004-2506-8842",
           "staff": null
         },
         {
@@ -807,5 +807,5 @@
     "included": true,
     "since": "2026-09-20"
   },
-  "updated": "2026-11-21"
+  "updated": "2026-12-07"
 }

@@ -290,8 +290,8 @@
       "kind": "article",
       "oa": {
         "license": null,
-        "status": "bronze",
-        "url": "https://doi.org/10.1002/pmic.202400311"
+        "status": "green",
+        "url": "https://doi.org/10.22541/au.172728035.52818554/v1"
       },
       "published": "2024-12-08",
       "retracted": false,
@@ -338,5 +338,5 @@
     "included": true,
     "since": "2026-09-20"
   },
-  "updated": "2026-11-21"
+  "updated": "2026-12-07"
 }

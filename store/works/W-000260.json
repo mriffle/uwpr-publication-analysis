@@ -257,9 +257,9 @@
         {
           "affiliations": [],
           "corresponding": false,
-          "name": "Susan Massengill",
-          "openalex": "A5060379250",
-          "orcid": null,
+          "name": "Susan F. Massengill",
+          "openalex": "A5023311441",
+          "orcid": "0000-0002-3048-6983",
           "staff": null
         },
         {
@@ -335,5 +335,5 @@
     "included": true,
     "since": "2026-09-20"
   },
-  "updated": "2026-11-21"
+  "updated": "2026-12-07"
 }

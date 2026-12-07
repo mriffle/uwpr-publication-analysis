@@ -215,13 +215,7 @@
             {
               "country": "US",
               "name": "University of Washington",
-              "raw": "Department of Genome Sciences, University of Washington, Seattle, WA 98195, USA",
-              "ror": "00cvxb145"
-            },
-            {
-              "country": "US",
-              "name": "University of Washington",
-              "raw": "Department of Genome Sciences University of Washington Seattle WA USA",
+              "raw": "Department of Genome Sciences, University of Washington, Seattle, WA, USA",
               "ror": "00cvxb145"
             }
           ],
@@ -236,13 +230,7 @@
             {
               "country": "US",
               "name": "University of Washington",
-              "raw": "Department of Genome Sciences, University of Washington, Seattle, WA 98195, USA",
-              "ror": "00cvxb145"
-            },
-            {
-              "country": "US",
-              "name": "University of Washington",
-              "raw": "Department of Genome Sciences University of Washington Seattle WA USA",
+              "raw": "Department of Genome Sciences, University of Washington, Seattle, WA, USA",
               "ror": "00cvxb145"
             }
           ],
@@ -257,13 +245,7 @@
             {
               "country": "US",
               "name": "University of Washington",
-              "raw": "Department of Genome Sciences, University of Washington, Seattle, WA 98195, USA",
-              "ror": "00cvxb145"
-            },
-            {
-              "country": "US",
-              "name": "University of Washington",
-              "raw": "Department of Genome Sciences University of Washington Seattle WA USA",
+              "raw": "Department of Genome Sciences, University of Washington, Seattle, WA, USA",
               "ror": "00cvxb145"
             }
           ],
@@ -278,13 +260,7 @@
             {
               "country": "US",
               "name": "University of Washington",
-              "raw": "Department of Genome Sciences, University of Washington, Seattle, WA 98195, USA",
-              "ror": "00cvxb145"
-            },
-            {
-              "country": "US",
-              "name": "University of Washington",
-              "raw": "Department of Genome Sciences University of Washington Seattle WA USA",
+              "raw": "Department of Genome Sciences, University of Washington, Seattle, WA, USA",
               "ror": "00cvxb145"
             }
           ],
@@ -310,7 +286,7 @@
       },
       "kind": "article",
       "oa": {
-        "license": "other-oa",
+        "license": "cc-by",
         "status": "gold",
         "url": "https://doi.org/10.15252/msb.20199021"
       },
@@ -506,5 +482,5 @@
     "included": true,
     "since": "2026-09-20"
   },
-  "updated": "2026-11-21"
+  "updated": "2026-12-07"
 }

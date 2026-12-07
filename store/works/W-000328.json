@@ -166,21 +166,21 @@
         {
           "domain": "Life Sciences",
           "field": "Immunology and Microbiology",
-          "score": 0.9320999979972839,
+          "score": 0.9092000126838684,
           "subfield": "Applied Microbiology and Biotechnology",
           "topic": "Microbial Natural Products and Biosynthesis"
         },
         {
           "domain": "Physical Sciences",
           "field": "Chemistry",
-          "score": 0.025599999353289604,
+          "score": 0.03550000116229057,
           "subfield": "Inorganic Chemistry",
           "topic": "Metal-Catalyzed Oxygenation Mechanisms"
         },
         {
           "domain": "Life Sciences",
           "field": "Biochemistry, Genetics and Molecular Biology",
-          "score": 0.004800000227987766,
+          "score": 0.0066999997943639755,
           "subfield": "Structural Biology",
           "topic": "Enzyme Structure and Function"
         }
@@ -201,5 +201,5 @@
     "included": true,
     "since": "2026-09-20"
   },
-  "updated": "2026-11-21"
+  "updated": "2026-12-07"
 }

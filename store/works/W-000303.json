@@ -65,8 +65,8 @@
             }
           ],
           "corresponding": false,
-          "name": "Jamie Morris",
-          "openalex": null,
+          "name": "Jamie C Morris",
+          "openalex": "A5025937616",
           "orcid": null,
           "staff": null
         },
@@ -172,7 +172,7 @@
           "corresponding": false,
           "name": "Irina Vasilievna Novikova",
           "openalex": "A5101877022",
-          "orcid": "0000-0001-5503-0213",
+          "orcid": "0000-0001-8433-9092",
           "staff": null
         },
         {
@@ -206,7 +206,7 @@
             }
           ],
           "corresponding": false,
-          "name": "AMY SANGHAVI SHAH",
+          "name": "Amy Sanghavi Shah",
           "openalex": "A5047114937",
           "orcid": "0000-0001-7297-139X",
           "staff": null
@@ -381,5 +381,5 @@
     "included": true,
     "since": "2026-09-20"
   },
-  "updated": "2026-11-21"
+  "updated": "2026-12-07"
 }

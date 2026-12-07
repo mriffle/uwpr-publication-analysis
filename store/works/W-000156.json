@@ -275,7 +275,7 @@
             }
           ],
           "corresponding": false,
-          "name": "ALICE E. WIEDEMAN",
+          "name": "Alice E. Wiedeman",
           "openalex": "A5076146919",
           "orcid": "0000-0001-7329-7288",
           "staff": null
@@ -381,5 +381,5 @@
     "included": true,
     "since": "2026-09-20"
   },
-  "updated": "2026-11-21"
+  "updated": "2026-12-07"
 }

@@ -176,9 +176,9 @@
       },
       "kind": "article",
       "oa": {
-        "license": null,
+        "license": "other-oa",
         "status": "green",
-        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4636116/"
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/4636116"
       },
       "published": "2015-06-15",
       "retracted": false,
@@ -225,5 +225,5 @@
     "included": true,
     "since": "2026-09-20"
   },
-  "updated": "2026-11-21"
+  "updated": "2026-12-07"
 }

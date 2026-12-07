@@ -317,8 +317,8 @@
           ],
           "corresponding": false,
           "name": "Michael J. Watson",
-          "openalex": null,
-          "orcid": null,
+          "openalex": "A5025857695",
+          "orcid": "0000-0002-5181-2055",
           "staff": null
         },
         {
@@ -815,5 +815,5 @@
     "included": true,
     "since": "2026-09-20"
   },
-  "updated": "2026-11-21"
+  "updated": "2026-12-07"
 }

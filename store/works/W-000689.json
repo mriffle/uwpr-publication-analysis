@@ -212,21 +212,21 @@
         {
           "domain": "Health Sciences",
           "field": "Medicine",
-          "score": 0.7860999703407288,
+          "score": 0.7886000275611877,
           "subfield": "Rheumatology",
           "topic": "Systemic Lupus Erythematosus Research"
         },
         {
           "domain": "Life Sciences",
           "field": "Immunology and Microbiology",
-          "score": 0.0731000006198883,
+          "score": 0.0560000017285347,
           "subfield": "Immunology",
           "topic": "interferon and immune responses"
         },
         {
           "domain": "Life Sciences",
           "field": "Biochemistry, Genetics and Molecular Biology",
-          "score": 0.045099999755620956,
+          "score": 0.05000000074505806,
           "subfield": "Genetics",
           "topic": "Chromosomal and Genetic Variations"
         }
@@ -247,5 +247,5 @@
     "included": true,
     "since": "2026-09-20"
   },
-  "updated": "2026-11-21"
+  "updated": "2026-12-07"
 }

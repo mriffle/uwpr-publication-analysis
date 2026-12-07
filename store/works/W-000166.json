@@ -288,21 +288,21 @@
         {
           "domain": "Life Sciences",
           "field": "Neuroscience",
-          "score": 0.9262999892234802,
+          "score": 0.9307000041007996,
           "subfield": "Cellular and Molecular Neuroscience",
           "topic": "Alzheimer's disease research and treatments"
         },
         {
           "domain": "Physical Sciences",
           "field": "Chemistry",
-          "score": 0.03929999843239784,
+          "score": 0.03319999948143959,
           "subfield": "Spectroscopy",
           "topic": "Mass Spectrometry Techniques and Applications"
         },
         {
           "domain": "Health Sciences",
           "field": "Medicine",
-          "score": 0.018300000578165054,
+          "score": 0.019700000062584877,
           "subfield": "Psychiatry and Mental health",
           "topic": "Dementia and Cognitive Impairment Research"
         }
@@ -323,5 +323,5 @@
     "included": true,
     "since": "2026-09-20"
   },
-  "updated": "2026-11-21"
+  "updated": "2026-12-07"
 }

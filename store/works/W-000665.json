@@ -205,8 +205,8 @@
       "kind": "article",
       "oa": {
         "license": null,
-        "status": "bronze",
-        "url": "https://doi.org/10.1161/circresaha.117.311159"
+        "status": "green",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5659937/"
       },
       "published": "2017-08-23",
       "retracted": false,
@@ -253,5 +253,5 @@
     "included": true,
     "since": "2026-09-20"
   },
-  "updated": "2026-11-21"
+  "updated": "2026-12-07"
 }

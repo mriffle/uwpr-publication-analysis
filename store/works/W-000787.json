@@ -24,29 +24,6 @@
   ],
   "evidence": [
     {
-      "criterion": 1,
-      "detail": {
-        "first_seen": "2026-09-20",
-        "last_seen": "2026-11-21",
-        "list_key": "list:older:b47a5fb974d5",
-        "page": "older"
-      },
-      "excerpt": null,
-      "first_seen": "2026-09-20",
-      "label": "Listed on UWPR's publications page",
-      "last_seen": "2026-11-21",
-      "record": "R-000787",
-      "rule": "R1",
-      "rule_version": "2026-09-26.1",
-      "section": "official list",
-      "source": {
-        "cache": null,
-        "name": "UWPR website",
-        "retrieved": "2026-11-21",
-        "url": "https://proteomicsresource.washington.edu/publications/older/"
-      }
-    },
-    {
       "criterion": 2,
       "detail": {
         "field": "awards[].funder_award_id"
@@ -215,5 +192,5 @@
     "included": true,
     "since": "2026-09-20"
   },
-  "updated": "2026-11-21"
+  "updated": "2026-12-07"
 }

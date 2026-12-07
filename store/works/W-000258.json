@@ -96,7 +96,7 @@
           ],
           "corresponding": false,
           "name": "Farah Kramer",
-          "openalex": null,
+          "openalex": "A5062756168",
           "orcid": null,
           "staff": null
         },
@@ -110,8 +110,8 @@
             }
           ],
           "corresponding": false,
-          "name": "Vishal Kothari",
-          "openalex": null,
+          "name": "Vishal M Kothari",
+          "openalex": "A5069920186",
           "orcid": "0000-0002-3612-8810",
           "staff": null
         },
@@ -126,7 +126,7 @@
           ],
           "corresponding": false,
           "name": "Shelley Barnhart",
-          "openalex": null,
+          "openalex": "A5006973755",
           "orcid": "0000-0003-1829-9234",
           "staff": null
         },
@@ -141,8 +141,8 @@
           ],
           "corresponding": false,
           "name": "Carissa Thornock",
-          "openalex": null,
-          "orcid": null,
+          "openalex": "A5056890390",
+          "orcid": "0000-0002-8676-2748",
           "staff": null
         },
         {
@@ -185,9 +185,9 @@
             }
           ],
           "corresponding": false,
-          "name": "Tomas Vaisar",
-          "openalex": null,
-          "orcid": null,
+          "name": "Tomáš Vaisar",
+          "openalex": "A5085075726",
+          "orcid": "0000-0002-7406-6606",
           "staff": null
         },
         {
@@ -201,8 +201,8 @@
           ],
           "corresponding": false,
           "name": "Jay W. Heinecke",
-          "openalex": null,
-          "orcid": null,
+          "openalex": "A5035595391",
+          "orcid": "0000-0001-5246-0007",
           "staff": null
         },
         {
@@ -243,7 +243,7 @@
           ],
           "corresponding": false,
           "name": "Ira J. Goldberg",
-          "openalex": null,
+          "openalex": "A5066507748",
           "orcid": "0000-0002-8701-2201",
           "staff": null
         },
@@ -333,5 +333,5 @@
     "included": true,
     "since": "2026-09-20"
   },
-  "updated": "2026-11-21"
+  "updated": "2026-12-07"
 }

@@ -155,8 +155,8 @@
             }
           ],
           "corresponding": false,
-          "name": "Chung-Ying Huang",
-          "openalex": "A5110138771",
+          "name": "Chung‐Ying Huang",
+          "openalex": "A5104311760",
           "orcid": null,
           "staff": null
         },
@@ -384,5 +384,5 @@
     "included": true,
     "since": "2026-09-20"
   },
-  "updated": "2026-11-21"
+  "updated": "2026-12-07"
 }

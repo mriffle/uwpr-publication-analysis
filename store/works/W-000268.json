@@ -264,7 +264,7 @@
               "ror": "00cvxb145"
             }
           ],
-          "corresponding": true,
+          "corresponding": false,
           "name": "Trisha Nell Davis",
           "openalex": "A5022826364",
           "orcid": "0000-0003-4797-3152",
@@ -335,5 +335,5 @@
     "included": true,
     "since": "2026-09-20"
   },
-  "updated": "2026-11-21"
+  "updated": "2026-12-07"
 }

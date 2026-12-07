@@ -305,21 +305,21 @@
         {
           "domain": "Physical Sciences",
           "field": "Environmental Science",
-          "score": 0.6352999806404114,
+          "score": 0.5845000147819519,
           "subfield": "Environmental Chemistry",
           "topic": "Aquatic Ecosystems and Phytoplankton Dynamics"
         },
         {
           "domain": "Physical Sciences",
           "field": "Earth and Planetary Sciences",
-          "score": 0.2289000004529953,
+          "score": 0.25099998712539673,
           "subfield": "Oceanography",
           "topic": "Marine Plankton and Biogeochemistry"
         },
         {
           "domain": "Physical Sciences",
           "field": "Environmental Science",
-          "score": 0.07400000095367432,
+          "score": 0.10419999808073044,
           "subfield": "Ecology",
           "topic": "Microbial Community Ecology and Physiology"
         }
@@ -340,5 +340,5 @@
     "included": true,
     "since": "2026-09-20"
   },
-  "updated": "2026-11-21"
+  "updated": "2026-12-07"
 }

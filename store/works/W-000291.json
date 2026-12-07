@@ -196,21 +196,21 @@
         {
           "domain": "Health Sciences",
           "field": "Medicine",
-          "score": 0.4738999903202057,
+          "score": 0.48100000619888306,
           "subfield": "Cardiology and Cardiovascular Medicine",
           "topic": "Lipoproteins and Cardiovascular Health"
         },
         {
           "domain": "Life Sciences",
           "field": "Biochemistry, Genetics and Molecular Biology",
-          "score": 0.34380000829696655,
+          "score": 0.32519999146461487,
           "subfield": "Biochemistry",
           "topic": "Cholesterol and Lipid Metabolism"
         },
         {
           "domain": "Health Sciences",
           "field": "Medicine",
-          "score": 0.10499999672174454,
+          "score": 0.11209999769926071,
           "subfield": "Endocrinology, Diabetes and Metabolism",
           "topic": "Diabetes, Cardiovascular Risks, and Lipoproteins"
         }
@@ -231,5 +231,5 @@
     "included": true,
     "since": "2026-09-20"
   },
-  "updated": "2026-11-21"
+  "updated": "2026-12-07"
 }

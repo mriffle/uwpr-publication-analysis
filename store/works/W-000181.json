@@ -258,7 +258,7 @@
       "oa": {
         "license": null,
         "status": "green",
-        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/5790929"
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5790929/"
       },
       "published": "2017-11-01",
       "retracted": false,
@@ -270,21 +270,21 @@
         {
           "domain": "Health Sciences",
           "field": "Medicine",
-          "score": 0.4916999936103821,
+          "score": 0.5145999789237976,
           "subfield": "Infectious Diseases",
           "topic": "SARS-CoV-2 and COVID-19 Research"
         },
         {
           "domain": "Life Sciences",
           "field": "Agricultural and Biological Sciences",
-          "score": 0.48019999265670776,
+          "score": 0.45680001378059387,
           "subfield": "Animal Science and Zoology",
           "topic": "Animal Virus Infections Studies"
         },
         {
           "domain": "Health Sciences",
           "field": "Medicine",
-          "score": 0.004000000189989805,
+          "score": 0.0038999998942017555,
           "subfield": "Infectious Diseases",
           "topic": "Viral gastroenteritis research and epidemiology"
         }
@@ -305,5 +305,5 @@
     "included": true,
     "since": "2026-09-20"
   },
-  "updated": "2026-11-21"
+  "updated": "2026-12-07"
 }

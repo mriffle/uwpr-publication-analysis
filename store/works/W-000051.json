@@ -201,8 +201,8 @@
           ],
           "corresponding": false,
           "name": "Benjamin J. Bythell",
-          "openalex": "A5102843301",
-          "orcid": "0000-0002-0835-0772",
+          "openalex": "A5021915667",
+          "orcid": "0000-0002-3703-0751",
           "staff": null
         },
         {
@@ -285,5 +285,5 @@
     "included": true,
     "since": "2026-09-20"
   },
-  "updated": "2026-11-21"
+  "updated": "2026-12-07"
 }

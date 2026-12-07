@@ -65,12 +65,6 @@
               "name": "University of Washington",
               "raw": "Department of Genome Sciences, University of Washington, Seattle, Washington 98195, USA",
               "ror": "00cvxb145"
-            },
-            {
-              "country": "US",
-              "name": "University of Washington",
-              "raw": "Department of Biochemistry, University of Washington, Seattle, Washington 98195",
-              "ror": "00cvxb145"
             }
           ],
           "corresponding": false,
@@ -195,5 +189,5 @@
     "included": true,
     "since": "2026-09-20"
   },
-  "updated": "2026-11-21"
+  "updated": "2026-12-07"
 }

@@ -340,23 +340,23 @@
         {
           "domain": "Life Sciences",
           "field": "Immunology and Microbiology",
-          "score": 0.7958999872207642,
+          "score": 0.6410999894142151,
           "subfield": "Immunology",
           "topic": "Immunotherapy and Immune Responses"
         },
         {
           "domain": "Life Sciences",
           "field": "Immunology and Microbiology",
-          "score": 0.10180000215768814,
+          "score": 0.20309999585151672,
           "subfield": "Immunology",
           "topic": "Immune cells in cancer"
         },
         {
-          "domain": "Physical Sciences",
-          "field": "Engineering",
-          "score": 0.025200000032782555,
-          "subfield": "Biomedical Engineering",
-          "topic": "Nanoplatforms for cancer theranostics"
+          "domain": "Health Sciences",
+          "field": "Medicine",
+          "score": 0.03359999880194664,
+          "subfield": "Oncology",
+          "topic": "Cancer Immunotherapy and Biomarkers"
         }
       ],
       "venue": {
@@ -375,5 +375,5 @@
     "included": true,
     "since": "2026-09-20"
   },
-  "updated": "2026-11-21"
+  "updated": "2026-12-07"
 }

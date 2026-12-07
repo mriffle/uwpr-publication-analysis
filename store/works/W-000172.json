@@ -259,7 +259,7 @@
             }
           ],
           "corresponding": false,
-          "name": "Marc R. Van Gilst",
+          "name": "Marc Ryan Van Gilst",
           "openalex": "A5088525691",
           "orcid": "0000-0002-4511-7689",
           "staff": null
@@ -335,8 +335,8 @@
       "kind": "article",
       "oa": {
         "license": null,
-        "status": "bronze",
-        "url": "https://doi.org/10.1038/cdd.2017.101"
+        "status": "green",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5596417/"
       },
       "published": "2017-06-23",
       "retracted": false,
@@ -383,5 +383,5 @@
     "included": true,
     "since": "2026-09-20"
   },
-  "updated": "2026-11-21"
+  "updated": "2026-12-07"
 }

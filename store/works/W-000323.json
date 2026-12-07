@@ -171,7 +171,7 @@
           ],
           "corresponding": false,
           "name": "Jason Luo",
-          "openalex": null,
+          "openalex": "A5037929706",
           "orcid": null,
           "staff": null
         },
@@ -335,9 +335,9 @@
             }
           ],
           "corresponding": false,
-          "name": "Nicholas Davidson",
-          "openalex": "A5102850777",
-          "orcid": "0000-0003-2375-8116",
+          "name": "Nicholas O. Davidson",
+          "openalex": "A5023095216",
+          "orcid": "0000-0003-3166-2229",
           "staff": null
         },
         {
@@ -450,5 +450,5 @@
     "included": true,
     "since": "2026-09-20"
   },
-  "updated": "2026-11-21"
+  "updated": "2026-12-07"
 }

@@ -193,33 +193,33 @@
       "oa": {
         "license": null,
         "status": "green",
-        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/4626592"
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4626592/"
       },
       "published": "2015-07-29",
       "retracted": false,
       "sources": {
         "openalex": "2026-11-21"
       },
-      "title": "Site-specific activity of the acyltransferases HtrB1 and HtrB2 inPseudomonas aeruginosalipid A biosynthesis",
+      "title": "Site-specific activity of the acyltransferases HtrB1 and HtrB2 in Pseudomonas aeruginosa lipid A biosynthesis",
       "topics": [
         {
           "domain": "Life Sciences",
           "field": "Biochemistry, Genetics and Molecular Biology",
-          "score": 0.8003000020980835,
+          "score": 0.8179000020027161,
           "subfield": "Genetics",
           "topic": "Bacterial Genetics and Biotechnology"
         },
         {
           "domain": "Life Sciences",
           "field": "Immunology and Microbiology",
-          "score": 0.04349999874830246,
+          "score": 0.039799999445676804,
           "subfield": "Microbiology",
           "topic": "Bacterial Infections and Vaccines"
         },
         {
           "domain": "Life Sciences",
           "field": "Immunology and Microbiology",
-          "score": 0.03290000185370445,
+          "score": 0.03370000049471855,
           "subfield": "Microbiology",
           "topic": "Escherichia coli research studies"
         }
@@ -240,5 +240,5 @@
     "included": true,
     "since": "2026-09-20"
   },
-  "updated": "2026-11-21"
+  "updated": "2026-12-07"
 }

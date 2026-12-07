@@ -37,9 +37,21 @@
     },
     {
       "channel": "C2",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07",
+      "record": "R-000457"
+    },
+    {
+      "channel": "C2",
       "first_seen": "2026-09-20",
       "last_seen": "2026-09-26",
       "record": "R-000614"
+    },
+    {
+      "channel": "D2",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07",
+      "record": "R-000457"
     },
     {
       "channel": "D2",
@@ -139,6 +151,69 @@
         "name": "Crossref",
         "retrieved": "2026-09-20",
         "url": "https://api.crossref.org/works/10.1101/2025.07.25.666826"
+      }
+    },
+    {
+      "criterion": 2,
+      "detail": {
+        "phrase": "UWPR95794",
+        "query_date": "2026-12-07"
+      },
+      "excerpt": null,
+      "first_seen": "2026-12-07",
+      "label": "Phrase found in OpenAlex's full-text index of the paper",
+      "last_seen": "2026-12-07",
+      "record": "R-000457",
+      "rule": "R6",
+      "rule_version": "2026-09-26.1",
+      "section": "full-text index",
+      "source": {
+        "cache": null,
+        "name": "OpenAlex",
+        "retrieved": "2026-12-07",
+        "url": "https://api.openalex.org/works?filter=fulltext.search:UWPR95794,doi:10.1021%2Facs.jproteome.5c00706"
+      }
+    },
+    {
+      "criterion": 4,
+      "detail": {
+        "phrase": "Washington Proteomics Resource",
+        "query_date": "2026-12-07"
+      },
+      "excerpt": null,
+      "first_seen": "2026-12-07",
+      "label": "Phrase found in OpenAlex's full-text index of the paper",
+      "last_seen": "2026-12-07",
+      "record": "R-000457",
+      "rule": "R6",
+      "rule_version": "2026-09-26.1",
+      "section": "full-text index",
+      "source": {
+        "cache": null,
+        "name": "OpenAlex",
+        "retrieved": "2026-12-07",
+        "url": "https://api.openalex.org/works?filter=fulltext.search:%22Washington%20Proteomics%20Resource%22,doi:10.1021%2Facs.jproteome.5c00706"
+      }
+    },
+    {
+      "criterion": 4,
+      "detail": {
+        "phrase": "Washington's Proteomics Resource",
+        "query_date": "2026-12-07"
+      },
+      "excerpt": null,
+      "first_seen": "2026-12-07",
+      "label": "Phrase found in OpenAlex's full-text index of the paper",
+      "last_seen": "2026-12-07",
+      "record": "R-000457",
+      "rule": "R6",
+      "rule_version": "2026-09-26.1",
+      "section": "full-text index",
+      "source": {
+        "cache": null,
+        "name": "OpenAlex",
+        "retrieved": "2026-12-07",
+        "url": "https://api.openalex.org/works?filter=fulltext.search:%22Washington%27s%20Proteomics%20Resource%22,doi:10.1021%2Facs.jproteome.5c00706"
       }
     },
     {
@@ -346,7 +421,7 @@
             }
           ],
           "corresponding": false,
-          "name": "Justin Sanders",
+          "name": "Justin A. Sanders",
           "openalex": "A5109770319",
           "orcid": null,
           "staff": null
@@ -368,7 +443,7 @@
           ],
           "corresponding": false,
           "name": "Bo Wen",
-          "openalex": "A5121554610",
+          "openalex": "A5011332528",
           "orcid": "0000-0003-2261-3150",
           "staff": null
         },
@@ -912,5 +987,5 @@
     "included": true,
     "since": "2026-09-20"
   },
-  "updated": "2026-11-21"
+  "updated": "2026-12-07"
 }

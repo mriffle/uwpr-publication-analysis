@@ -125,7 +125,7 @@
           "corresponding": false,
           "name": "Blythe P Durbin-Johnson",
           "openalex": "A5062912806",
-          "orcid": null,
+          "orcid": "0000-0002-3961-4136",
           "staff": null
         },
         {
@@ -153,7 +153,7 @@
             }
           ],
           "corresponding": false,
-          "name": "JOHN T. RUZINSKI",
+          "name": "John T. Ruzinski",
           "openalex": "A5111971599",
           "orcid": null,
           "staff": null
@@ -298,5 +298,5 @@
     "included": true,
     "since": "2026-09-20"
   },
-  "updated": "2026-11-21"
+  "updated": "2026-12-07"
 }

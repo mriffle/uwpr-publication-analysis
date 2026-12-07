@@ -346,7 +346,7 @@
       "venue": {
         "issn_l": "0009-9147",
         "name": "Clinical Chemistry",
-        "publisher": "American Association for Clinical Chemistry"
+        "publisher": "Oxford University Press"
       },
       "version_link": null,
       "year": 2026
@@ -359,5 +359,5 @@
     "included": true,
     "since": "2026-10-10"
   },
-  "updated": "2026-11-21"
+  "updated": "2026-12-07"
 }

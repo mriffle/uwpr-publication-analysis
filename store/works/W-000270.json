@@ -273,9 +273,9 @@
           "affiliations": [
             {
               "country": "NL",
-              "name": "University of Amsterdam",
+              "name": "Amsterdam UMC",
               "raw": "Department of Medical Microbiology, Amsterdam UMC, University of Amsterdam, 1105 AZ Amsterdam, the Netherlands",
-              "ror": "04dkp9463"
+              "ror": "05grdyy37"
             },
             {
               "country": "US",
@@ -376,5 +376,5 @@
     "included": true,
     "since": "2026-09-20"
   },
-  "updated": "2026-11-21"
+  "updated": "2026-12-07"
 }

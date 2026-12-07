@@ -45,7 +45,7 @@
             {
               "country": null,
               "name": null,
-              "raw": "Department of Medicine, Division of Metabolism, Endocrinology, and Nutrition, Diabetes and Obesity Center of Excellence,",
+              "raw": "Department of Medicine, Division of Metabolism, Endocrinology, and Nutrition, Diabetes and Obesity Center of Excellence",
               "ror": null
             }
           ],
@@ -60,7 +60,7 @@
             {
               "country": null,
               "name": null,
-              "raw": "Department of Medicine, Division of Metabolism, Endocrinology, and Nutrition, Diabetes and Obesity Center of Excellence,",
+              "raw": "Department of Medicine, Division of Metabolism, Endocrinology, and Nutrition, Diabetes and Obesity Center of Excellence",
               "ror": null
             }
           ],
@@ -72,6 +72,12 @@
         },
         {
           "affiliations": [
+            {
+              "country": null,
+              "name": null,
+              "raw": "Division of Rheumatology",
+              "ror": null
+            },
             {
               "country": null,
               "name": null,
@@ -90,7 +96,7 @@
             {
               "country": null,
               "name": null,
-              "raw": "Department of Medicine, Division of Metabolism, Endocrinology, and Nutrition, Diabetes and Obesity Center of Excellence,",
+              "raw": "Department of Medicine, Division of Metabolism, Endocrinology, and Nutrition, Diabetes and Obesity Center of Excellence",
               "ror": null
             }
           ],
@@ -120,7 +126,7 @@
             {
               "country": null,
               "name": null,
-              "raw": "Department of Medicine, Division of Metabolism, Endocrinology, and Nutrition, Diabetes and Obesity Center of Excellence,",
+              "raw": "Department of Medicine, Division of Metabolism, Endocrinology, and Nutrition, Diabetes and Obesity Center of Excellence",
               "ror": null
             }
           ],
@@ -135,7 +141,7 @@
             {
               "country": null,
               "name": null,
-              "raw": "Department of Medicine, Division of Metabolism, Endocrinology, and Nutrition, Diabetes and Obesity Center of Excellence,",
+              "raw": "Department of Medicine, Division of Metabolism, Endocrinology, and Nutrition, Diabetes and Obesity Center of Excellence",
               "ror": null
             }
           ],
@@ -150,14 +156,14 @@
             {
               "country": null,
               "name": null,
-              "raw": "Department of Medicine, Division of Metabolism, Endocrinology, and Nutrition, Diabetes and Obesity Center of Excellence,",
+              "raw": "Department of Medicine, Division of Metabolism, Endocrinology, and Nutrition, Diabetes and Obesity Center of Excellence",
               "ror": null
             }
           ],
           "corresponding": false,
           "name": "Mohamed Omer",
-          "openalex": null,
-          "orcid": null,
+          "openalex": "A5079995258",
+          "orcid": "0000-0001-6751-6296",
           "staff": null
         },
         {
@@ -165,12 +171,12 @@
             {
               "country": null,
               "name": null,
-              "raw": "Department of Medicine, Division of Metabolism, Endocrinology, and Nutrition, Diabetes and Obesity Center of Excellence,",
+              "raw": "Department of Medicine, Division of Metabolism, Endocrinology, and Nutrition, Diabetes and Obesity Center of Excellence",
               "ror": null
             }
           ],
           "corresponding": false,
-          "name": "Shari Wang",
+          "name": "Shari A. Wang",
           "openalex": "A5014231656",
           "orcid": "0000-0002-1789-8983",
           "staff": null
@@ -195,7 +201,7 @@
             {
               "country": null,
               "name": null,
-              "raw": "Department of Medicine, Division of Metabolism, Endocrinology, and Nutrition, Diabetes and Obesity Center of Excellence,",
+              "raw": "Department of Medicine, Division of Metabolism, Endocrinology, and Nutrition, Diabetes and Obesity Center of Excellence",
               "ror": null
             }
           ],
@@ -225,7 +231,7 @@
             {
               "country": null,
               "name": null,
-              "raw": "Department of Medicine, Division of Metabolism, Endocrinology, and Nutrition, Diabetes and Obesity Center of Excellence,",
+              "raw": "Department of Medicine, Division of Metabolism, Endocrinology, and Nutrition, Diabetes and Obesity Center of Excellence",
               "ror": null
             }
           ],
@@ -237,6 +243,12 @@
         },
         {
           "affiliations": [
+            {
+              "country": null,
+              "name": null,
+              "raw": "Department of Physiology",
+              "ror": null
+            },
             {
               "country": null,
               "name": null,
@@ -285,6 +297,12 @@
             {
               "country": null,
               "name": null,
+              "raw": "Division of Rheumatology",
+              "ror": null
+            },
+            {
+              "country": null,
+              "name": null,
               "raw": "Division of Rheumatology, and",
               "ror": null
             }
@@ -300,7 +318,7 @@
             {
               "country": null,
               "name": null,
-              "raw": "Department of Medicine, Division of Metabolism, Endocrinology, and Nutrition, Diabetes and Obesity Center of Excellence,",
+              "raw": "Department of Medicine, Division of Metabolism, Endocrinology, and Nutrition, Diabetes and Obesity Center of Excellence",
               "ror": null
             }
           ],
@@ -375,5 +393,5 @@
     "included": true,
     "since": "2026-09-20"
   },
-  "updated": "2026-11-21"
+  "updated": "2026-12-07"
 }

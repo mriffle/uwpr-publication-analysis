@@ -144,7 +144,7 @@
           "corresponding": false,
           "name": "Ané Korff",
           "openalex": "A5017635876",
-          "orcid": null,
+          "orcid": "0009-0001-7189-254X",
           "staff": null
         },
         {
@@ -521,5 +521,5 @@
     "included": true,
     "since": "2026-09-20"
   },
-  "updated": "2026-11-21"
+  "updated": "2026-12-07"
 }

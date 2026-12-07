@@ -191,13 +191,7 @@
             {
               "country": "US",
               "name": "University of Washington",
-              "raw": "Department of Biochemistry, University of Washington, Seattle, WA",
-              "ror": "00cvxb145"
-            },
-            {
-              "country": "US",
-              "name": "University of Washington",
-              "raw": "Department of Biochemistry University of Washington Seattle WA USA",
+              "raw": "Department of Biochemistry, University of Washington, Seattle, WA, USA",
               "ror": "00cvxb145"
             }
           ],
@@ -212,17 +206,11 @@
             {
               "country": "US",
               "name": "University of Washington",
-              "raw": "Department of Biochemistry, University of Washington, Seattle, WA",
-              "ror": "00cvxb145"
-            },
-            {
-              "country": "US",
-              "name": "University of Washington",
-              "raw": "Department of Biochemistry University of Washington Seattle WA USA",
+              "raw": "Department of Biochemistry, University of Washington, Seattle, WA, USA",
               "ror": "00cvxb145"
             }
           ],
-          "corresponding": false,
+          "corresponding": true,
           "name": "Lisa M. Tuttle",
           "openalex": "A5054780745",
           "orcid": "0000-0001-8889-232X",
@@ -233,11 +221,11 @@
             {
               "country": null,
               "name": null,
-              "raw": "Department of Biochemistry and Structural Biology University of Texas Health Science Center at San Antonio San Antonio TX USA",
+              "raw": "Department of Biochemistry and Structural Biology, University of Texas Health Science Center at San Antonio, San Antonio, TX, USA",
               "ror": null
             }
           ],
-          "corresponding": false,
+          "corresponding": true,
           "name": "Wenjing Li",
           "openalex": "A5100442651",
           "orcid": "0000-0001-9151-9219",
@@ -248,13 +236,7 @@
             {
               "country": "US",
               "name": "University of Washington",
-              "raw": "Department of Biochemistry, University of Washington, Seattle, WA",
-              "ror": "00cvxb145"
-            },
-            {
-              "country": "US",
-              "name": "University of Washington",
-              "raw": "Department of Biochemistry University of Washington Seattle WA USA",
+              "raw": "Department of Biochemistry, University of Washington, Seattle, WA, USA",
               "ror": "00cvxb145"
             }
           ],
@@ -269,7 +251,7 @@
             {
               "country": null,
               "name": null,
-              "raw": "Department of Biochemistry and Structural Biology University of Texas Health Science Center at San Antonio San Antonio TX USA",
+              "raw": "Department of Biochemistry and Structural Biology, University of Texas Health Science Center at San Antonio, San Antonio, TX, USA",
               "ror": null
             }
           ],
@@ -284,13 +266,7 @@
             {
               "country": "US",
               "name": "University of Washington",
-              "raw": "Department of Biochemistry, University of Washington, Seattle, WA",
-              "ror": "00cvxb145"
-            },
-            {
-              "country": "US",
-              "name": "University of Washington",
-              "raw": "Department of Biochemistry University of Washington Seattle WA USA",
+              "raw": "Department of Biochemistry, University of Washington, Seattle, WA, USA",
               "ror": "00cvxb145"
             }
           ],
@@ -305,25 +281,13 @@
             {
               "country": "US",
               "name": "The Ohio State University",
-              "raw": "Department of Chemistry and Biochemistry, The Ohio State University, Columbus, OH",
+              "raw": "Department of Chemistry and Biochemistry, The Ohio State University, Columbus, OH, USA",
               "ror": "00rs6vg23"
             },
             {
               "country": "US",
               "name": "University of Washington",
-              "raw": "Department of Genome Sciences, University of Washington, Seattle, WA",
-              "ror": "00cvxb145"
-            },
-            {
-              "country": "US",
-              "name": "The Ohio State University",
-              "raw": "Department of Chemistry and Biochemistry The Ohio State University Columbus OH USA",
-              "ror": "00rs6vg23"
-            },
-            {
-              "country": "US",
-              "name": "University of Washington",
-              "raw": "Department of Genome Sciences University of Washington Seattle WA USA",
+              "raw": "Department of Genome Sciences, University of Washington, Seattle, WA, USA",
               "ror": "00cvxb145"
             }
           ],
@@ -338,13 +302,7 @@
             {
               "country": "US",
               "name": "University of Washington",
-              "raw": "Department of Biochemistry, University of Washington, Seattle, WA",
-              "ror": "00cvxb145"
-            },
-            {
-              "country": "US",
-              "name": "University of Washington",
-              "raw": "Department of Biochemistry University of Washington Seattle WA USA",
+              "raw": "Department of Biochemistry, University of Washington, Seattle, WA, USA",
               "ror": "00cvxb145"
             }
           ],
@@ -359,17 +317,11 @@
             {
               "country": "US",
               "name": "University of Washington",
-              "raw": "Department of Biochemistry, University of Washington, Seattle, WA",
-              "ror": "00cvxb145"
-            },
-            {
-              "country": "US",
-              "name": "University of Washington",
-              "raw": "Department of Biochemistry University of Washington Seattle WA USA",
+              "raw": "Department of Biochemistry, University of Washington, Seattle, WA, USA",
               "ror": "00cvxb145"
             }
           ],
-          "corresponding": false,
+          "corresponding": true,
           "name": "Peter S. Brzović",
           "openalex": "A5053217673",
           "orcid": "0000-0002-0570-9102",
@@ -380,17 +332,11 @@
             {
               "country": null,
               "name": null,
-              "raw": "University of Texas Health Science Center at San Antonio, Department of Biochemistry and Structural Biology. San Antonio, TX",
-              "ror": null
-            },
-            {
-              "country": null,
-              "name": null,
-              "raw": "Department of Biochemistry and Structural Biology University of Texas Health Science Center at San Antonio San Antonio TX USA",
+              "raw": "Department of Biochemistry and Structural Biology, University of Texas Health Science Center at San Antonio, San Antonio, TX, USA",
               "ror": null
             }
           ],
-          "corresponding": false,
+          "corresponding": true,
           "name": "Weixing Zhao",
           "openalex": "A5101500519",
           "orcid": "0000-0001-5746-3696",
@@ -401,13 +347,7 @@
             {
               "country": "US",
               "name": "University of Washington",
-              "raw": "Department of Biochemistry, University of Washington, Seattle, WA",
-              "ror": "00cvxb145"
-            },
-            {
-              "country": "US",
-              "name": "University of Washington",
-              "raw": "Department of Biochemistry University of Washington Seattle WA USA",
+              "raw": "Department of Biochemistry, University of Washington, Seattle, WA, USA",
               "ror": "00cvxb145"
             }
           ],
@@ -709,5 +649,5 @@
     "included": true,
     "since": "2026-09-20"
   },
-  "updated": "2026-11-21"
+  "updated": "2026-12-07"
 }

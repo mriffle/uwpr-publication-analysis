@@ -72,7 +72,7 @@
           ],
           "corresponding": false,
           "name": "Bernd Fischer",
-          "openalex": null,
+          "openalex": "A5152604209",
           "orcid": null,
           "staff": null
         },
@@ -171,5 +171,5 @@
     "included": true,
     "since": "2026-09-20"
   },
-  "updated": "2026-11-21"
+  "updated": "2026-12-07"
 }

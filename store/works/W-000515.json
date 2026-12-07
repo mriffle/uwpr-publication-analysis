@@ -321,11 +321,11 @@
             {
               "country": "US",
               "name": "University of Washington",
-              "raw": "Department of Genome Sciences, University of Washington, Seattle, USA",
+              "raw": "Department of Genome Sciences, University of Washington, Seattle, WA, USA",
               "ror": "00cvxb145"
             }
           ],
-          "corresponding": false,
+          "corresponding": true,
           "name": "Brook L. Nunn",
           "openalex": "A5082833460",
           "orcid": "0000-0002-7361-4359",
@@ -336,13 +336,13 @@
             {
               "country": null,
               "name": null,
-              "raw": "Department of Biology, University of Texas, Tyler, USA",
+              "raw": "Department of Biology, University of Texas, Tyler, TX, USA",
               "ror": null
             },
             {
               "country": "US",
               "name": "University of Washington",
-              "raw": "School of Aquatic and Fishery Sciences, University of Washington, Seattle, USA",
+              "raw": "School of Aquatic and Fishery Sciences, University of Washington, Seattle, WA, USA",
               "ror": "00cvxb145"
             }
           ],
@@ -357,7 +357,7 @@
             {
               "country": "US",
               "name": "University of Washington",
-              "raw": "Department of Genome Sciences, University of Washington, Seattle, USA",
+              "raw": "Department of Genome Sciences, University of Washington, Seattle, WA, USA",
               "ror": "00cvxb145"
             }
           ],
@@ -372,7 +372,7 @@
             {
               "country": "US",
               "name": "University of Washington",
-              "raw": "Department of Genome Sciences, University of Washington, Seattle, USA",
+              "raw": "Department of Genome Sciences, University of Washington, Seattle, WA, USA",
               "ror": "00cvxb145"
             }
           ],
@@ -387,7 +387,7 @@
             {
               "country": "US",
               "name": "University of Washington",
-              "raw": "Department of Genome Sciences, University of Washington, Seattle, USA",
+              "raw": "Department of Genome Sciences, University of Washington, Seattle, WA, USA",
               "ror": "00cvxb145"
             }
           ],
@@ -402,7 +402,7 @@
             {
               "country": "US",
               "name": "University of Washington",
-              "raw": "School of Aquatic and Fishery Sciences, University of Washington, Seattle, USA",
+              "raw": "School of Aquatic and Fishery Sciences, University of Washington, Seattle, WA, USA",
               "ror": "00cvxb145"
             }
           ],
@@ -417,7 +417,7 @@
             {
               "country": "US",
               "name": "University of Southern California",
-              "raw": "Department of Biological Sciences, University of Southern California, Los Angeles, USA",
+              "raw": "Department of Biological Sciences, University of Southern California, Los Angeles, CA, USA",
               "ror": "03taz7m60"
             }
           ],
@@ -432,7 +432,7 @@
             {
               "country": "US",
               "name": "University of Southern California",
-              "raw": "Department of Biological Sciences, University of Southern California, Los Angeles, USA",
+              "raw": "Department of Biological Sciences, University of Southern California, Los Angeles, CA, USA",
               "ror": "03taz7m60"
             }
           ],
@@ -447,7 +447,7 @@
             {
               "country": null,
               "name": null,
-              "raw": "School of Science, Technology, Engineering & Mathematics, University of Washington, Bothell, USA",
+              "raw": "School of Science, Technology, Engineering & Mathematics, University of Washington, Bothell, WA, USA",
               "ror": null
             }
           ],
@@ -462,7 +462,7 @@
             {
               "country": "US",
               "name": "Villanova University",
-              "raw": "Department of Geography and the Environment, Villanova University, Villanova, USA",
+              "raw": "Department of Geography and the Environment, Villanova University, Villanova, PA, USA",
               "ror": "02g7kd627"
             }
           ],
@@ -477,7 +477,7 @@
             {
               "country": "US",
               "name": "University of Washington",
-              "raw": "School of Aquatic and Fishery Sciences, University of Washington, Seattle, USA",
+              "raw": "School of Aquatic and Fishery Sciences, University of Washington, Seattle, WA, USA",
               "ror": "00cvxb145"
             }
           ],
@@ -1066,5 +1066,5 @@
     "included": true,
     "since": "2026-09-20"
   },
-  "updated": "2026-11-21"
+  "updated": "2026-12-07"
 }

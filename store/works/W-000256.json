@@ -197,7 +197,7 @@
             }
           ],
           "corresponding": false,
-          "name": "AMY SANGHAVI SHAH",
+          "name": "Amy Sanghavi Shah",
           "openalex": "A5047114937",
           "orcid": "0000-0001-7297-139X",
           "staff": null
@@ -290,14 +290,14 @@
         {
           "domain": "Health Sciences",
           "field": "Medicine",
-          "score": 0.011900000274181366,
+          "score": 0.01119999960064888,
           "subfield": "Cardiology and Cardiovascular Medicine",
           "topic": "Lipoproteins and Cardiovascular Health"
         },
         {
           "domain": "Life Sciences",
           "field": "Biochemistry, Genetics and Molecular Biology",
-          "score": 0.0020000000949949026,
+          "score": 0.002400000113993883,
           "subfield": "Clinical Biochemistry",
           "topic": "Paraoxonase enzyme and polymorphisms"
         }
@@ -318,5 +318,5 @@
     "included": true,
     "since": "2026-09-20"
   },
-  "updated": "2026-11-21"
+  "updated": "2026-12-07"
 }

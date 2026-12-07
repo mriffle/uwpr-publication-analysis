@@ -280,7 +280,7 @@
             {
               "country": "US",
               "name": "University of Washington",
-              "raw": "School of Aquatic and Fishery Sciences, University of Washington",
+              "raw": "School of Aquatic and Fishery Sciences, University of Washington, Seattle, Washington, 98105, USA. strigg@uw.edu",
               "ror": "00cvxb145"
             },
             {
@@ -301,12 +301,6 @@
             {
               "country": "US",
               "name": "University of Washington",
-              "raw": "School of Aquatic and Fishery Sciences, University of Washington",
-              "ror": "00cvxb145"
-            },
-            {
-              "country": "US",
-              "name": "University of Washington",
               "raw": "School of Aquatic and Fishery Sciences, University of Washington, Seattle, Washington, 98105, USA",
               "ror": "00cvxb145"
             }
@@ -319,12 +313,6 @@
         },
         {
           "affiliations": [
-            {
-              "country": "US",
-              "name": "University of Washington",
-              "raw": "School of Aquatic and Fishery Sciences, University of Washington",
-              "ror": "00cvxb145"
-            },
             {
               "country": "US",
               "name": "University of Washington",
@@ -343,12 +331,6 @@
             {
               "country": null,
               "name": null,
-              "raw": "Taylor Shellfish Hatchery",
-              "ror": null
-            },
-            {
-              "country": null,
-              "name": null,
               "raw": "Taylor Shellfish Hatchery, Quilcene, Washington, USA",
               "ror": null
             }
@@ -361,12 +343,6 @@
         },
         {
           "affiliations": [
-            {
-              "country": "US",
-              "name": "University of Washington",
-              "raw": "Washington Sea Grant, University of Washington",
-              "ror": "00cvxb145"
-            },
             {
               "country": "US",
               "name": "University of Washington",
@@ -385,12 +361,6 @@
             {
               "country": "US",
               "name": "University of Washington",
-              "raw": "Department of Genome Sciences, University of Washington",
-              "ror": "00cvxb145"
-            },
-            {
-              "country": "US",
-              "name": "University of Washington",
               "raw": "Department of Genome Sciences, University of Washington, Seattle, Washington, USA",
               "ror": "00cvxb145"
             }
@@ -403,12 +373,6 @@
         },
         {
           "affiliations": [
-            {
-              "country": "US",
-              "name": "University of Washington",
-              "raw": "School of Aquatic and Fishery Sciences, University of Washington",
-              "ror": "00cvxb145"
-            },
             {
               "country": "US",
               "name": "University of Washington",
@@ -697,5 +661,5 @@
     "included": true,
     "since": "2026-09-20"
   },
-  "updated": "2026-11-21"
+  "updated": "2026-12-07"
 }

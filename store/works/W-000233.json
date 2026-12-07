@@ -192,7 +192,7 @@
       "oa": {
         "license": null,
         "status": "green",
-        "url": "http://europepmc.org/pmc/articles/PMC7483226"
+        "url": "https://europepmc.org/articles/PMC7483226"
       },
       "published": "2020-04-02",
       "retracted": false,
@@ -239,5 +239,5 @@
     "included": true,
     "since": "2026-09-20"
   },
-  "updated": "2026-11-21"
+  "updated": "2026-12-07"
 }

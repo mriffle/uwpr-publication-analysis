@@ -76,7 +76,7 @@
             }
           ],
           "corresponding": false,
-          "name": "Amy E. Maas",
+          "name": "Amy Elizabeth Maas",
           "openalex": "A5086752367",
           "orcid": "0000-0002-3730-2876",
           "staff": null
@@ -206,5 +206,5 @@
     "included": true,
     "since": "2026-09-20"
   },
-  "updated": "2026-11-21"
+  "updated": "2026-12-07"
 }
