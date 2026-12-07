@@ -264,6 +264,19 @@ C4, §8, §11.3; [09](09-funding-impact.md) F12, §13):
 [09](09-funding-impact.md) §17): the seed enabled stage 8b. §13 gains its time and cost, taken
 from the seed's full refresh and a same-day incremental rerun on a copy of the seeded store.
 
+**Changed 2026-12-07, R1 follows its list entry** (§6.3; Phase 2 §13; [08](08-implementation.md)
+§3.9):
+- *§6.3, an R1 entry whose list entry is matched to another work.* Stage 3b matches every list
+  entry again on each run, and an entry with no PMID is matched by title, so a paper stored for
+  the first time can take an entry from the work that had only resembled it. §6.3 kept the stored
+  R1 entry on the first work, as "not reproduced, the source stopped showing it". The entry then
+  named one work while another carried its evidence, which Phase 2 §14's invariant 4 refuses, so
+  the gate stopped every run from 2026-11-28 and nothing was written for two weeks. The stored
+  entry now leaves the work the list entry has left. It is not marked `superseded`, since no rule
+  changed, and nothing is lost: the entry's new work derives the same evidence with the entry's
+  own dates. The run report notes each one. It applies when the list could not be fetched too
+  (§9): the stored list is matched against this run's works all the same.
+
 **Changes made while implementing M5** (2026-09-20):
 - *§8 and §11.3:* `run` writes **`commit`** to `$GITHUB_OUTPUT` as well as `status` and `run_id`.
   The workflow has no other way to know whether the run committed anything, and it needs the
@@ -512,7 +525,11 @@ Each evidence entry has an identity key, so repeated runs update it rather than 
     R6's `query_date`) move only with `last_seen`;
   - a new entry is added;
   - an entry not reproduced keeps its `last_seen` (the source stopped showing it); it is not
-    superseded.
+    superseded;
+  - except an R1 entry whose list entry now names another work (changed 2026-12-07). Its identity
+    is the list entry, which names one work, so it leaves the work it was on and is derived on
+    the entry's new one, with the entry's own dates. It is not superseded either. The report
+    notes it, and lists the first work as removed if that was its only evidence.
 - **New rule version:** every entry is re-derived.
   - A reproduced entry takes the new `rule_version` and keeps its `first_seen`.
   - An entry that is not reproduced is marked `superseded`.

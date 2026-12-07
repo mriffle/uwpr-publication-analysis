@@ -7,7 +7,7 @@ import subprocess
 import sys
 from collections.abc import Mapping
 from pathlib import Path
-from typing import Any
+from typing import Any, cast
 
 import pytest
 
@@ -913,6 +913,148 @@ def test_a_list_that_cannot_be_fetched_leaves_r1_as_it_was(
 
     assert result.status == "degraded"
     assert r1_entries() == before
+
+
+NEAR_TITLE = "Example work 4a"  # the list's title for a paper first stored as "Example work 4"
+
+
+def near_title_work() -> dict[str, Any]:
+    """The paper the list entry really names, which OpenAlex shows only from the second run."""
+    work = openalex_work(4, award=True)
+    work["id"] = "https://openalex.org/W6"
+    work["doi"] = "https://doi.org/10.1234/example.6"
+    work["ids"] = {"openalex": work["id"], "doi": work["doi"]}
+    work["display_name"] = NEAR_TITLE
+    return work
+
+
+def list_entry_without_a_pmid(tmp_path: Path, *, first_award: bool, later: list[bool]) -> HttpClient:
+    """A list entry with no PMID, matched by title: first to a near title, then to its own paper.
+
+    The list gains "Example work 4a", which has no PMID. Work 4 is "Example work 4", near enough
+    to be taken for it. While `later` holds a true value OpenAlex also returns a paper with the
+    entry's exact title, carrying the award code, as the live index did from 2026-11-28.
+    """
+
+    def transport(
+        url: str,
+        params: Mapping[str, str],
+        headers: Mapping[str, str],
+        timeout: float,
+        *,
+        method: str = "GET",
+        body: bytes | None = None,
+    ) -> Response:
+        response = route(url, params)
+        if "publications/2023" in url:
+            entry = (
+                f"<li><b>{NEAR_TITLE}.</b> Eng JK. <i>J Example.</i> 2023. "
+                '<a href="https://example.org/4a" target="_blank">Link</a> </li>\n</ul>\n</main>'
+            )
+            html = response.body.decode().replace("</ul>\n</main>", entry)
+            return Response(url, response.status, html.encode(), response.headers)
+        if "api.openalex.org/works" not in url:
+            return response
+        payload = json.loads(response.body)
+        expression = params.get("filter", "")
+        if first_award:
+            for work in payload["results"]:
+                if work["id"].endswith("/W4"):
+                    work["awards"] = [{"funder_award_id": "UWPR95794", "funder_display_name": "UW"}]
+        wanted = expression.removeprefix("openalex_id:").split("|")
+        if later[0] and ("awards.funder_award_id" in expression or "W6" in wanted):
+            payload["results"].append(near_title_work())
+        return Response(url, response.status, json.dumps(payload).encode(), response.headers)
+
+    return HttpClient(
+        contact="mriffle@uw.edu",
+        user_agent="uwpr-pubs/test",
+        mode=Mode.LIVE,
+        cache=Cache(tmp_path / "cache-near-title"),
+        budget=Budget(max_run_usd=0.5, min_remaining_usd=0.1),
+        rate_limiter=RateLimiter({}),
+        transport=transport,
+        sleep=lambda _: None,
+        now=lambda: f"{TODAY}T00:00:00Z",
+    )
+
+
+def work_titled(store: Path, title: str) -> dict[str, Any] | None:
+    for path in sorted((store / "works").glob("W-*.json")):
+        work = io.read_json(path)
+        if any(record["title"] == title for record in work["records"]):
+            return cast(dict[str, Any], work)
+    return None
+
+
+def r1_keys(work: dict[str, Any]) -> list[str]:
+    return [e["detail"]["list_key"] for e in work["evidence"] if e["rule"] == "R1"]
+
+
+def test_a_list_entry_matched_to_another_work_takes_its_r1_with_it(tmp_path: Path) -> None:
+    """The failure of 2026-11-28 and 2026-12-05: "has R1 evidence but no official-list entry".
+
+    The entry moved to the paper with its exact title, and the work it had been matched to kept
+    the R1 entry, because an entry not reproduced under the same rule version is kept (§6.3).
+    The gate refused the store, so the weekly update wrote nothing until this was fixed. The first
+    work has the award code as well, as W-000787 has, and so stays included on that.
+    """
+    store = tmp_path / "store"
+    later = [False]
+    client = list_entry_without_a_pmid(tmp_path, first_award=True, later=later)
+    assert do_run(client, store).status == "ok"
+    first = work_titled(store, "Example work 4")
+    assert first is not None
+    (key,) = r1_keys(first)
+    assert work_titled(store, NEAR_TITLE) is None
+
+    later[0] = True
+    result = do_run(client, store, day="2026-09-28")
+
+    assert result.status == "ok", result.errors
+    assert validate_store(store).errors == []
+    first = work_titled(store, "Example work 4")
+    named = work_titled(store, NEAR_TITLE)
+    assert first is not None and named is not None
+    assert r1_keys(first) == []
+    assert {e["rule"] for e in first["evidence"]} == {"R2"}
+    assert r1_keys(named) == [key]
+    (listed,) = [e for e in named["evidence"] if e["rule"] == "R1"]
+    assert listed["first_seen"] == TODAY  # the entry's own first day, not the day it moved
+    entries = {e["key"]: e["work"] for e in io.read_jsonl(store / "official_list" / "entries.jsonl")}
+    assert entries[key] == named["id"]
+    assert f"list entry {key} now names {named['id']}, not {first['id']}" in result.report
+
+    # ...and it has settled: the next run moves nothing.
+    assert do_run(client, store, day="2026-10-05").status == "ok"
+    assert work_titled(store, "Example work 4") == first
+
+
+def test_a_work_that_had_only_its_list_entry_leaves_when_the_entry_does(tmp_path: Path) -> None:
+    """Listed by a near title and nothing else: once the entry names its own paper, no reason is left.
+
+    It becomes a candidate with nothing held against it, and the run report lists it as removed, so
+    a person can say with a merge override if the two are one paper after all.
+    """
+    store = tmp_path / "store"
+    later = [False]
+    client = list_entry_without_a_pmid(tmp_path, first_award=False, later=later)
+    assert do_run(client, store).status == "ok"
+    first = work_titled(store, "Example work 4")
+    assert first is not None
+    assert {e["rule"] for e in first["evidence"]} == {"R1"}
+
+    later[0] = True
+    result = do_run(client, store, day="2026-09-28")
+
+    assert result.status == "ok", result.errors
+    assert validate_store(store).errors == []
+    assert work_titled(store, "Example work 4") is None
+    (line,) = [c for c in io.read_jsonl(store / "candidates.jsonl") if c["id"] == first["id"]]
+    assert line["reason"] == "no_rule_fired"
+    assert "former_evidence" not in line
+    manifest = io.read_json(sorted((store / "runs").glob("*.json"))[-1])
+    assert {"work": first["id"], "reason": "no_rule_fired"} in manifest["changes"]["removed"]
 
 
 def test_a_run_never_deletes_what_it_did_not_generate(client: HttpClient, tmp_path: Path) -> None:

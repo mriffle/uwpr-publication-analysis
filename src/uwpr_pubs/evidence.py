@@ -8,7 +8,9 @@ work. The three things this module gets right, which nothing else can:
 - an entry that is simply not reproduced is kept, because a source going quiet is not evidence of
   absence — it is superseded only when a new rule version failed to re-derive it;
 - an entry on a record whose text could not be read is left exactly as it was (§6.2), even across
-  a rule-version change, so an outage cannot drop a work.
+  a rule-version change, so an outage cannot drop a work;
+- an R1 entry follows its list entry. When the list entry is matched to another work, the stored
+  R1 entry leaves the work it was on: that is the list speaking, not a source going quiet.
 """
 
 import hashlib
@@ -207,6 +209,29 @@ class MergeOutcome:
     unconfirmed: list[EvidenceKey] = field(default_factory=list)  # not seen this run, still kept
     superseded: list[EvidenceKey] = field(default_factory=list)
     untouched: list[EvidenceKey] = field(default_factory=list)  # source down; left exactly as it was
+
+
+def without_moved_list_evidence(
+    stored: Iterable[Evidence], work: str, list_owner: Mapping[str, str]
+) -> tuple[list[Evidence], list[str]]:
+    """Drop the stored R1 entries whose list entry now names another work; say which went.
+
+    R1's identity is its list entry (§6.3), and an entry names one work. Stage 3b matches every
+    entry again on each run, so a paper stored for the first time can take an entry from the work
+    that had only resembled it. The entry's R1 evidence is derived on its new work with the
+    entry's own dates, so nothing is lost by dropping it here; kept, it is evidence with no list
+    entry behind it, which the validator refuses (docs/02 §14, invariant 4). It is not
+    `superseded`: no rule changed. An entry `list_owner` does not know is left alone.
+    """
+    kept: list[Evidence] = []
+    moved: list[str] = []
+    for entry in stored:
+        key = str((entry.get("detail") or {}).get("list_key", ""))
+        if entry["rule"] == "R1" and list_owner.get(key, work) != work:
+            moved.append(key)
+        else:
+            kept.append(entry)
+    return kept, sorted(moved)
 
 
 def merge_evidence(

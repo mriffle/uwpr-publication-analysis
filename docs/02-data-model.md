@@ -97,6 +97,12 @@ Phase 9 milestone B3):
   fingerprint as it does the rules'. The block is optional, so every manifest written before it
   stays valid, and a run finding none compares nothing.
 
+**Changed 2026-12-07, an R1 entry follows its list entry** (docs/03's header has the detail;
+docs/08 §3.9 the failure it ended):
+- *§13:* evidence can change a third way. When a list entry is matched to another work, its R1
+  evidence goes with it, and is neither kept on the first work nor superseded there. Invariant 4
+  (§14) already required it; the pipeline kept the entry, and the gate refused the store.
+
 **Purpose:** define how the pipeline stores what it finds between runs, precisely enough to
 implement.
 **Depends on:** [01-discovery-strategy.md](01-discovery-strategy.md) (frozen). This spec uses its
@@ -501,12 +507,13 @@ included = override_include
 validator checks). After a rule change, each record's evidence is re-derived, and entries the
 new version no longer produces are superseded. Evidence on a record whose text could not be
 re-read stays active, at its old rule version, until the record is re-evaluated (Phase 3 §6.2).
-Two things can change evidence, with different effects:
+Three things can change evidence, with different effects:
 
 | Change | Effect on evidence | Effect on the work |
 |---|---|---|
 | A source stops showing evidence (a page changes, an API drops a field) | Kept; `last_seen` stops advancing | Stays included (requirement 1) |
 | A rule changes (new `rule_version` in `rules.yaml`) | Every work is re-evaluated, from the cache when present. Entries that the new version no longer produces are marked `superseded` and kept in the file | If a work has no active evidence left, it moves to `candidates.jsonl` with `reason: no_longer_meets_rules`, carrying its superseded entries as `former_evidence`, and the run report lists it |
+| A list entry is matched to another work, e.g. once the paper it names is first stored (added 2026-12-07) | The entry's R1 evidence leaves the work it was on and is derived on the entry's new work, with the entry's own dates. It is not `superseded`: no rule changed | The first work stays included on its other active evidence. With none, it moves to `candidates.jsonl` with `reason: no_rule_fired`, and the run report lists it. A merge override joins the two if they are one paper (§9) |
 
 **Lifecycle of a new record:**
 1. Nominated by a channel.

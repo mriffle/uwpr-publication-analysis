@@ -21,7 +21,13 @@ from uwpr_pubs import __version__, git, versions
 from uwpr_pubs.channels import ALL_CHANNELS, ChannelRunner, DiscoveryResult, Nomination
 from uwpr_pubs.config import Config
 from uwpr_pubs.context import RunContext
-from uwpr_pubs.evidence import MergeContext, advance_last_seen, merge_evidence, override_evidence
+from uwpr_pubs.evidence import (
+    MergeContext,
+    advance_last_seen,
+    merge_evidence,
+    override_evidence,
+    without_moved_list_evidence,
+)
 from uwpr_pubs.fixtures import evaluate
 from uwpr_pubs.fulltext import (
     TextFetcher,
@@ -1570,6 +1576,8 @@ class Pipeline:
             unevaluated_records=frozenset(self.unevaluated),
             degraded_rules=frozenset({"R1"}) if self.list_failed else frozenset(),
         )
+        # Which work each list entry names now, after stage 3b's matching and stage 6's merges.
+        list_owner = {key: entry["work"] for key, entry in self.entries.items() if entry["work"]}
         works: list[Work] = []
         candidates: list[Candidate] = []
         metrics: list[MetricsLine] = []
@@ -1578,7 +1586,13 @@ class Pipeline:
             forced = includes.get(work_id)
             if forced is not None:
                 draft.derived_evidence.append(override_evidence(forced, self.context.date))
-            outcome = merge_evidence(draft.stored_evidence, draft.derived_evidence, merge_context)
+            stored_evidence, moved = without_moved_list_evidence(draft.stored_evidence, work_id, list_owner)
+            for key in moved:
+                self.recorder.note(
+                    f"list entry {key} now names {list_owner[key]}, not {work_id}; "
+                    "its R1 evidence moved with it"
+                )
+            outcome = merge_evidence(stored_evidence, draft.derived_evidence, merge_context)
             canonical = None
             year = None
             if draft.records:

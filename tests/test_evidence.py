@@ -14,6 +14,7 @@ from uwpr_pubs.evidence import (
     evidence_key,
     merge_evidence,
     truncate_excerpt,
+    without_moved_list_evidence,
 )
 from uwpr_pubs.store.models import Evidence
 
@@ -326,6 +327,36 @@ def test_r1_is_left_alone_when_the_list_could_not_be_fetched() -> None:
     outcome = merge([stored], [rebuilt], V1, degraded_rules=frozenset({"R1"}))
     assert outcome.untouched
     assert outcome.evidence == [stored]
+
+
+LISTING_KEY = "list:2026:abc123456789"
+
+
+def test_r1_leaves_a_work_whose_list_entry_now_names_another() -> None:
+    """The list entry is R1's identity (§6.3), and it names one work.
+
+    A paper stored for the first time took the entry W-000787 had held by a near title. Kept,
+    W-000787's R1 entry had no list entry behind it, and the validation gate refused every run
+    from 2026-11-28 until this was fixed. It is dropped, not superseded: no rule changed, and the
+    entry's new work derives the same evidence with the entry's own dates.
+    """
+    listed = listing("2026-06-01", "2026-09-14")
+    other = evidence("R2", section="funding", criterion=2)
+
+    kept, moved = without_moved_list_evidence([listed, other], "W-000787", {LISTING_KEY: "W-000930"})
+    assert kept == [other]
+    assert moved == [LISTING_KEY]
+
+
+def test_r1_stays_where_its_list_entry_still_points() -> None:
+    """The same work, or an entry nothing knows of: neither is a move, and nothing is dropped."""
+    stored = [listing("2026-06-01", "2026-09-14"), evidence("R2", section="funding", criterion=2)]
+
+    assert without_moved_list_evidence(stored, "W-000787", {LISTING_KEY: "W-000787"}) == (stored, [])
+    assert without_moved_list_evidence(stored, "W-000787", {}) == (stored, [])
+    # Only R1 is the list's: another rule's entry is never dropped for carrying a list key.
+    stray = evidence("R3", detail={"list_key": LISTING_KEY})
+    assert without_moved_list_evidence([stray], "W-000787", {LISTING_KEY: "W-000930"}) == ([stray], [])
 
 
 def test_r6s_query_date_is_when_we_looked_not_what_we_found() -> None:

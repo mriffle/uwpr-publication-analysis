@@ -2,7 +2,9 @@
 
 **Status:** Record — the build is done and live, and this is appended to as it runs · last
 updated 2026-09-27 (Phase 9, funding impact, built and live: §1, §2, §3.8, §4, §5 and §8; then
-F17, grant funding counted from 2006 through the latest listing publication: §1, §3.8, §4 and §5)
+F17, grant funding counted from 2006 through the latest listing publication: §1, §3.8, §4 and §5;
+then 2026-12-07, a list entry matched to another work, which had stopped two weekly runs: §3.9,
+§4 and §5)
 **Purpose:** everything needed to pick this work up: what was built, what was measured, what was
 decided along the way, and the approved plan in full (§6).
 **Depends on:** the frozen specs [01](01-discovery-strategy.md), [01a](01a-discovery-calibration.md),
@@ -673,6 +675,37 @@ funding runs from 2006 ($197,096,716) to 2026, a partial year ($27,125,458), and
 skip; 89 Playwright specs; the JavaScript 148.5 KB gzipped. The release and its live check are
 09 §17's F17 block.
 
+### 3.9 A list entry matched to another work, 2026-12-07 (UTC)
+
+**The failure.** The scheduled runs of 2026-11-28 (46164040212) and 2026-12-05 (47541928801)
+both stopped at the validation gate and wrote nothing:
+
+```
+the new store does not validate, so nothing was written:
+  W-000787: has R1 evidence but no official-list entry
+```
+
+**What had happened.** The list's `older` page has an entry with no PMID, "An Extraction Assay
+Analysis for Galanthamine in Guinea Pig Plasma and its Application to Nerve Agent
+Countermeasures" (J Anal Bioanal Techniques, 2012; `list:older:b47a5fb974d5`). Since the seed it
+had been matched by title to W-000787, whose one record is `10.4172/scientificreports.149`,
+"Development of a Novel LC/MS/MS Extraction Assay for Galanthamine…": the same first author and
+publisher, and a title over the 0.85 threshold. From 2026-11-28 the run also found
+`10.4172/2155-9872.1000144`, which carries the award code in its funding metadata and has the
+entry's title exactly. Stage 3b takes the best title, so the entry moved to the new work.
+W-000787 kept its stored R1 entry, because an entry not reproduced under the same rule version
+is kept (docs/03 §6.3), and invariant 4 refused a work with R1 evidence and no list entry. Every
+run would have failed the same way.
+
+**The fix** (docs/03 and docs/02, changed 2026-12-07). A stored R1 entry leaves a work once its
+list entry names another: `without_moved_list_evidence` in `evidence.py`, called at stage 7
+before the merge, when every entry's work is final. The run report notes each one.
+`tests/test_pipeline.py` builds the case — a list entry with no PMID, a near title, then the exact
+one a week later — and without the fix it fails with the message above. 1,588 Python tests pass.
+
+**It could not be run live before it was pushed:** the working copy had no `.env` and no
+`cache/`, so the first live run of the fix was `update.yml` itself.
+
 ## 4. Decisions taken during implementation
 
 Each is already reflected in the code, the config or a dated spec note. They are listed here
@@ -687,6 +720,8 @@ because they are the things a reader would otherwise have to rediscover.
   the stage-1 drop check reads its baseline from `entries.jsonl`.
 - R1 takes its dates from the list entry exactly, while every other rule follows the 28-day rule.
   **Reversed 2026-09-26** for a listed paper, which it made rewrite every week (§3.6).
+- An R1 entry follows its list entry: when the entry is matched to another work, the evidence
+  leaves the work it was on, and is not superseded (2026-12-07; §3.9).
 
 **Made while building, worth knowing:**
 - **Official-list entries are nominations from channel A.** An entry with a PMID goes through
@@ -1026,6 +1061,13 @@ header, "Changes since agreement", unless another place is named):
   No `check` ran on `main` that month, so the failure showed first on the 2026-11-01 Dependabot
   PRs. `e2e/fixtures.ts` pins the browser's `Date` to the served export's `generated_at`; every
   spec imports `test` from it.
+
+- **A list entry with no PMID can change works, and everything keyed on it must follow**
+  (2026-12-07; §3.9). It is matched by title on every run, so the paper it really names, stored
+  for the first time, takes it from a work with a similar title. The stored R1 entry stayed
+  behind and the gate refused two weekly runs. The gate was right both times; the fix was to move
+  the evidence, not to relax invariant 4. When a work loses its only evidence this way the report
+  lists it as removed, and a merge override is how to say the two are one paper.
 
 ## 6. The approved implementation plan
 

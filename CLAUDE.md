@@ -168,6 +168,8 @@ UWPR_EXPORT_DIR=$PWD/../export npm test -- --run               # the unit suite 
   `aliases.json`, using type-prefixed keys.
 - **Evidence** carries `rule_version` (`YYYY-MM-DD.N`). A rule change supersedes evidence and can
   remove a work, which then keeps its `former_evidence`. A source outage never removes anything.
+  An R1 entry follows its list entry: when the entry is matched to another work, the evidence
+  moves with it and is not superseded (`docs/08` §3.9).
 - **Citations** live in `store/metrics/`, apart from the work files, so weekly citation changes
   don't rewrite every work.
 
