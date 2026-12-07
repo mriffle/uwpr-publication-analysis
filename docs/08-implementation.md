@@ -706,6 +706,23 @@ one a week later — and without the fix it fails with the message above. 1,588 
 **It could not be run live before it was pushed:** the working copy had no `.env` and no
 `cache/`, so the first live run of the fix was `update.yml` itself.
 
+**The live run.** `check` run 47928642056 was green on 1fea0b4. `update` run 47930291851, started
+by hand on 2026-12-07 at 22:06 UTC, a weekday outside RePORTER's window, so funding ran
+incrementally (13 RePORTER requests): **OK**, 506 s, OpenAlex $0.0108, data commit 29982b9. Its
+report carries the note "list entry list:older:b47a5fb974d5 now names W-000936, not W-000787;
+its R1 evidence moved with it".
+- The store went from 340 works to 343: W-000929, W-000930 and W-000936 added, and W-000932
+  merged into W-000613. The work IDs the two failed runs had reported (W-000925, W-000926,
+  W-000930) were never written, so they are not these.
+- W-000936 (`10.4172/2155-9872.1000144`) holds the entry's R1, first seen 2026-09-20, the entry's
+  own first day, and R2. W-000787 stays included on R2 and R6, with no R1.
+- `uwpr-pubs validate store` reports no error. `gh-pages` (998e70d) holds the committed export
+  byte for byte, and the public site served run `2026-12-07T22-06-live` with 343 works.
+
+**Left open.** W-000787 and W-000936 look like one paper published twice by OMICS, under two
+titles and two DOIs. Both are now on the site. If they are one, a merge override on the two work
+IDs joins them (RUNBOOK §5); nothing in any source links them.
+
 ## 4. Decisions taken during implementation
 
 Each is already reflected in the code, the config or a dated spec note. They are listed here
