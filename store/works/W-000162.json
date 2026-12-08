@@ -78,7 +78,7 @@
       "excerpt": "This work is supported in part by the University of Washington’s Proteomics Resource (UWPR95794).",
       "first_seen": "2026-09-20",
       "label": "UWPR award code (UWPR95794) stated in the paper",
-      "last_seen": "2026-09-20",
+      "last_seen": "2026-12-07",
       "record": "R-000162",
       "rule": "R2",
       "rule_version": "2026-09-26.1",
@@ -86,7 +86,7 @@
       "source": {
         "cache": "sha256:118bf8dd3a6ed8a508e158a87c826d9ad1e2bf271a1cfa14b6cf7612de83e6bd",
         "name": "PMC",
-        "retrieved": "2026-09-20",
+        "retrieved": "2026-12-07",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5889294/"
       }
     },
@@ -136,7 +136,7 @@
       "excerpt": "This work is supported in part by the University of Washington’s Proteomics Resource (UWPR95794).",
       "first_seen": "2026-09-20",
       "label": "The paper names the UW Proteomics Resource",
-      "last_seen": "2026-09-20",
+      "last_seen": "2026-12-07",
       "record": "R-000162",
       "rule": "R3",
       "rule_version": "2026-09-26.1",
@@ -144,7 +144,7 @@
       "source": {
         "cache": "sha256:118bf8dd3a6ed8a508e158a87c826d9ad1e2bf271a1cfa14b6cf7612de83e6bd",
         "name": "PMC",
-        "retrieved": "2026-09-20",
+        "retrieved": "2026-12-07",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5889294/"
       }
     },
@@ -154,7 +154,7 @@
       "excerpt": "Proteomics Resource, University of Washington, Seattle, WA, USA",
       "first_seen": "2026-09-20",
       "label": "An author's affiliation is the UW Proteomics Resource",
-      "last_seen": "2026-09-20",
+      "last_seen": "2026-12-07",
       "record": "R-000162",
       "rule": "R5",
       "rule_version": "2026-09-26.1",
@@ -162,7 +162,7 @@
       "source": {
         "cache": "sha256:118bf8dd3a6ed8a508e158a87c826d9ad1e2bf271a1cfa14b6cf7612de83e6bd",
         "name": "PMC",
-        "retrieved": "2026-09-20",
+        "retrieved": "2026-12-07",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5889294/"
       }
     }
@@ -339,8 +339,8 @@
         }
       ],
       "fulltext": {
-        "cache": "sha256:118bf8dd3a6ed8a508e158a87c826d9ad1e2bf271a1cfa14b6cf7612de83e6bd",
-        "checked": "2026-09-27",
+        "cache": "sha256:b76086b990c7089fd949022fa9cc43a375f50f7f89153321ddd24ea8cd81b66a",
+        "checked": "2026-12-07",
         "recheck_after": null,
         "status": "pmc_xml"
       },

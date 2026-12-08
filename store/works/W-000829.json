@@ -32,6 +32,26 @@
     {
       "criterion": 2,
       "detail": {
+        "match": "text"
+      },
+      "excerpt": "Support for this work was provided by a Project Grant from the Canadian Institutes of Health Research (PJT-206152 to J.C.W.), the National Institutes of Health (DE031274 to B.B.), the Saint Louis University President’s Research Fund (D.Z.) and the University of Washington’s Proteomics Resource (UWP…",
+      "first_seen": "2026-12-07",
+      "label": "UWPR award code (UWPR95794) stated in the paper",
+      "last_seen": "2026-12-07",
+      "record": "R-000829",
+      "rule": "R2",
+      "rule_version": "2026-09-26.1",
+      "section": "acknowledgements",
+      "source": {
+        "cache": "sha256:ffcf3e937770d4e3629db34de2ce637b142e7e50e71f0b23890548daa6e0cd51",
+        "name": "PMC",
+        "retrieved": "2026-12-07",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13622651/"
+      }
+    },
+    {
+      "criterion": 2,
+      "detail": {
         "field": "awards[].funder_award_id"
       },
       "excerpt": "UWPR95794",
@@ -67,6 +87,24 @@
         "name": "Crossref",
         "retrieved": "2026-11-21",
         "url": "https://api.crossref.org/works/10.64898/2026.09.08.750141"
+      }
+    },
+    {
+      "criterion": 4,
+      "detail": {},
+      "excerpt": "Support for this work was provided by a Project Grant from the Canadian Institutes of Health Research (PJT-206152 to J.C.W.), the National Institutes of Health (DE031274 to B.B.), the Saint Louis University President’s Research Fund (D.Z.) and the University of Washington’s Proteomics Resource (UWP…",
+      "first_seen": "2026-12-07",
+      "label": "The paper names the UW Proteomics Resource",
+      "last_seen": "2026-12-07",
+      "record": "R-000829",
+      "rule": "R3",
+      "rule_version": "2026-09-26.1",
+      "section": "acknowledgements",
+      "source": {
+        "cache": "sha256:ffcf3e937770d4e3629db34de2ce637b142e7e50e71f0b23890548daa6e0cd51",
+        "name": "PMC",
+        "retrieved": "2026-12-07",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13622651/"
       }
     },
     {
@@ -130,6 +168,26 @@
         "name": "OpenAlex",
         "retrieved": "2026-11-15",
         "url": "https://api.openalex.org/works?filter=fulltext.search:%22Washington%27s%20Proteomics%20Resource%22,doi:10.64898%2F2026.09.08.750141"
+      }
+    },
+    {
+      "criterion": 3,
+      "detail": {
+        "staff": "eng"
+      },
+      "excerpt": "We thank Judit Villen, Ricard Rodriguez-Mias and Jimmy Eng for help with mass spectrometry data acquisition and analysis, and Jeff McLean, Xuesong He and members of the Bor and Mougous laboratories for helpful discussions.",
+      "first_seen": "2026-12-07",
+      "label": "A UWPR staff member is thanked for data-analysis or technical help",
+      "last_seen": "2026-12-07",
+      "record": "R-000829",
+      "rule": "R7",
+      "rule_version": "2026-09-26.1",
+      "section": "acknowledgements",
+      "source": {
+        "cache": "sha256:ffcf3e937770d4e3629db34de2ce637b142e7e50e71f0b23890548daa6e0cd51",
+        "name": "PMC",
+        "retrieved": "2026-12-07",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13622651/"
       }
     }
   ],
@@ -356,10 +414,10 @@
         }
       ],
       "fulltext": {
-        "cache": null,
-        "checked": "2026-09-27",
-        "recheck_after": "2026-12-26",
-        "status": "unavailable"
+        "cache": "sha256:ffcf3e937770d4e3629db34de2ce637b142e7e50e71f0b23890548daa6e0cd51",
+        "checked": "2026-12-07",
+        "recheck_after": null,
+        "status": "pmc_xml"
       },
       "id": "R-000829",
       "ids": {
@@ -419,5 +477,5 @@
     "included": true,
     "since": "2026-09-20"
   },
-  "updated": "2026-11-21"
+  "updated": "2026-12-07"
 }

@@ -141,8 +141,8 @@
         }
       ],
       "fulltext": {
-        "cache": "sha256:0c98bfd3c9a5720994d04569736a1d4d125f8c4a7bb4d2be0018cd4969566dc8",
-        "checked": "2026-09-27",
+        "cache": "sha256:124ee9f72f3f6e02fe967ef70b62304e59016b92b0a31babc1e3fde87d78cba4",
+        "checked": "2026-12-07",
         "recheck_after": null,
         "status": "pmc_xml"
       },
@@ -204,5 +204,5 @@
     "included": true,
     "since": "2026-09-20"
   },
-  "updated": "2026-11-21"
+  "updated": "2026-12-07"
 }

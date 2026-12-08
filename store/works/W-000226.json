@@ -72,7 +72,7 @@
       "excerpt": "This work was also supported by the Arnold and Mabel Beckman Cryo-EM Center at the University of Washington and the Proteomics Resource (UWPR95794).",
       "first_seen": "2026-09-20",
       "label": "UWPR award code (UWPR95794) stated in the paper",
-      "last_seen": "2026-09-20",
+      "last_seen": "2026-12-07",
       "record": "R-000226",
       "rule": "R2",
       "rule_version": "2026-09-26.1",
@@ -80,7 +80,7 @@
       "source": {
         "cache": "sha256:480988c8eb449f1f5fac48a453135547ca323d6e64975e39cd3ee3a680320595",
         "name": "PMC",
-        "retrieved": "2026-09-20",
+        "retrieved": "2026-12-07",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6936959/"
       }
     },
@@ -110,7 +110,7 @@
       "excerpt": "This work was also supported by the Arnold and Mabel Beckman Cryo-EM Center at the University of Washington and the Proteomics Resource (UWPR95794).",
       "first_seen": "2026-09-20",
       "label": "The paper names the UW Proteomics Resource",
-      "last_seen": "2026-09-20",
+      "last_seen": "2026-12-07",
       "record": "R-000226",
       "rule": "R3",
       "rule_version": "2026-09-26.1",
@@ -118,7 +118,7 @@
       "source": {
         "cache": "sha256:480988c8eb449f1f5fac48a453135547ca323d6e64975e39cd3ee3a680320595",
         "name": "PMC",
-        "retrieved": "2026-09-20",
+        "retrieved": "2026-12-07",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6936959/"
       }
     }
@@ -475,8 +475,8 @@
         }
       ],
       "fulltext": {
-        "cache": "sha256:480988c8eb449f1f5fac48a453135547ca323d6e64975e39cd3ee3a680320595",
-        "checked": "2026-09-27",
+        "cache": "sha256:98045df544e1312c8d27b07e4feb0cb03a674224303b516a399513ab52e1c8f6",
+        "checked": "2026-12-07",
         "recheck_after": null,
         "status": "pmc_xml"
       },

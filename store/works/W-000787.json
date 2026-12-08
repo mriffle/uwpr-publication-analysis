@@ -1,5 +1,7 @@
 {
-  "aliases": [],
+  "aliases": [
+    "W-000936"
+  ],
   "canonical": "R-000787",
   "created": "2026-09-20",
   "discovery": [
@@ -8,6 +10,12 @@
       "first_seen": "2026-09-20",
       "last_seen": "2026-11-21",
       "record": "R-000787"
+    },
+    {
+      "channel": "B1",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07",
+      "record": "R-000940"
     },
     {
       "channel": "C2",
@@ -23,6 +31,29 @@
     }
   ],
   "evidence": [
+    {
+      "criterion": 1,
+      "detail": {
+        "first_seen": "2026-09-20",
+        "last_seen": "2026-12-07",
+        "list_key": "list:older:b47a5fb974d5",
+        "page": "older"
+      },
+      "excerpt": null,
+      "first_seen": "2026-09-20",
+      "label": "Listed on UWPR's publications page",
+      "last_seen": "2026-12-07",
+      "record": "R-000940",
+      "rule": "R1",
+      "rule_version": "2026-09-26.1",
+      "section": "official list",
+      "source": {
+        "cache": null,
+        "name": "UWPR website",
+        "retrieved": "2026-12-07",
+        "url": "https://proteomicsresource.washington.edu/publications/older/"
+      }
+    },
     {
       "criterion": 2,
       "detail": {
@@ -41,6 +72,26 @@
         "name": "OpenAlex",
         "retrieved": "2026-11-21",
         "url": "https://api.openalex.org/works/W2473275960"
+      }
+    },
+    {
+      "criterion": 2,
+      "detail": {
+        "field": "awards[].funder_award_id"
+      },
+      "excerpt": "UWPR95794",
+      "first_seen": "2026-12-07",
+      "label": "UWPR award code (UWPR95794) in the publication's funding metadata",
+      "last_seen": "2026-12-07",
+      "record": "R-000940",
+      "rule": "R2",
+      "rule_version": "2026-09-26.1",
+      "section": "metadata",
+      "source": {
+        "cache": null,
+        "name": "OpenAlex",
+        "retrieved": "2026-12-07",
+        "url": "https://api.openalex.org/works/W2022357593"
       }
     },
     {
@@ -130,8 +181,8 @@
       ],
       "fulltext": {
         "cache": null,
-        "checked": "2026-09-27",
-        "recheck_after": "2026-12-26",
+        "checked": "2026-12-07",
+        "recheck_after": "2027-03-07",
         "status": "unavailable"
       },
       "id": "R-000787",
@@ -179,6 +230,74 @@
       "venue": {
         "issn_l": "2157-2526",
         "name": "Journal of Bioterrorism & Biodefense",
+        "publisher": "OMICS Publishing Group"
+      },
+      "version_link": null,
+      "year": 2012
+    },
+    {
+      "abstract": null,
+      "authors": [
+        {
+          "affiliations": [],
+          "corresponding": true,
+          "name": "Wes E. Steiner",
+          "openalex": "A5060458036",
+          "orcid": null,
+          "staff": null
+        }
+      ],
+      "fulltext": {
+        "cache": null,
+        "checked": "2026-12-07",
+        "recheck_after": "2027-03-07",
+        "status": "unavailable"
+      },
+      "id": "R-000940",
+      "ids": {
+        "doi": "10.4172/2155-9872.1000144",
+        "openalex": "W2022357593",
+        "pmcid": null,
+        "pmid": null
+      },
+      "kind": "article",
+      "oa": {
+        "license": "cc-by",
+        "status": "hybrid",
+        "url": "https://doi.org/10.4172/2155-9872.1000144"
+      },
+      "published": "2012-01-01",
+      "retracted": false,
+      "sources": {
+        "openalex": "2026-12-07"
+      },
+      "title": "An Extraction Assay Analysis for Galanthamine in Guinea Pig Plasma and its Application to Nerve Agent Countermeasures",
+      "topics": [
+        {
+          "domain": "Life Sciences",
+          "field": "Pharmacology, Toxicology and Pharmaceutics",
+          "score": 0.43140000104904175,
+          "subfield": "Toxicology",
+          "topic": "Forensic Toxicology and Drug Analysis"
+        },
+        {
+          "domain": "Life Sciences",
+          "field": "Pharmacology, Toxicology and Pharmaceutics",
+          "score": 0.19300000369548798,
+          "subfield": "Toxicology",
+          "topic": "Pesticide Exposure and Toxicity"
+        },
+        {
+          "domain": "Life Sciences",
+          "field": "Agricultural and Biological Sciences",
+          "score": 0.09790000319480896,
+          "subfield": "Food Science",
+          "topic": "Pesticide Residue Analysis and Safety"
+        }
+      ],
+      "venue": {
+        "issn_l": "2155-9872",
+        "name": "Journal of Analytical & Bioanalytical Techniques",
         "publisher": "OMICS Publishing Group"
       },
       "version_link": null,

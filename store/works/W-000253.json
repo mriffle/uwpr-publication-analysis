@@ -86,7 +86,7 @@
       "excerpt": "Most of this work was supported by NIH grant R35GM119536 to J.V. The Villén lab is additionally supported by NIH grants R01AG056359, R01NS098329, and RM1 HG010461, Human Frontiers Science Program grant RGP0034/2018, a Research Program grant from the W.M. Keck Foundation, and the University of Washi…",
       "first_seen": "2026-09-20",
       "label": "UWPR award code (UWPR95794) stated in the paper",
-      "last_seen": "2026-09-20",
+      "last_seen": "2026-12-07",
       "record": "R-000253",
       "rule": "R2",
       "rule_version": "2026-09-26.1",
@@ -94,7 +94,7 @@
       "source": {
         "cache": "sha256:86a9cbf0ded014fe1ce60dc36f91158c73e97ea675a1c91a490ec3cac8ff40b3",
         "name": "PMC",
-        "retrieved": "2026-09-20",
+        "retrieved": "2026-12-07",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8783534/"
       }
     },
@@ -144,7 +144,7 @@
       "excerpt": "Most of this work was supported by NIH grant R35GM119536 to J.V. The Villén lab is additionally supported by NIH grants R01AG056359, R01NS098329, and RM1 HG010461, Human Frontiers Science Program grant RGP0034/2018, a Research Program grant from the W.M. Keck Foundation, and the University of Washi…",
       "first_seen": "2026-09-20",
       "label": "The paper names the UW Proteomics Resource",
-      "last_seen": "2026-09-20",
+      "last_seen": "2026-12-07",
       "record": "R-000253",
       "rule": "R3",
       "rule_version": "2026-09-26.1",
@@ -152,7 +152,7 @@
       "source": {
         "cache": "sha256:86a9cbf0ded014fe1ce60dc36f91158c73e97ea675a1c91a490ec3cac8ff40b3",
         "name": "PMC",
-        "retrieved": "2026-09-20",
+        "retrieved": "2026-12-07",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8783534/"
       }
     },
@@ -185,7 +185,7 @@
       "excerpt": "We thank Ariadna Llovet Soto and Jimmy Eng for software developments on the data analysis pipeline.",
       "first_seen": "2026-09-20",
       "label": "A UWPR staff member is thanked for data-analysis or technical help",
-      "last_seen": "2026-09-20",
+      "last_seen": "2026-12-07",
       "record": "R-000253",
       "rule": "R7",
       "rule_version": "2026-09-26.1",
@@ -193,7 +193,7 @@
       "source": {
         "cache": "sha256:86a9cbf0ded014fe1ce60dc36f91158c73e97ea675a1c91a490ec3cac8ff40b3",
         "name": "PMC",
-        "retrieved": "2026-09-20",
+        "retrieved": "2026-12-07",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8783534/"
       }
     }
@@ -301,8 +301,8 @@
         }
       ],
       "fulltext": {
-        "cache": "sha256:86a9cbf0ded014fe1ce60dc36f91158c73e97ea675a1c91a490ec3cac8ff40b3",
-        "checked": "2026-09-27",
+        "cache": "sha256:517bc51a52e06fc24945436c7b429d3f9129aa6556a7a52710c66e6c8e980c1d",
+        "checked": "2026-12-07",
         "recheck_after": null,
         "status": "pmc_xml"
       },
@@ -452,8 +452,8 @@
       ],
       "fulltext": {
         "cache": null,
-        "checked": "2026-09-27",
-        "recheck_after": "2026-12-26",
+        "checked": "2026-12-07",
+        "recheck_after": "2027-03-07",
         "status": "unavailable"
       },
       "id": "R-000580",

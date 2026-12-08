@@ -66,7 +66,7 @@
       "excerpt": "Mass spectrometry was completed at and supported in part by the University of Washington Proteomics Resource (UWPR 95794) with the assistance of Priska von Haller.",
       "first_seen": "2026-09-20",
       "label": "UWPR award code (UWPR95794) stated in the paper",
-      "last_seen": "2026-09-20",
+      "last_seen": "2026-12-07",
       "record": "R-000236",
       "rule": "R2",
       "rule_version": "2026-09-26.1",
@@ -74,7 +74,7 @@
       "source": {
         "cache": "sha256:d7fd7fa13cc6765cf4fe2ab9f31701eb408a30ce218687527ff81394f40e532f",
         "name": "PMC",
-        "retrieved": "2026-09-20",
+        "retrieved": "2026-12-07",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7142153/"
       }
     },
@@ -86,7 +86,7 @@
       "excerpt": "Mass spectrometry was completed at and supported in part by the University of Washington Proteomics Resource (UWPR 95794) with the assistance of Priska von Haller.",
       "first_seen": "2026-09-20",
       "label": "The paper names the UW Proteomics Resource",
-      "last_seen": "2026-09-20",
+      "last_seen": "2026-12-07",
       "record": "R-000236",
       "rule": "R3",
       "rule_version": "2026-09-26.1",
@@ -94,7 +94,7 @@
       "source": {
         "cache": "sha256:d7fd7fa13cc6765cf4fe2ab9f31701eb408a30ce218687527ff81394f40e532f",
         "name": "PMC",
-        "retrieved": "2026-09-20",
+        "retrieved": "2026-12-07",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7142153/"
       }
     },
@@ -106,7 +106,7 @@
       "excerpt": "We would like to thank Jimmy Eng, Vagisha Sharma, and Michael Riffle for assistance with data analysis.",
       "first_seen": "2026-09-20",
       "label": "A UWPR staff member is thanked for data-analysis or technical help",
-      "last_seen": "2026-09-20",
+      "last_seen": "2026-12-07",
       "record": "R-000236",
       "rule": "R7",
       "rule_version": "2026-09-26.1",
@@ -114,7 +114,7 @@
       "source": {
         "cache": "sha256:d7fd7fa13cc6765cf4fe2ab9f31701eb408a30ce218687527ff81394f40e532f",
         "name": "PMC",
-        "retrieved": "2026-09-20",
+        "retrieved": "2026-12-07",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7142153/"
       }
     }
@@ -229,7 +229,7 @@
       ],
       "fulltext": {
         "cache": "sha256:d7fd7fa13cc6765cf4fe2ab9f31701eb408a30ce218687527ff81394f40e532f",
-        "checked": "2026-09-27",
+        "checked": "2026-12-07",
         "recheck_after": null,
         "status": "pmc_xml"
       },
@@ -291,5 +291,5 @@
     "included": true,
     "since": "2026-09-20"
   },
-  "updated": "2026-11-21"
+  "updated": "2026-12-07"
 }

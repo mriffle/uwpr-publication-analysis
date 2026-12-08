@@ -92,7 +92,7 @@
       "excerpt": "This study was supported by the 10.13039/100000865Bill & Melinda Gates Foundation (OPP1156262 to D.V. and N.P.K., OPP1126258 to K.K.L. and H.Y.C., and OPP1159947 to Kymab Ltd.), a generous gift from the Audacious Project, a generous gift from Jodi Green and Mike Halperin, a generous gift from the H…",
       "first_seen": "2026-09-20",
       "label": "UWPR award code (UWPR95794) stated in the paper",
-      "last_seen": "2026-09-20",
+      "last_seen": "2026-12-07",
       "record": "R-000244",
       "rule": "R2",
       "rule_version": "2026-09-26.1",
@@ -100,7 +100,7 @@
       "source": {
         "cache": "sha256:c396362ab7c4ea215572df0374baf9651e8150c443cf1e2357647db0f8a7a493",
         "name": "PMC",
-        "retrieved": "2026-09-20",
+        "retrieved": "2026-12-07",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7604136/"
       }
     },
@@ -132,7 +132,7 @@
       "excerpt": "3U01AI42001-02S1 to M.P.), a Pew Biomedical Scholars Award (D.V.), Investigators in the Pathogenesis of Infectious Disease Awards from the Burroughs Wellcome Fund (D.V., M.P.), Fast Grants (D.V., M.P.) an Animal Models Contract HHSN272201700036I-75N93020F00001 (R.S.B), the University of Washington’…",
       "first_seen": "2026-09-20",
       "label": "UWPR award code (UWPR95794) stated in the paper",
-      "last_seen": "2026-09-20",
+      "last_seen": "2026-12-07",
       "record": "R-000584",
       "rule": "R2",
       "rule_version": "2026-09-26.1",
@@ -140,7 +140,7 @@
       "source": {
         "cache": "sha256:bbf4d2ff8c92c66205801dc33a9c61d14435ec6f3c19ebcb4b1a4548c3f34122",
         "name": "PMC",
-        "retrieved": "2026-09-20",
+        "retrieved": "2026-12-07",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7430571/"
       }
     },
@@ -170,7 +170,7 @@
       "excerpt": "This study was supported by the 10.13039/100000865Bill & Melinda Gates Foundation (OPP1156262 to D.V. and N.P.K., OPP1126258 to K.K.L. and H.Y.C., and OPP1159947 to Kymab Ltd.), a generous gift from the Audacious Project, a generous gift from Jodi Green and Mike Halperin, a generous gift from the H…",
       "first_seen": "2026-09-20",
       "label": "The paper names the UW Proteomics Resource",
-      "last_seen": "2026-09-20",
+      "last_seen": "2026-12-07",
       "record": "R-000244",
       "rule": "R3",
       "rule_version": "2026-09-26.1",
@@ -178,7 +178,7 @@
       "source": {
         "cache": "sha256:c396362ab7c4ea215572df0374baf9651e8150c443cf1e2357647db0f8a7a493",
         "name": "PMC",
-        "retrieved": "2026-09-20",
+        "retrieved": "2026-12-07",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7604136/"
       }
     },
@@ -188,7 +188,7 @@
       "excerpt": "3U01AI42001-02S1 to M.P.), a Pew Biomedical Scholars Award (D.V.), Investigators in the Pathogenesis of Infectious Disease Awards from the Burroughs Wellcome Fund (D.V., M.P.), Fast Grants (D.V., M.P.) an Animal Models Contract HHSN272201700036I-75N93020F00001 (R.S.B), the University of Washington’…",
       "first_seen": "2026-09-20",
       "label": "The paper names the UW Proteomics Resource",
-      "last_seen": "2026-09-20",
+      "last_seen": "2026-12-07",
       "record": "R-000584",
       "rule": "R3",
       "rule_version": "2026-09-26.1",
@@ -196,7 +196,7 @@
       "source": {
         "cache": "sha256:bbf4d2ff8c92c66205801dc33a9c61d14435ec6f3c19ebcb4b1a4548c3f34122",
         "name": "PMC",
-        "retrieved": "2026-09-20",
+        "retrieved": "2026-12-07",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7430571/"
       }
     }
@@ -1121,7 +1121,7 @@
       ],
       "fulltext": {
         "cache": "sha256:c396362ab7c4ea215572df0374baf9651e8150c443cf1e2357647db0f8a7a493",
-        "checked": "2026-09-27",
+        "checked": "2026-12-07",
         "recheck_after": null,
         "status": "pmc_xml"
       },
@@ -2048,7 +2048,7 @@
       ],
       "fulltext": {
         "cache": "sha256:bbf4d2ff8c92c66205801dc33a9c61d14435ec6f3c19ebcb4b1a4548c3f34122",
-        "checked": "2026-09-27",
+        "checked": "2026-12-07",
         "recheck_after": null,
         "status": "pmc_xml"
       },

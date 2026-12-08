@@ -66,7 +66,7 @@
       "excerpt": "Proteomics Resource, University of Washington, Seattle, WA, 98195, United States",
       "first_seen": "2026-09-20",
       "label": "An author's affiliation is the UW Proteomics Resource",
-      "last_seen": "2026-09-20",
+      "last_seen": "2026-12-07",
       "record": "R-000280",
       "rule": "R5",
       "rule_version": "2026-09-26.1",
@@ -74,7 +74,7 @@
       "source": {
         "cache": "sha256:7746ae60af16ce59eb3942f3a486a17b454c6a6f75441573042910cb8fa47e89",
         "name": "PMC",
-        "retrieved": "2026-09-20",
+        "retrieved": "2026-12-07",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10166710/"
       }
     },
@@ -209,8 +209,8 @@
         }
       ],
       "fulltext": {
-        "cache": "sha256:7746ae60af16ce59eb3942f3a486a17b454c6a6f75441573042910cb8fa47e89",
-        "checked": "2026-09-27",
+        "cache": "sha256:56d8a53fea6bc3919589d6030c0389cdb0bebd78b736bf8fa02136867fc843e2",
+        "checked": "2026-12-07",
         "recheck_after": null,
         "status": "pmc_xml"
       },
@@ -375,8 +375,8 @@
       ],
       "fulltext": {
         "cache": null,
-        "checked": "2026-09-27",
-        "recheck_after": "2026-12-26",
+        "checked": "2026-12-07",
+        "recheck_after": "2027-03-07",
         "status": "unavailable"
       },
       "id": "R-000742",

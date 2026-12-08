@@ -78,7 +78,7 @@
       "excerpt": "This work was supported by 10.13039/100000002National Institutes of Health grants T32 AR007108, R01 AR074939, R01 AR081654, R01 AI186337, and R21 AI183320 to T. M. This work was also supported in part by the University of Washington's Proteomics Resource (UWPR95794).",
       "first_seen": "2026-09-20",
       "label": "UWPR award code (UWPR95794) stated in the paper",
-      "last_seen": "2026-09-20",
+      "last_seen": "2026-12-07",
       "record": "R-000320",
       "rule": "R2",
       "rule_version": "2026-09-26.1",
@@ -86,7 +86,7 @@
       "source": {
         "cache": "sha256:a8b8ad1c3bdd0372c9eceaaca6d6631b57155db45268422e152fdeab84e3564a",
         "name": "PMC",
-        "retrieved": "2026-09-20",
+        "retrieved": "2026-12-07",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12314391/"
       }
     },
@@ -136,7 +136,7 @@
       "excerpt": "This work was supported by 10.13039/100000002National Institutes of Health grants T32 AR007108, R01 AR074939, R01 AR081654, R01 AI186337, and R21 AI183320 to T. M. This work was also supported in part by the University of Washington's Proteomics Resource (UWPR95794).",
       "first_seen": "2026-09-20",
       "label": "The paper names the UW Proteomics Resource",
-      "last_seen": "2026-09-20",
+      "last_seen": "2026-12-07",
       "record": "R-000320",
       "rule": "R3",
       "rule_version": "2026-09-26.1",
@@ -144,7 +144,7 @@
       "source": {
         "cache": "sha256:a8b8ad1c3bdd0372c9eceaaca6d6631b57155db45268422e152fdeab84e3564a",
         "name": "PMC",
-        "retrieved": "2026-09-20",
+        "retrieved": "2026-12-07",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12314391/"
       }
     },
@@ -154,7 +154,7 @@
       "excerpt": "Purified samples stored at −80 °C were thawed right before mass spectrometry analysis and 0.1% formic acid added to resuspend peptides and injected into an Orbitrap Exploris 480 (University of Washington’s Proteomics Resource).",
       "first_seen": "2026-09-20",
       "label": "The paper names the UW Proteomics Resource",
-      "last_seen": "2026-09-20",
+      "last_seen": "2026-12-07",
       "record": "R-000320",
       "rule": "R3",
       "rule_version": "2026-09-26.1",
@@ -162,7 +162,7 @@
       "source": {
         "cache": "sha256:a8b8ad1c3bdd0372c9eceaaca6d6631b57155db45268422e152fdeab84e3564a",
         "name": "PMC",
-        "retrieved": "2026-09-20",
+        "retrieved": "2026-12-07",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12314391/"
       }
     }
@@ -280,7 +280,7 @@
       ],
       "fulltext": {
         "cache": "sha256:a8b8ad1c3bdd0372c9eceaaca6d6631b57155db45268422e152fdeab84e3564a",
-        "checked": "2026-09-27",
+        "checked": "2026-12-07",
         "recheck_after": null,
         "status": "pmc_xml"
       },
@@ -342,5 +342,5 @@
     "included": true,
     "since": "2026-09-20"
   },
-  "updated": "2026-11-21"
+  "updated": "2026-12-07"
 }

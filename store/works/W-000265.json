@@ -98,7 +98,7 @@
       "excerpt": "This work was supported in part by the University of Washington’s Proteomics Resource (UWPR95794).",
       "first_seen": "2026-09-20",
       "label": "UWPR award code (UWPR95794) stated in the paper",
-      "last_seen": "2026-09-20",
+      "last_seen": "2026-12-07",
       "record": "R-000265",
       "rule": "R2",
       "rule_version": "2026-09-26.1",
@@ -106,7 +106,7 @@
       "source": {
         "cache": "sha256:dc2d5e209f371c8b51137caaba9bd1ea3a90bf53a6a61128afe814201ed4186d",
         "name": "PMC",
-        "retrieved": "2026-09-20",
+        "retrieved": "2026-12-07",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8892443/"
       }
     },
@@ -118,7 +118,7 @@
       "excerpt": "University of Washington10.13039/100007812UWPR95794",
       "first_seen": "2026-09-20",
       "label": "UWPR award code (UWPR95794) stated in the paper",
-      "last_seen": "2026-09-20",
+      "last_seen": "2026-12-07",
       "record": "R-000265",
       "rule": "R2",
       "rule_version": "2026-09-26.1",
@@ -126,7 +126,7 @@
       "source": {
         "cache": "sha256:dc2d5e209f371c8b51137caaba9bd1ea3a90bf53a6a61128afe814201ed4186d",
         "name": "PMC",
-        "retrieved": "2026-09-20",
+        "retrieved": "2026-12-07",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8892443/"
       }
     },
@@ -176,7 +176,7 @@
       "excerpt": "This work was supported in part by the University of Washington’s Proteomics Resource (UWPR95794).",
       "first_seen": "2026-09-20",
       "label": "The paper names the UW Proteomics Resource",
-      "last_seen": "2026-09-20",
+      "last_seen": "2026-12-07",
       "record": "R-000265",
       "rule": "R3",
       "rule_version": "2026-09-26.1",
@@ -184,7 +184,7 @@
       "source": {
         "cache": "sha256:dc2d5e209f371c8b51137caaba9bd1ea3a90bf53a6a61128afe814201ed4186d",
         "name": "PMC",
-        "retrieved": "2026-09-20",
+        "retrieved": "2026-12-07",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8892443/"
       }
     }
@@ -332,7 +332,7 @@
       ],
       "fulltext": {
         "cache": "sha256:dc2d5e209f371c8b51137caaba9bd1ea3a90bf53a6a61128afe814201ed4186d",
-        "checked": "2026-09-27",
+        "checked": "2026-12-07",
         "recheck_after": null,
         "status": "pmc_xml"
       },
@@ -527,8 +527,8 @@
       ],
       "fulltext": {
         "cache": null,
-        "checked": "2026-09-27",
-        "recheck_after": "2026-12-26",
+        "checked": "2026-12-07",
+        "recheck_after": "2027-03-07",
         "status": "unavailable"
       },
       "id": "R-000586",
@@ -592,5 +592,5 @@
     "included": true,
     "since": "2026-09-20"
   },
-  "updated": "2026-11-21"
+  "updated": "2026-12-07"
 }

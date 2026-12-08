@@ -104,7 +104,7 @@
       "excerpt": "This work was supported in part by National Institutes of Health Grants R01GM111772, R01DK143511, T32DK007247, T32GM007750, TL1TR002318, R24GM141156, U01DK137097 and R01DK143511, as well as by the University of Washington’s Proteomics Resource (UWPR95794).",
       "first_seen": "2026-09-20",
       "label": "UWPR award code (UWPR95794) stated in the paper",
-      "last_seen": "2026-09-20",
+      "last_seen": "2026-12-07",
       "record": "R-000327",
       "rule": "R2",
       "rule_version": "2026-09-26.1",
@@ -112,7 +112,7 @@
       "source": {
         "cache": "sha256:472107214eec6b82ea321deb1a8e6fa62c8efe765fcc90d901aefbc20ec9c014",
         "name": "PMC",
-        "retrieved": "2026-09-20",
+        "retrieved": "2026-12-07",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13079756/"
       }
     },
@@ -144,7 +144,7 @@
       "excerpt": "This work is supported in part by the University of Washington’s Proteomics Resource (UWPR95794).",
       "first_seen": "2026-09-20",
       "label": "UWPR award code (UWPR95794) stated in the paper",
-      "last_seen": "2026-09-20",
+      "last_seen": "2026-12-07",
       "record": "R-000817",
       "rule": "R2",
       "rule_version": "2026-09-26.1",
@@ -152,7 +152,7 @@
       "source": {
         "cache": "sha256:f5d5a00edae772b73c965ad4ac699d75d1a90e2dacd2c4ed265495d3216e4a9a",
         "name": "PMC",
-        "retrieved": "2026-09-20",
+        "retrieved": "2026-12-07",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12871327/"
       }
     },
@@ -164,7 +164,7 @@
       "excerpt": "This work is supported in part by the University of Washington’s Proteomics Resource (UWPR95794).",
       "first_seen": "2026-09-20",
       "label": "UWPR award code (UWPR95794) stated in the paper",
-      "last_seen": "2026-09-20",
+      "last_seen": "2026-12-07",
       "record": "R-000817",
       "rule": "R2",
       "rule_version": "2026-09-26.1",
@@ -172,7 +172,7 @@
       "source": {
         "cache": "sha256:f5d5a00edae772b73c965ad4ac699d75d1a90e2dacd2c4ed265495d3216e4a9a",
         "name": "PMC",
-        "retrieved": "2026-09-20",
+        "retrieved": "2026-12-07",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12871327/"
       }
     },
@@ -202,7 +202,7 @@
       "excerpt": "This work was supported in part by National Institutes of Health Grants R01GM111772, R01DK143511, T32DK007247, T32GM007750, TL1TR002318, R24GM141156, U01DK137097 and R01DK143511, as well as by the University of Washington’s Proteomics Resource (UWPR95794).",
       "first_seen": "2026-09-20",
       "label": "The paper names the UW Proteomics Resource",
-      "last_seen": "2026-09-20",
+      "last_seen": "2026-12-07",
       "record": "R-000327",
       "rule": "R3",
       "rule_version": "2026-09-26.1",
@@ -210,7 +210,7 @@
       "source": {
         "cache": "sha256:472107214eec6b82ea321deb1a8e6fa62c8efe765fcc90d901aefbc20ec9c014",
         "name": "PMC",
-        "retrieved": "2026-09-20",
+        "retrieved": "2026-12-07",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13079756/"
       }
     },
@@ -220,7 +220,7 @@
       "excerpt": "This work is supported in part by the University of Washington’s Proteomics Resource (UWPR95794).",
       "first_seen": "2026-09-20",
       "label": "The paper names the UW Proteomics Resource",
-      "last_seen": "2026-09-20",
+      "last_seen": "2026-12-07",
       "record": "R-000817",
       "rule": "R3",
       "rule_version": "2026-09-26.1",
@@ -228,7 +228,7 @@
       "source": {
         "cache": "sha256:f5d5a00edae772b73c965ad4ac699d75d1a90e2dacd2c4ed265495d3216e4a9a",
         "name": "PMC",
-        "retrieved": "2026-09-20",
+        "retrieved": "2026-12-07",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12871327/"
       }
     },
@@ -238,7 +238,7 @@
       "excerpt": "This work is supported in part by the University of Washington’s Proteomics Resource (UWPR95794).",
       "first_seen": "2026-09-20",
       "label": "The paper names the UW Proteomics Resource",
-      "last_seen": "2026-09-20",
+      "last_seen": "2026-12-07",
       "record": "R-000817",
       "rule": "R3",
       "rule_version": "2026-09-26.1",
@@ -246,7 +246,7 @@
       "source": {
         "cache": "sha256:f5d5a00edae772b73c965ad4ac699d75d1a90e2dacd2c4ed265495d3216e4a9a",
         "name": "PMC",
-        "retrieved": "2026-09-20",
+        "retrieved": "2026-12-07",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12871327/"
       }
     }
@@ -520,7 +520,7 @@
       ],
       "fulltext": {
         "cache": "sha256:472107214eec6b82ea321deb1a8e6fa62c8efe765fcc90d901aefbc20ec9c014",
-        "checked": "2026-09-27",
+        "checked": "2026-12-07",
         "recheck_after": null,
         "status": "pmc_xml"
       },
@@ -840,8 +840,8 @@
         }
       ],
       "fulltext": {
-        "cache": "sha256:f5d5a00edae772b73c965ad4ac699d75d1a90e2dacd2c4ed265495d3216e4a9a",
-        "checked": "2026-09-27",
+        "cache": "sha256:296e2b0970d6dc258282f66c70348e07ac68677468fcd259caa0f214a7f46f2f",
+        "checked": "2026-12-07",
         "recheck_after": null,
         "status": "pmc_xml"
       },
@@ -906,5 +906,5 @@
     "included": true,
     "since": "2026-09-20"
   },
-  "updated": "2026-11-21"
+  "updated": "2026-12-07"
 }

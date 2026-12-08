@@ -60,7 +60,7 @@
       "excerpt": "This work was funded by N.I.H. grants UL1RR025014, CA015704, CA129132 and CA164545 to A.B and 5R33CA099139-04 to D.R.G. This work was also supported in part by the University of Washington's Proteomics Resource (UWPR95794).",
       "first_seen": "2026-09-20",
       "label": "UWPR award code (UWPR95794) stated in the paper",
-      "last_seen": "2026-09-20",
+      "last_seen": "2026-12-07",
       "record": "R-000093",
       "rule": "R2",
       "rule_version": "2026-09-26.1",
@@ -68,7 +68,7 @@
       "source": {
         "cache": "sha256:711deea5d66dd1bf059c5cffe59ebfa94ac9d7a3220cbfaedf115674cfd058f7",
         "name": "PMC",
-        "retrieved": "2026-09-20",
+        "retrieved": "2026-12-07",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3564549/"
       }
     },
@@ -78,7 +78,7 @@
       "excerpt": "This work was funded by N.I.H. grants UL1RR025014, CA015704, CA129132 and CA164545 to A.B and 5R33CA099139-04 to D.R.G. This work was also supported in part by the University of Washington's Proteomics Resource (UWPR95794).",
       "first_seen": "2026-09-20",
       "label": "The paper names the UW Proteomics Resource",
-      "last_seen": "2026-09-20",
+      "last_seen": "2026-12-07",
       "record": "R-000093",
       "rule": "R3",
       "rule_version": "2026-09-26.1",
@@ -86,7 +86,7 @@
       "source": {
         "cache": "sha256:711deea5d66dd1bf059c5cffe59ebfa94ac9d7a3220cbfaedf115674cfd058f7",
         "name": "PMC",
-        "retrieved": "2026-09-20",
+        "retrieved": "2026-12-07",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3564549/"
       }
     },
@@ -98,7 +98,7 @@
       "excerpt": "We thank Priska Von Haller for help with mass spectrometry, Martin Morgan for computational advice, Phil Gafken for helpful discussions and Vid Leko for comments on the manuscript.",
       "first_seen": "2026-09-20",
       "label": "A UWPR staff member is thanked for data-analysis or technical help",
-      "last_seen": "2026-09-20",
+      "last_seen": "2026-12-07",
       "record": "R-000093",
       "rule": "R7",
       "rule_version": "2026-09-26.1",
@@ -106,7 +106,7 @@
       "source": {
         "cache": "sha256:711deea5d66dd1bf059c5cffe59ebfa94ac9d7a3220cbfaedf115674cfd058f7",
         "name": "PMC",
-        "retrieved": "2026-09-20",
+        "retrieved": "2026-12-07",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3564549/"
       }
     }
@@ -328,8 +328,8 @@
         }
       ],
       "fulltext": {
-        "cache": "sha256:711deea5d66dd1bf059c5cffe59ebfa94ac9d7a3220cbfaedf115674cfd058f7",
-        "checked": "2026-09-27",
+        "cache": "sha256:e5550ab39f4470edc0259d1d51c75d1d9c7bca589e09c4dc3a898049ec3f4795",
+        "checked": "2026-12-07",
         "recheck_after": null,
         "status": "pmc_xml"
       },

@@ -90,7 +90,7 @@
       "excerpt": "We acknowledge support from the NIH to the Northwestern Proteomics Core Facility (CA060553 and GM108569), the University of Washington Proteomics Resource (UWPR95794), DV (R01GM120553 and HHSN272201700059C) and JDM (AI080609).",
       "first_seen": "2026-09-20",
       "label": "UWPR award code (UWPR95794) stated in the paper",
-      "last_seen": "2026-09-20",
+      "last_seen": "2026-12-07",
       "record": "R-000197",
       "rule": "R2",
       "rule_version": "2026-09-26.1",
@@ -98,7 +98,7 @@
       "source": {
         "cache": "sha256:ce580dd07f7f8440cf8ac976efd5613342d98e8e62575ceb585acb6cb8f53f1f",
         "name": "PMC",
-        "retrieved": "2026-09-20",
+        "retrieved": "2026-12-07",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6239978/"
       }
     },
@@ -148,7 +148,7 @@
       "excerpt": "We acknowledge support from the NIH to the Northwestern Proteomics Core Facility (CA060553 and GM108569), the University of Washington Proteomics Resource (UWPR95794), DV (R01GM120553 and HHSN272201700059C) and JDM (AI080609).",
       "first_seen": "2026-09-20",
       "label": "The paper names the UW Proteomics Resource",
-      "last_seen": "2026-09-20",
+      "last_seen": "2026-12-07",
       "record": "R-000197",
       "rule": "R3",
       "rule_version": "2026-09-26.1",
@@ -156,7 +156,7 @@
       "source": {
         "cache": "sha256:ce580dd07f7f8440cf8ac976efd5613342d98e8e62575ceb585acb6cb8f53f1f",
         "name": "PMC",
-        "retrieved": "2026-09-20",
+        "retrieved": "2026-12-07",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6239978/"
       }
     },
@@ -447,8 +447,8 @@
         }
       ],
       "fulltext": {
-        "cache": "sha256:ce580dd07f7f8440cf8ac976efd5613342d98e8e62575ceb585acb6cb8f53f1f",
-        "checked": "2026-09-27",
+        "cache": "sha256:298f5920d14f062a1cf0ac1de4f2585b2f212c76f2f096ab4f26d3848a62ef5c",
+        "checked": "2026-12-07",
         "recheck_after": null,
         "status": "pmc_xml"
       },
@@ -510,5 +510,5 @@
     "included": true,
     "since": "2026-09-20"
   },
-  "updated": "2026-11-21"
+  "updated": "2026-12-07"
 }

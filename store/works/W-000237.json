@@ -81,7 +81,7 @@
       "excerpt": "We thank P. von Haller at the University of Washington Proteomics Resource (UWPR) and M. Sadilek for mass spectrometry assistance.",
       "first_seen": "2026-09-20",
       "label": "The paper names the UW Proteomics Resource",
-      "last_seen": "2026-09-20",
+      "last_seen": "2026-12-07",
       "record": "R-000237",
       "rule": "R3",
       "rule_version": "2026-09-26.1",
@@ -89,7 +89,7 @@
       "source": {
         "cache": "sha256:814c098770f6e1dab60fb6898339880912c298f109202860c8e11999597e8b8c",
         "name": "PMC",
-        "retrieved": "2026-09-20",
+        "retrieved": "2026-12-07",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7700871/"
       }
     },
@@ -164,7 +164,7 @@
       "excerpt": "We thank P. von Haller at the University of Washington Proteomics Resource (UWPR) and M. Sadilek for mass spectrometry assistance.",
       "first_seen": "2026-09-20",
       "label": "A UWPR staff member is thanked for data-analysis or technical help",
-      "last_seen": "2026-09-20",
+      "last_seen": "2026-12-07",
       "record": "R-000237",
       "rule": "R7",
       "rule_version": "2026-09-26.1",
@@ -172,7 +172,7 @@
       "source": {
         "cache": "sha256:814c098770f6e1dab60fb6898339880912c298f109202860c8e11999597e8b8c",
         "name": "PMC",
-        "retrieved": "2026-09-20",
+        "retrieved": "2026-12-07",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7700871/"
       }
     }
@@ -332,7 +332,7 @@
       ],
       "fulltext": {
         "cache": "sha256:814c098770f6e1dab60fb6898339880912c298f109202860c8e11999597e8b8c",
-        "checked": "2026-09-27",
+        "checked": "2026-12-07",
         "recheck_after": null,
         "status": "pmc_xml"
       },
@@ -497,8 +497,8 @@
       ],
       "fulltext": {
         "cache": null,
-        "checked": "2026-09-27",
-        "recheck_after": "2026-12-26",
+        "checked": "2026-12-07",
+        "recheck_after": "2027-03-07",
         "status": "unavailable"
       },
       "id": "R-000746",
@@ -701,8 +701,8 @@
       ],
       "fulltext": {
         "cache": null,
-        "checked": "2026-09-27",
-        "recheck_after": "2026-12-26",
+        "checked": "2026-12-07",
+        "recheck_after": "2027-03-07",
         "status": "unavailable"
       },
       "id": "R-000745",

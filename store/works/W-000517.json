@@ -17,7 +17,7 @@
       "excerpt": "We thank the University of Washington Proteomics Resource for advice and helpful discussions.",
       "first_seen": "2026-09-20",
       "label": "The paper names the UW Proteomics Resource",
-      "last_seen": "2026-09-20",
+      "last_seen": "2026-12-07",
       "record": "R-000517",
       "rule": "R3",
       "rule_version": "2026-09-26.1",
@@ -25,7 +25,7 @@
       "source": {
         "cache": "sha256:2f487eb9bb8a8b4d32da9271f149e174c867c0857ebc0d26d59d22c608996f66",
         "name": "PMC",
-        "retrieved": "2026-09-20",
+        "retrieved": "2026-12-07",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9667921/"
       }
     }
@@ -326,7 +326,7 @@
       ],
       "fulltext": {
         "cache": "sha256:2f487eb9bb8a8b4d32da9271f149e174c867c0857ebc0d26d59d22c608996f66",
-        "checked": "2026-09-27",
+        "checked": "2026-12-07",
         "recheck_after": null,
         "status": "pmc_xml"
       },

@@ -260,8 +260,8 @@
         }
       ],
       "fulltext": {
-        "cache": "sha256:6d4fe8f1b04d929a2f0fcae7fbe8cbda6bddaac09fd694ee0c0be80a78e5d679",
-        "checked": "2026-09-27",
+        "cache": "sha256:57b07144261a9ab2d3414ed72e8792e0403ca2a562b76fd738a5ecdab0e468cd",
+        "checked": "2026-12-07",
         "recheck_after": null,
         "status": "pmc_xml"
       },
@@ -471,8 +471,8 @@
       ],
       "fulltext": {
         "cache": null,
-        "checked": "2026-09-27",
-        "recheck_after": "2026-12-26",
+        "checked": "2026-12-07",
+        "recheck_after": "2027-03-07",
         "status": "unavailable"
       },
       "id": "R-000626",

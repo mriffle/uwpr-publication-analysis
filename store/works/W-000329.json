@@ -333,7 +333,7 @@
       ],
       "fulltext": {
         "cache": "sha256:ef8eeaa45cb0e1baa591b531c091c1882cc921c59aa14aeab3c0d39e40a8c7c3",
-        "checked": "2026-09-27",
+        "checked": "2026-12-07",
         "recheck_after": null,
         "status": "pmc_xml"
       },
@@ -558,8 +558,8 @@
       ],
       "fulltext": {
         "cache": null,
-        "checked": "2026-09-27",
-        "recheck_after": "2026-12-26",
+        "checked": "2026-12-07",
+        "recheck_after": "2027-03-07",
         "status": "unavailable"
       },
       "id": "R-000735",

@@ -204,8 +204,8 @@
       ],
       "fulltext": {
         "cache": null,
-        "checked": "2026-11-15",
-        "recheck_after": "2027-02-13",
+        "checked": "2026-12-07",
+        "recheck_after": "2027-03-07",
         "status": "unavailable"
       },
       "id": "R-000912",
@@ -266,5 +266,5 @@
     "included": true,
     "since": "2026-11-15"
   },
-  "updated": "2026-11-21"
+  "updated": "2026-12-07"
 }

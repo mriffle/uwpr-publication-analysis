@@ -78,7 +78,7 @@
       "excerpt": "This work was also partly supported by the University of Washington’s Proteomics Resource (UWPR95794).",
       "first_seen": "2026-09-20",
       "label": "UWPR award code (UWPR95794) stated in the paper",
-      "last_seen": "2026-09-20",
+      "last_seen": "2026-12-07",
       "record": "R-000189",
       "rule": "R2",
       "rule_version": "2026-09-26.1",
@@ -86,7 +86,7 @@
       "source": {
         "cache": "sha256:b530736511e0bcdcbfe3db331c31082e6b963fd74b4ca32fa04243d5a864f04d",
         "name": "PMC",
-        "retrieved": "2026-09-20",
+        "retrieved": "2026-12-07",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5909843/"
       }
     },
@@ -136,7 +136,7 @@
       "excerpt": "This work was also partly supported by the University of Washington’s Proteomics Resource (UWPR95794).",
       "first_seen": "2026-09-20",
       "label": "The paper names the UW Proteomics Resource",
-      "last_seen": "2026-09-20",
+      "last_seen": "2026-12-07",
       "record": "R-000189",
       "rule": "R3",
       "rule_version": "2026-09-26.1",
@@ -144,7 +144,7 @@
       "source": {
         "cache": "sha256:b530736511e0bcdcbfe3db331c31082e6b963fd74b4ca32fa04243d5a864f04d",
         "name": "PMC",
-        "retrieved": "2026-09-20",
+        "retrieved": "2026-12-07",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5909843/"
       }
     }
@@ -327,8 +327,8 @@
         }
       ],
       "fulltext": {
-        "cache": "sha256:b530736511e0bcdcbfe3db331c31082e6b963fd74b4ca32fa04243d5a864f04d",
-        "checked": "2026-09-27",
+        "cache": "sha256:a757fb7463ed4b6fa9bd126197bc2737c6bbdb2048a24cbf068b97825d40e993",
+        "checked": "2026-12-07",
         "recheck_after": null,
         "status": "pmc_xml"
       },
@@ -390,5 +390,5 @@
     "included": true,
     "since": "2026-09-20"
   },
-  "updated": "2026-11-21"
+  "updated": "2026-12-07"
 }

@@ -38,6 +38,26 @@
     {
       "criterion": 2,
       "detail": {
+        "match": "text"
+      },
+      "excerpt": "This work is supported in part by the University of Washington’s Proteomics Resource (UWPR95794).",
+      "first_seen": "2026-12-07",
+      "label": "UWPR award code (UWPR95794) stated in the paper",
+      "last_seen": "2026-12-07",
+      "record": "R-000911",
+      "rule": "R2",
+      "rule_version": "2026-09-26.1",
+      "section": "acknowledgements",
+      "source": {
+        "cache": "sha256:da954bcd1aea01777e5ef1aabdbe168c53448458fd0888124b66eff5984471c0",
+        "name": "PMC",
+        "retrieved": "2026-12-07",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13780488/"
+      }
+    },
+    {
+      "criterion": 2,
+      "detail": {
         "field": "awards[].funder_award_id"
       },
       "excerpt": "UWPR95794",
@@ -53,6 +73,24 @@
         "name": "OpenAlex",
         "retrieved": "2026-11-15",
         "url": "https://api.openalex.org/works/W7225200310"
+      }
+    },
+    {
+      "criterion": 4,
+      "detail": {},
+      "excerpt": "This work is supported in part by the University of Washington’s Proteomics Resource (UWPR95794).",
+      "first_seen": "2026-12-07",
+      "label": "The paper names the UW Proteomics Resource",
+      "last_seen": "2026-12-07",
+      "record": "R-000911",
+      "rule": "R3",
+      "rule_version": "2026-09-26.1",
+      "section": "acknowledgements",
+      "source": {
+        "cache": "sha256:da954bcd1aea01777e5ef1aabdbe168c53448458fd0888124b66eff5984471c0",
+        "name": "PMC",
+        "retrieved": "2026-12-07",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13780488/"
       }
     },
     {
@@ -252,10 +290,10 @@
         }
       ],
       "fulltext": {
-        "cache": null,
-        "checked": "2026-11-15",
-        "recheck_after": "2027-02-13",
-        "status": "unavailable"
+        "cache": "sha256:da954bcd1aea01777e5ef1aabdbe168c53448458fd0888124b66eff5984471c0",
+        "checked": "2026-12-07",
+        "recheck_after": null,
+        "status": "pmc_xml"
       },
       "id": "R-000911",
       "ids": {
@@ -315,5 +353,5 @@
     "included": true,
     "since": "2026-11-15"
   },
-  "updated": "2026-11-21"
+  "updated": "2026-12-07"
 }

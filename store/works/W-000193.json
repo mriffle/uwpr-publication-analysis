@@ -78,7 +78,7 @@
       "excerpt": "This work is supported in part by the University of Washington's Proteomics Resource (UWPR95794) and NIH grants U01 HL100405 (C.E.M. and R.T.M.), P01 GM081619 (C.E.M. and R.T.M.), R01 HL084642 (C.E.M.), P01 HL094374 (C.E.M.) and an award from the Foundation Leducq Transatlantic Network of Excellenc…",
       "first_seen": "2026-09-20",
       "label": "UWPR award code (UWPR95794) stated in the paper",
-      "last_seen": "2026-09-20",
+      "last_seen": "2026-12-07",
       "record": "R-000193",
       "rule": "R2",
       "rule_version": "2026-09-26.1",
@@ -86,7 +86,7 @@
       "source": {
         "cache": "sha256:9f1ce9e3d4d52bdf0e36374b0cd5f86047d947e43903e4198030746e5683b794",
         "name": "PMC",
-        "retrieved": "2026-09-20",
+        "retrieved": "2026-12-07",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5993047/"
       }
     },
@@ -136,7 +136,7 @@
       "excerpt": "This work is supported in part by the University of Washington's Proteomics Resource (UWPR95794) and NIH grants U01 HL100405 (C.E.M. and R.T.M.), P01 GM081619 (C.E.M. and R.T.M.), R01 HL084642 (C.E.M.), P01 HL094374 (C.E.M.) and an award from the Foundation Leducq Transatlantic Network of Excellenc…",
       "first_seen": "2026-09-20",
       "label": "The paper names the UW Proteomics Resource",
-      "last_seen": "2026-09-20",
+      "last_seen": "2026-12-07",
       "record": "R-000193",
       "rule": "R3",
       "rule_version": "2026-09-26.1",
@@ -144,7 +144,7 @@
       "source": {
         "cache": "sha256:9f1ce9e3d4d52bdf0e36374b0cd5f86047d947e43903e4198030746e5683b794",
         "name": "PMC",
-        "retrieved": "2026-09-20",
+        "retrieved": "2026-12-07",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5993047/"
       }
     }
@@ -394,7 +394,7 @@
       ],
       "fulltext": {
         "cache": "sha256:9f1ce9e3d4d52bdf0e36374b0cd5f86047d947e43903e4198030746e5683b794",
-        "checked": "2026-09-27",
+        "checked": "2026-12-07",
         "recheck_after": null,
         "status": "pmc_xml"
       },
@@ -456,5 +456,5 @@
     "included": true,
     "since": "2026-09-20"
   },
-  "updated": "2026-11-21"
+  "updated": "2026-12-07"
 }
