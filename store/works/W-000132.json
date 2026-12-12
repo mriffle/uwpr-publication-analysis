@@ -275,12 +275,6 @@
               "name": "University of Washington",
               "raw": "Department of Immunology, University of Washington School of Medicine , Seattle WA 98195",
               "ror": "00cvxb145"
-            },
-            {
-              "country": "US",
-              "name": "Benaroya Research Institute",
-              "raw": "‖Benaroya Research Institute, Seattle WA 98101; and",
-              "ror": "04j9rp686"
             }
           ],
           "corresponding": false,
@@ -402,5 +396,5 @@
     "included": true,
     "since": "2026-09-20"
   },
-  "updated": "2026-12-07"
+  "updated": "2026-12-12"
 }

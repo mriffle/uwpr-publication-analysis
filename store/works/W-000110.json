@@ -116,13 +116,7 @@
             {
               "country": "US",
               "name": "University of Washington",
-              "raw": "The\rDivision of Gastroenterology, Department of Medicine, University of Washington, 1959 North East Pacific Street, Seattle, Washington 98195, United States",
-              "ror": "00cvxb145"
-            },
-            {
-              "country": "US",
-              "name": "University of Washington",
-              "raw": "The#R#Division of Gastroenterology, Department of Medicine, University of Washington, 1959 North East Pacific Street, Seattle, Washington 98195, United States",
+              "raw": "The Division of Gastroenterology, Department of Medicine, University of Washington, 1959 North East Pacific Street, Seattle, Washington 98195, United States",
               "ror": "00cvxb145"
             }
           ],
@@ -137,13 +131,7 @@
             {
               "country": "US",
               "name": "University of Washington",
-              "raw": "The\rDivision of Gastroenterology, Department of Medicine, University of Washington, 1959 North East Pacific Street, Seattle, Washington 98195, United States",
-              "ror": "00cvxb145"
-            },
-            {
-              "country": "US",
-              "name": "University of Washington",
-              "raw": "The#R#Division of Gastroenterology, Department of Medicine, University of Washington, 1959 North East Pacific Street, Seattle, Washington 98195, United States",
+              "raw": "The Division of Gastroenterology, Department of Medicine, University of Washington, 1959 North East Pacific Street, Seattle, Washington 98195, United States",
               "ror": "00cvxb145"
             }
           ],
@@ -158,13 +146,7 @@
             {
               "country": "US",
               "name": "University of Washington",
-              "raw": "The\rDivision of Gastroenterology, Department of Medicine, University of Washington, 1959 North East Pacific Street, Seattle, Washington 98195, United States",
-              "ror": "00cvxb145"
-            },
-            {
-              "country": "US",
-              "name": "University of Washington",
-              "raw": "The#R#Division of Gastroenterology, Department of Medicine, University of Washington, 1959 North East Pacific Street, Seattle, Washington 98195, United States",
+              "raw": "The Division of Gastroenterology, Department of Medicine, University of Washington, 1959 North East Pacific Street, Seattle, Washington 98195, United States",
               "ror": "00cvxb145"
             }
           ],
@@ -179,13 +161,7 @@
             {
               "country": "US",
               "name": "University of Washington",
-              "raw": "The\rDivision of Gastroenterology, Department of Medicine, University of Washington, 1959 North East Pacific Street, Seattle, Washington 98195, United States",
-              "ror": "00cvxb145"
-            },
-            {
-              "country": "US",
-              "name": "University of Washington",
-              "raw": "The#R#Division of Gastroenterology, Department of Medicine, University of Washington, 1959 North East Pacific Street, Seattle, Washington 98195, United States",
+              "raw": "The Division of Gastroenterology, Department of Medicine, University of Washington, 1959 North East Pacific Street, Seattle, Washington 98195, United States",
               "ror": "00cvxb145"
             }
           ],
@@ -200,13 +176,7 @@
             {
               "country": null,
               "name": null,
-              "raw": "Fred\rHutchinson Cancer Research Center, 1100 Fairview Avenue North, Seattle, Washington 98109, United States",
-              "ror": null
-            },
-            {
-              "country": null,
-              "name": null,
-              "raw": "Fred#R#Hutchinson Cancer Research Center, 1100 Fairview Avenue North, Seattle, Washington 98109, United States",
+              "raw": "Fred Hutchinson Cancer Research Center, 1100 Fairview Avenue North, Seattle, Washington 98109, United States",
               "ror": null
             }
           ],
@@ -221,13 +191,7 @@
             {
               "country": null,
               "name": null,
-              "raw": "Fred\rHutchinson Cancer Research Center, 1100 Fairview Avenue North, Seattle, Washington 98109, United States",
-              "ror": null
-            },
-            {
-              "country": null,
-              "name": null,
-              "raw": "Fred#R#Hutchinson Cancer Research Center, 1100 Fairview Avenue North, Seattle, Washington 98109, United States",
+              "raw": "Fred Hutchinson Cancer Research Center, 1100 Fairview Avenue North, Seattle, Washington 98109, United States",
               "ror": null
             }
           ],
@@ -242,13 +206,7 @@
             {
               "country": null,
               "name": null,
-              "raw": "Department\rof Pharmaceutical Science, School of Pharmacy, University of Maryland, 20 North Pine Street, Baltimore, Maryland 21201, United States",
-              "ror": null
-            },
-            {
-              "country": null,
-              "name": null,
-              "raw": "Department#R#of Pharmaceutical Science, School of Pharmacy, University of Maryland, 20 North Pine Street, Baltimore, Maryland 21201, United States",
+              "raw": "Department of Pharmaceutical Science, School of Pharmacy, University of Maryland, 20 North Pine Street, Baltimore, Maryland 21201, United States",
               "ror": null
             }
           ],
@@ -263,13 +221,7 @@
             {
               "country": "US",
               "name": "University of Washington",
-              "raw": "The\rDivision of Gastroenterology, Department of Medicine, University of Washington, 1959 North East Pacific Street, Seattle, Washington 98195, United States",
-              "ror": "00cvxb145"
-            },
-            {
-              "country": "US",
-              "name": "University of Washington",
-              "raw": "The#R#Division of Gastroenterology, Department of Medicine, University of Washington, 1959 North East Pacific Street, Seattle, Washington 98195, United States",
+              "raw": "The Division of Gastroenterology, Department of Medicine, University of Washington, 1959 North East Pacific Street, Seattle, Washington 98195, United States",
               "ror": "00cvxb145"
             }
           ],
@@ -344,5 +296,5 @@
     "included": true,
     "since": "2026-09-20"
   },
-  "updated": "2026-12-07"
+  "updated": "2026-12-12"
 }

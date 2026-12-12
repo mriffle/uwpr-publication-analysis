@@ -161,12 +161,6 @@
               "name": null,
               "raw": "Neurobiology and Behavior Program and",
               "ror": null
-            },
-            {
-              "country": "US",
-              "name": "University of Washington",
-              "raw": "bDepartment of Genome Sciences, University of Washington, Seattle, WA 98195; and",
-              "ror": "00cvxb145"
             }
           ],
           "corresponding": false,
@@ -240,5 +234,5 @@
     "included": true,
     "since": "2026-09-20"
   },
-  "updated": "2026-12-07"
+  "updated": "2026-12-12"
 }

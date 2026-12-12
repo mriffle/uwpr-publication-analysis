@@ -77,12 +77,6 @@
               "name": null,
               "raw": "Division of Rheumatology",
               "ror": null
-            },
-            {
-              "country": null,
-              "name": null,
-              "raw": "Division of Rheumatology, and",
-              "ror": null
             }
           ],
           "corresponding": false,
@@ -248,12 +242,6 @@
               "name": null,
               "raw": "Department of Physiology",
               "ror": null
-            },
-            {
-              "country": null,
-              "name": null,
-              "raw": "Department of Physiology and",
-              "ror": null
             }
           ],
           "corresponding": false,
@@ -298,12 +286,6 @@
               "country": null,
               "name": null,
               "raw": "Division of Rheumatology",
-              "ror": null
-            },
-            {
-              "country": null,
-              "name": null,
-              "raw": "Division of Rheumatology, and",
               "ror": null
             }
           ],
@@ -393,5 +375,5 @@
     "included": true,
     "since": "2026-09-20"
   },
-  "updated": "2026-12-07"
+  "updated": "2026-12-12"
 }

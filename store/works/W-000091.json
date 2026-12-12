@@ -122,13 +122,7 @@
             {
               "country": "US",
               "name": "University of Washington",
-              "raw": "Department of Medicinal Chemistry, University of Washington, Seattle, Washington, United\rStates",
-              "ror": "00cvxb145"
-            },
-            {
-              "country": "US",
-              "name": "University of Washington",
-              "raw": "Department of Medicinal Chemistry, University of Washington, Seattle, Washington, United#R#States",
+              "raw": "Department of Medicinal Chemistry, University of Washington, Seattle, Washington, United States",
               "ror": "00cvxb145"
             }
           ],
@@ -143,7 +137,7 @@
             {
               "country": "US",
               "name": "University of Washington",
-              "raw": "Department of Medicinal Chemistry, University of Washington, Seattle, Washington, United\rStates",
+              "raw": "Department of Medicinal Chemistry, University of Washington, Seattle, Washington, United States",
               "ror": "00cvxb145"
             },
             {
@@ -151,12 +145,6 @@
               "name": null,
               "raw": "Deurion LLC, Seattle, Washington, United States",
               "ror": null
-            },
-            {
-              "country": "US",
-              "name": "University of Washington",
-              "raw": "Department of Medicinal Chemistry, University of Washington, Seattle, Washington, United#R#States",
-              "ror": "00cvxb145"
             }
           ],
           "corresponding": false,
@@ -170,13 +158,7 @@
             {
               "country": "US",
               "name": "University of Washington",
-              "raw": "Department of Medicinal Chemistry, University of Washington, Seattle, Washington, United\rStates",
-              "ror": "00cvxb145"
-            },
-            {
-              "country": "US",
-              "name": "University of Washington",
-              "raw": "Department of Medicinal Chemistry, University of Washington, Seattle, Washington, United#R#States",
+              "raw": "Department of Medicinal Chemistry, University of Washington, Seattle, Washington, United States",
               "ror": "00cvxb145"
             }
           ],
@@ -191,13 +173,7 @@
             {
               "country": "US",
               "name": "University of Washington",
-              "raw": "Department of Medicinal Chemistry, University of Washington, Seattle, Washington, United\rStates",
-              "ror": "00cvxb145"
-            },
-            {
-              "country": "US",
-              "name": "University of Washington",
-              "raw": "Department of Medicinal Chemistry, University of Washington, Seattle, Washington, United#R#States",
+              "raw": "Department of Medicinal Chemistry, University of Washington, Seattle, Washington, United States",
               "ror": "00cvxb145"
             }
           ],
@@ -212,13 +188,7 @@
             {
               "country": "US",
               "name": "University of Washington",
-              "raw": "Department of Medicinal Chemistry, University of Washington, Seattle, Washington, United\rStates",
-              "ror": "00cvxb145"
-            },
-            {
-              "country": "US",
-              "name": "University of Washington",
-              "raw": "Department of Medicinal Chemistry, University of Washington, Seattle, Washington, United#R#States",
+              "raw": "Department of Medicinal Chemistry, University of Washington, Seattle, Washington, United States",
               "ror": "00cvxb145"
             }
           ],
@@ -233,13 +203,7 @@
             {
               "country": "US",
               "name": "University of Maryland, Baltimore",
-              "raw": "Department of Microbial Pathogenesis, University of Maryland, Baltimore, Maryland, United\rStates",
-              "ror": "04rq5mt64"
-            },
-            {
-              "country": "US",
-              "name": "University of Maryland, Baltimore",
-              "raw": "Department of Microbial Pathogenesis, University of Maryland, Baltimore, Maryland, United#R#States",
+              "raw": "Department of Microbial Pathogenesis, University of Maryland, Baltimore, Maryland, United States",
               "ror": "04rq5mt64"
             }
           ],
@@ -275,13 +239,7 @@
             {
               "country": "US",
               "name": "University of Maryland, Baltimore",
-              "raw": "Department of Microbial Pathogenesis, University of Maryland, Baltimore, Maryland, United\rStates",
-              "ror": "04rq5mt64"
-            },
-            {
-              "country": "US",
-              "name": "University of Maryland, Baltimore",
-              "raw": "Department of Microbial Pathogenesis, University of Maryland, Baltimore, Maryland, United#R#States",
+              "raw": "Department of Microbial Pathogenesis, University of Maryland, Baltimore, Maryland, United States",
               "ror": "04rq5mt64"
             }
           ],
@@ -296,13 +254,7 @@
             {
               "country": "US",
               "name": "University of Washington",
-              "raw": "Department of Medicinal Chemistry, University of Washington, Seattle, Washington, United\rStates",
-              "ror": "00cvxb145"
-            },
-            {
-              "country": "US",
-              "name": "University of Washington",
-              "raw": "Department of Medicinal Chemistry, University of Washington, Seattle, Washington, United#R#States",
+              "raw": "Department of Medicinal Chemistry, University of Washington, Seattle, Washington, United States",
               "ror": "00cvxb145"
             }
           ],
@@ -377,5 +329,5 @@
     "included": true,
     "since": "2026-09-20"
   },
-  "updated": "2026-12-07"
+  "updated": "2026-12-12"
 }

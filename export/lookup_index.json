@@ -596,6 +596,7 @@
     "doi:10.1136/jnnp.71.3.351": "W-000650",
     "doi:10.1136/jnnp.73.2.213": "W-000651",
     "doi:10.1152/ajpheart.00007.2026": "W-000613",
+    "doi:10.1152/ajplung.00265.2025": "W-000942",
     "doi:10.1152/jn.00575.2016": "W-000652",
     "doi:10.1158/2767-9764.27073977": "W-000653",
     "doi:10.1158/2767-9764.27073977.v1": "W-000654",
@@ -697,6 +698,7 @@
     "doi:10.1371/journal.ppat.1008927": "W-000713",
     "doi:10.1371/journal.ppat.1012179": "W-000301",
     "doi:10.1373/clinchem.2011.173856": "W-000081",
+    "doi:10.14670/hh-18-727": "W-000943",
     "doi:10.14740/cr2265": "W-000714",
     "doi:10.14740/wjon1911": "W-000715",
     "doi:10.14802/jmd.22127": "W-000716",
@@ -844,6 +846,7 @@
     "doi:10.5281/zenodo.4067104": "W-000802",
     "doi:10.5281/zenodo.46558": "W-000803",
     "doi:10.5282/edoc.18544": "W-000804",
+    "doi:10.5282/edoc.24288": "W-000944",
     "doi:10.5423/ppj.oa.05.2015.0088": "W-000805",
     "doi:10.5772/61710": "W-000806",
     "doi:10.5772/intechopen.95235": "W-000807",
@@ -872,6 +875,7 @@
     "doi:10.64898/2026.10.19.760133": "W-000894",
     "doi:10.64898/2026.10.27.762387": "W-000907",
     "doi:10.64898/2026.10.28.762630": "W-000908",
+    "doi:10.64898/2026.12.04.771448": "W-000945",
     "doi:10.70675/bec7ad29z0494z4e18z8685zf3f9e26114e5": "W-000869",
     "doi:10.7150/thno.14394": "W-000830",
     "doi:10.7287/peerj.14158v0.1/reviews/1": "W-000831",
@@ -903,6 +907,7 @@
     "openalex:W1573843383": "W-000132",
     "openalex:W160130185": "W-000040",
     "openalex:W1689443108": "W-000333",
+    "openalex:W1720271254": "W-000941",
     "openalex:W1832070833": "W-000539",
     "openalex:W1848945497": "W-000401",
     "openalex:W1882165723": "W-000139",
@@ -1148,6 +1153,7 @@
     "openalex:W2190791246": "W-000550",
     "openalex:W2194982046": "W-000144",
     "openalex:W2201855615": "W-000806",
+    "openalex:W2230983660": "W-000940",
     "openalex:W2236080633": "W-000540",
     "openalex:W2239326726": "W-000148",
     "openalex:W2252898419": "W-000489",
@@ -1318,6 +1324,7 @@
     "openalex:W2946572612": "W-000228",
     "openalex:W2948523469": "W-000395",
     "openalex:W2948622157": "W-000212",
+    "openalex:W2948984509": "W-000944",
     "openalex:W2949924616": "W-000210",
     "openalex:W2951221880": "W-000174",
     "openalex:W2951435042": "W-000619",
@@ -1590,6 +1597,7 @@
     "openalex:W4394498105": "W-000812",
     "openalex:W4394682998": "W-000371",
     "openalex:W4394688326": "W-000301",
+    "openalex:W4394768263": "W-000943",
     "openalex:W4394790058": "W-000299",
     "openalex:W4394989219": "W-000602",
     "openalex:W4395084136": "W-000515",
@@ -1813,6 +1821,7 @@
     "openalex:W7213018734": "W-000866",
     "openalex:W7213104871": "W-000864",
     "openalex:W7213238526": "W-000737",
+    "openalex:W7213275478": "W-000942",
     "openalex:W7213311517": "W-000902",
     "openalex:W7213483729": "W-000847",
     "openalex:W7214021923": "W-000868",
@@ -1832,6 +1841,9 @@
     "openalex:W7225096761": "W-000904",
     "openalex:W7225200310": "W-000907",
     "openalex:W7237040238": "W-000933",
+    "openalex:W7241851710": "W-000938",
+    "openalex:W7244477935": "W-000945",
+    "openalex:W7250512550": "W-000939",
     "openalex:W768464191": "W-000134",
     "openalex:W784462454": "W-000378",
     "openalex:W818589921": "W-000033",
@@ -2026,6 +2038,7 @@
     "pmcid:PMC13734717": "W-000898",
     "pmcid:PMC13777303": "W-000893",
     "pmcid:PMC13780488": "W-000907",
+    "pmcid:PMC13787574": "W-000942",
     "pmcid:PMC13821867": "W-000737",
     "pmcid:PMC1393142": "W-000644",
     "pmcid:PMC14655": "W-000927",
@@ -2038,9 +2051,11 @@
     "pmcid:PMC1783978": "W-000542",
     "pmcid:PMC1794584": "W-000681",
     "pmcid:PMC1804850": "W-000040",
+    "pmcid:PMC1817926": "W-000941",
     "pmcid:PMC1828141": "W-000700",
     "pmcid:PMC1848061": "W-000921",
     "pmcid:PMC1855853": "W-000643",
+    "pmcid:PMC1933738": "W-000940",
     "pmcid:PMC194173": "W-000677",
     "pmcid:PMC2275314": "W-000701",
     "pmcid:PMC2493382": "W-000547",
@@ -2540,6 +2555,7 @@
     "pmid:19087345": "W-000674",
     "pmid:19195997": "W-000477",
     "pmid:19256536": "W-000039",
+    "pmid:19312228": "W-000940",
     "pmid:19312705": "W-000040",
     "pmid:19349973": "W-000484",
     "pmid:19411605": "W-000627",
@@ -3036,6 +3052,7 @@
     "pmid:38426863": "W-000452",
     "pmid:38464296": "W-000292",
     "pmid:38464679": "W-000751",
+    "pmid:38483012": "W-000943",
     "pmid:38490635": "W-000293",
     "pmid:38498381": "W-000445",
     "pmid:38538550": "W-000453",
@@ -3188,6 +3205,7 @@
     "pmid:42650043": "W-000769",
     "pmid:42720986": "W-000890",
     "pmid:42730203": "W-000714",
+    "pmid:42747347": "W-000942",
     "pmid:42786481": "W-000902",
     "pmid:42793311": "W-000868",
     "pmid:42818358": "W-000829",
@@ -3201,6 +3219,7 @@
     "pmid:43060267": "W-000907",
     "pmid:43114473": "W-000737",
     "pmid:4944603": "W-000925",
+    "pmid:630484": "W-000941",
     "pmid:6486668": "W-000333",
     "pmid:735322": "W-000334",
     "pmid:8413221": "W-000931",
@@ -3268,7 +3287,7 @@
     "work:W-000932": "W-000613",
     "work:W-000936": "W-000787"
   },
-  "generated_at": "2026-12-07T23:19:38Z",
+  "generated_at": "2026-12-12T23:11:12Z",
   "not_included": [
     {
       "id": "W-000001",
@@ -5284,7 +5303,7 @@
       "signal_labels": [],
       "signals": [],
       "title": "Chronic Effects of Pulsed High Intensity Focused Ultrasound Aided Delivery of Gemcitabine in a Mouse Model of Pancreatic Cancer",
-      "year": 2022
+      "year": 2023
     },
     {
       "id": "W-000431",
@@ -6984,8 +7003,8 @@
         "pmcid": "PMC3047164",
         "pmid": "21169564"
       },
-      "reason": "excluded_record_type",
-      "reason_label": "Not a publication type this project counts",
+      "reason": "no_rule_fired",
+      "reason_label": "No evidence of UWPR support was found in this paper",
       "signal_labels": [
         "A UWPR staff member is a co-author, which on its own is not evidence"
       ],
@@ -12134,6 +12153,111 @@
       "signals": [],
       "title": "Author response: Germline VRC01 antibody recognition of a modified clade C HIV-1 envelope trimer and a glycosylated HIV-1 gp120 core",
       "year": 2018
+    },
+    {
+      "id": "W-000938",
+      "ids": {
+        "doi": null,
+        "openalex": "W7241851710",
+        "pmcid": null,
+        "pmid": null
+      },
+      "reason": "excluded_record_type",
+      "reason_label": "Not a publication type this project counts",
+      "signal_labels": [],
+      "signals": [],
+      "title": "Wilson hastalarında serum değişken ve göreceli değişken bakır düzeylerinin klinik parametreler ve multiparametrik karaciğer MRI bulgularıyla karşılaştırılması",
+      "year": 2022
+    },
+    {
+      "id": "W-000939",
+      "ids": {
+        "doi": null,
+        "openalex": "W7250512550",
+        "pmcid": null,
+        "pmid": null
+      },
+      "reason": "excluded_record_type",
+      "reason_label": "Not a publication type this project counts",
+      "signal_labels": [],
+      "signals": [],
+      "title": "アレン・ハット旧蔵世界労働運動史コレクション追補コレクション目録",
+      "year": 2026
+    },
+    {
+      "id": "W-000940",
+      "ids": {
+        "doi": null,
+        "openalex": "W2230983660",
+        "pmcid": "PMC1933738",
+        "pmid": "19312228"
+      },
+      "reason": "before_window",
+      "reason_label": "Published before 2006, where the project's search window opens",
+      "signal_labels": [],
+      "signals": [],
+      "title": "Morphological and Functional Alterations of the Coronary Circulation: Harvey Lecture, April 18, 1940.",
+      "year": 1941
+    },
+    {
+      "id": "W-000941",
+      "ids": {
+        "doi": null,
+        "openalex": "W1720271254",
+        "pmcid": "PMC1817926",
+        "pmid": "630484"
+      },
+      "reason": "before_window",
+      "reason_label": "Published before 2006, where the project's search window opens",
+      "signal_labels": [],
+      "signals": [],
+      "title": "Hepatic function following portoenterostomy for extrahepatic biliary atresia.",
+      "year": 1978
+    },
+    {
+      "id": "W-000942",
+      "ids": {
+        "doi": "10.1152/ajplung.00265.2025",
+        "openalex": "W7213275478",
+        "pmcid": "PMC13787574",
+        "pmid": "42747347"
+      },
+      "reason": "no_rule_fired",
+      "reason_label": "No evidence of UWPR support was found in this paper",
+      "signal_labels": [],
+      "signals": [],
+      "title": "Immunomodulation of the innate host response by mesenchymal-derived versican during influenza A virus infection",
+      "year": 2026
+    },
+    {
+      "id": "W-000943",
+      "ids": {
+        "doi": "10.14670/hh-18-727",
+        "openalex": "W4394768263",
+        "pmcid": null,
+        "pmid": "38483012"
+      },
+      "reason": "no_rule_fired",
+      "reason_label": "No evidence of UWPR support was found in this paper",
+      "signal_labels": [],
+      "signals": [],
+      "title": "The immune microenvironment of cancer of the uterine cervix.",
+      "year": 2024
+    },
+    {
+      "id": "W-000944",
+      "ids": {
+        "doi": "10.5282/edoc.24288",
+        "openalex": "W2948984509",
+        "pmcid": null,
+        "pmid": null
+      },
+      "reason": "excluded_record_type",
+      "reason_label": "Not a publication type this project counts",
+      "signal_labels": [],
+      "signals": [],
+      "title": "Ovarian cancer proteomics",
+      "year": 2016
     }
   ],
   "schema_version": "1.2"

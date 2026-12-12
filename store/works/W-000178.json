@@ -658,12 +658,6 @@
               "name": null,
               "raw": "Howard Hughes Medical institute, Boston, MA 02115",
               "ror": null
-            },
-            {
-              "country": "US",
-              "name": "Harvard Stem Cell Institute",
-              "raw": "Harvard Stem Cell Institute, Harvard Medical School, Boston, MA 02115; and",
-              "ror": "04kj1hn59"
             }
           ],
           "corresponding": false,
@@ -693,7 +687,7 @@
               "ror": "00cvxb145"
             }
           ],
-          "corresponding": false,
+          "corresponding": true,
           "name": "David A. Baker",
           "openalex": "A5053192926",
           "orcid": "0000-0001-7896-6217",
@@ -785,5 +779,5 @@
     "included": true,
     "since": "2026-09-20"
   },
-  "updated": "2026-12-07"
+  "updated": "2026-12-12"
 }

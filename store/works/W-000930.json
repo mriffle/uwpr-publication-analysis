@@ -243,7 +243,7 @@
       "venue": {
         "issn_l": null,
         "name": "bioRxiv (Cold Spring Harbor Laboratory)",
-        "publisher": "Cold Spring Harbor Laboratory"
+        "publisher": "openRxiv"
       },
       "version_link": null,
       "year": 2018
@@ -256,5 +256,5 @@
     "included": true,
     "since": "2026-12-07"
   },
-  "updated": "2026-12-07"
+  "updated": "2026-12-12"
 }

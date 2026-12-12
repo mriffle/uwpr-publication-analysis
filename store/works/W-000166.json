@@ -16,9 +16,21 @@
       "record": "R-000166"
     },
     {
+      "channel": "C2",
+      "first_seen": "2026-12-12",
+      "last_seen": "2026-12-12",
+      "record": "R-000166"
+    },
+    {
       "channel": "D1",
       "first_seen": "2026-09-20",
       "last_seen": "2026-11-15",
+      "record": "R-000166"
+    },
+    {
+      "channel": "D2",
+      "first_seen": "2026-12-12",
+      "last_seen": "2026-12-12",
       "record": "R-000166"
     }
   ],
@@ -240,10 +252,10 @@
         {
           "affiliations": [
             {
-              "country": "CN",
-              "name": "Peking University",
+              "country": null,
+              "name": null,
               "raw": "Department\rof Pathology, Peking University Health Science Centre and Third Hospital, Beijing 100083, China",
-              "ror": "02v51f717"
+              "ror": null
             },
             {
               "country": "US",
@@ -323,5 +335,5 @@
     "included": true,
     "since": "2026-09-20"
   },
-  "updated": "2026-12-07"
+  "updated": "2026-12-12"
 }

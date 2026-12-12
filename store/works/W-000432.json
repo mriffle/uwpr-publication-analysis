@@ -160,9 +160,9 @@
             },
             {
               "country": "JP",
-              "name": "Frontier Research Institute for Interdisciplinary Sciences, Tohoku University",
+              "name": "Tohoku University",
               "raw": "Frontier Research Institute for Interdisciplinary Sciences, Tohoku University, Sendai, Japan",
-              "ror": "0388qbr12"
+              "ror": "01dq60k83"
             },
             {
               "country": "KR",
@@ -272,5 +272,5 @@
     "included": true,
     "since": "2026-09-20"
   },
-  "updated": "2026-12-07"
+  "updated": "2026-12-12"
 }

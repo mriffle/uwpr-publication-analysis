@@ -142,10 +142,10 @@
         {
           "affiliations": [
             {
-              "country": "GB",
-              "name": "Medical Research Council",
+              "country": null,
+              "name": null,
               "raw": "Medical Research Council Mitochondrial Biology Unit, Cambridge, CB2 0XY, United Kingdom",
-              "ror": "03x94j517"
+              "ror": null
             }
           ],
           "corresponding": false,
@@ -279,5 +279,5 @@
     "included": true,
     "since": "2026-09-20"
   },
-  "updated": "2026-12-07"
+  "updated": "2026-12-12"
 }

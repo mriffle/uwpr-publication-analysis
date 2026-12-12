@@ -860,6 +860,7 @@
 {"checked": "2026-11-15", "found": [], "query": "core:R33AI135447", "recheck_after": "2027-02-13", "schema": 1, "source": "reporter"}
 {"checked": "2026-11-15", "found": [], "query": "core:R33AI178593", "recheck_after": "2027-02-13", "schema": 1, "source": "reporter"}
 {"checked": "2026-11-15", "found": [], "query": "core:R33AI183320", "recheck_after": "2027-02-13", "schema": 1, "source": "reporter"}
+{"checked": "2026-12-12", "found": [], "query": "core:R33AI201386", "recheck_after": "2027-03-12", "schema": 1, "source": "reporter"}
 {"checked": "2026-11-15", "found": [], "query": "core:R33AR077266", "recheck_after": "2027-02-13", "schema": 1, "source": "reporter"}
 {"checked": "2026-11-15", "found": [], "query": "core:R33CA126216", "recheck_after": "2027-02-13", "schema": 1, "source": "reporter"}
 {"checked": "2026-11-15", "found": [], "query": "core:R33CA128695", "recheck_after": "2027-02-13", "schema": 1, "source": "reporter"}
@@ -904,6 +905,7 @@
 {"checked": "2026-11-15", "found": [], "query": "core:R37AI155416", "recheck_after": "2027-02-13", "schema": 1, "source": "reporter"}
 {"checked": "2026-12-07", "found": [], "query": "core:R37AI160052", "recheck_after": "2027-03-07", "schema": 1, "source": "reporter"}
 {"checked": "2026-11-15", "found": [], "query": "core:R37AI165808", "recheck_after": "2027-02-13", "schema": 1, "source": "reporter"}
+{"checked": "2026-12-12", "found": [], "query": "core:R37AI168315", "recheck_after": "2027-03-12", "schema": 1, "source": "reporter"}
 {"checked": "2026-11-15", "found": [], "query": "core:R37AI171570", "recheck_after": "2027-02-13", "schema": 1, "source": "reporter"}
 {"checked": "2026-11-15", "found": [], "query": "core:R37AI174645", "recheck_after": "2027-02-13", "schema": 1, "source": "reporter"}
 {"checked": "2026-11-15", "found": [], "query": "core:R37AI186337", "recheck_after": "2027-02-13", "schema": 1, "source": "reporter"}
@@ -1059,6 +1061,7 @@
 {"checked": "2026-11-15", "found": [], "query": "core:U01CA011273", "recheck_after": "2027-02-13", "schema": 1, "source": "reporter"}
 {"checked": "2026-11-15", "found": [], "query": "core:U24CA012647", "recheck_after": "2027-02-13", "schema": 1, "source": "reporter"}
 {"checked": "2026-11-15", "found": [], "query": "core:UG3AG064706", "recheck_after": "2027-02-13", "schema": 1, "source": "reporter"}
+{"checked": "2026-12-12", "found": [], "query": "core:UH2TR004139", "recheck_after": "2027-03-12", "schema": 1, "source": "reporter"}
 {"checked": "2026-11-15", "found": [], "query": "split:AG:003156", "recheck_after": "2027-02-13", "schema": 1, "source": "reporter"}
 {"checked": "2026-11-15", "found": [], "query": "split:AI:042001", "recheck_after": "2027-02-13", "schema": 1, "source": "reporter"}
 {"checked": "2026-11-15", "found": [], "query": "split:CA:011273", "recheck_after": "2027-02-13", "schema": 1, "source": "reporter"}
@@ -1133,6 +1136,7 @@
 {"checked": "2026-11-15", "found": [], "query": "award:NASA:NNX14AH5IG", "recheck_after": "2027-02-13", "schema": 1, "source": "usaspending"}
 {"checked": "2026-11-15", "found": [], "query": "award:NASA:NNX14AH5OG", "recheck_after": "2027-02-13", "schema": 1, "source": "usaspending"}
 {"checked": "2026-11-15", "found": [], "query": "award:NASA:NNX16A069A", "recheck_after": "2027-02-13", "schema": 1, "source": "usaspending"}
+{"checked": "2026-12-12", "found": [], "query": "award:NASA:NNX16AO69A", "recheck_after": "2027-03-12", "schema": 1, "source": "usaspending"}
 {"checked": "2026-11-15", "found": [], "query": "award:NASA:NNXI4AB02G", "recheck_after": "2027-02-13", "schema": 1, "source": "usaspending"}
 {"checked": "2026-11-15", "found": [], "query": "award:NASA:NNXI4AH26G", "recheck_after": "2027-02-13", "schema": 1, "source": "usaspending"}
 {"checked": "2026-11-15", "found": [], "query": "award:NASA:NNXI4AH27G", "recheck_after": "2027-02-13", "schema": 1, "source": "usaspending"}

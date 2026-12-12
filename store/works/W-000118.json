@@ -78,7 +78,7 @@
             {
               "country": "US",
               "name": "University of Washington",
-              "raw": "Department#R#of Genome Sciences, University of Washington, 1705 NE Pacific Street, Seattle, Washington 98195, United States",
+              "raw": "Department of Genome Sciences, University of Washington, 1705 NE Pacific Street, Seattle, Washington 98195, United States",
               "ror": "00cvxb145"
             }
           ],
@@ -99,7 +99,7 @@
             {
               "country": "US",
               "name": "University of Washington",
-              "raw": "Department#R#of Genome Sciences, University of Washington, 1705 NE Pacific Street, Seattle, Washington 98195, United States",
+              "raw": "Department of Genome Sciences, University of Washington, 1705 NE Pacific Street, Seattle, Washington 98195, United States",
               "ror": "00cvxb145"
             }
           ],
@@ -120,7 +120,7 @@
             {
               "country": "US",
               "name": "University of Washington",
-              "raw": "Department#R#of Genome Sciences, University of Washington, 1705 NE Pacific Street, Seattle, Washington 98195, United States",
+              "raw": "Department of Genome Sciences, University of Washington, 1705 NE Pacific Street, Seattle, Washington 98195, United States",
               "ror": "00cvxb145"
             }
           ],
@@ -141,7 +141,7 @@
             {
               "country": "US",
               "name": "University of Washington",
-              "raw": "Department#R#of Genome Sciences, University of Washington, 1705 NE Pacific Street, Seattle, Washington 98195, United States",
+              "raw": "Department of Genome Sciences, University of Washington, 1705 NE Pacific Street, Seattle, Washington 98195, United States",
               "ror": "00cvxb145"
             }
           ],
@@ -162,7 +162,7 @@
             {
               "country": "US",
               "name": "University of Washington",
-              "raw": "Department#R#of Genome Sciences, University of Washington, 1705 NE Pacific Street, Seattle, Washington 98195, United States",
+              "raw": "Department of Genome Sciences, University of Washington, 1705 NE Pacific Street, Seattle, Washington 98195, United States",
               "ror": "00cvxb145"
             }
           ],
@@ -183,7 +183,7 @@
             {
               "country": "US",
               "name": "University of Washington",
-              "raw": "Department#R#of Genome Sciences, University of Washington, 1705 NE Pacific Street, Seattle, Washington 98195, United States",
+              "raw": "Department of Genome Sciences, University of Washington, 1705 NE Pacific Street, Seattle, Washington 98195, United States",
               "ror": "00cvxb145"
             }
           ],
@@ -258,7 +258,7 @@
             {
               "country": "US",
               "name": "University of Washington",
-              "raw": "Department#R#of Genome Sciences, University of Washington, 1705 NE Pacific Street, Seattle, Washington 98195, United States",
+              "raw": "Department of Genome Sciences, University of Washington, 1705 NE Pacific Street, Seattle, Washington 98195, United States",
               "ror": "00cvxb145"
             }
           ],
@@ -279,7 +279,7 @@
             {
               "country": "US",
               "name": "University of Washington",
-              "raw": "Department#R#of Genome Sciences, University of Washington, 1705 NE Pacific Street, Seattle, Washington 98195, United States",
+              "raw": "Department of Genome Sciences, University of Washington, 1705 NE Pacific Street, Seattle, Washington 98195, United States",
               "ror": "00cvxb145"
             }
           ],
@@ -312,7 +312,7 @@
             {
               "country": "US",
               "name": "University of Washington",
-              "raw": "Department#R#of Genome Sciences, University of Washington, 1705 NE Pacific Street, Seattle, Washington 98195, United States",
+              "raw": "Department of Genome Sciences, University of Washington, 1705 NE Pacific Street, Seattle, Washington 98195, United States",
               "ror": "00cvxb145"
             }
           ],
@@ -387,5 +387,5 @@
     "included": true,
     "since": "2026-09-20"
   },
-  "updated": "2026-12-07"
+  "updated": "2026-12-12"
 }

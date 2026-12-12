@@ -66,25 +66,13 @@
             {
               "country": "US",
               "name": "Cornell University",
-              "raw": "Department of Plant Pathology\rand Plant-Microbe Biology, Cornell University, Ithaca, New York 14853, United States",
+              "raw": "Department of Plant Pathology and Plant-Microbe Biology, Cornell University, Ithaca, New York 14853, United States",
               "ror": "05bnh6r87"
             },
             {
               "country": "US",
               "name": "Agricultural Research Service",
-              "raw": "Robert W. Holley\rCenter for Agriculture\rand Health, United States Department of Agriculture, Agricultural Research Service, Ithaca, New York, 14853",
-              "ror": "02d2m2044"
-            },
-            {
-              "country": "US",
-              "name": "Cornell University",
-              "raw": "Department of Plant Pathology#R#and Plant-Microbe Biology, Cornell University, Ithaca, New York 14853, United States",
-              "ror": "05bnh6r87"
-            },
-            {
-              "country": "US",
-              "name": "Agricultural Research Service",
-              "raw": "Robert W. Holley#R#Center for Agriculture#R#and Health, United States Department of Agriculture, Agricultural Research Service, Ithaca, New York, 14853",
+              "raw": "Robert W. Holley Center for Agriculture and Health, United States Department of Agriculture, Agricultural Research Service, Ithaca, New York, 14853",
               "ror": "02d2m2044"
             }
           ],
@@ -120,13 +108,7 @@
             {
               "country": "US",
               "name": "Cornell University",
-              "raw": "Department of Plant Pathology\rand Plant-Microbe Biology, Cornell University, Ithaca, New York 14853, United States",
-              "ror": "05bnh6r87"
-            },
-            {
-              "country": "US",
-              "name": "Cornell University",
-              "raw": "Department of Plant Pathology#R#and Plant-Microbe Biology, Cornell University, Ithaca, New York 14853, United States",
+              "raw": "Department of Plant Pathology and Plant-Microbe Biology, Cornell University, Ithaca, New York 14853, United States",
               "ror": "05bnh6r87"
             }
           ],
@@ -156,25 +138,13 @@
             {
               "country": "US",
               "name": "Cornell University",
-              "raw": "Department of Plant Pathology\rand Plant-Microbe Biology, Cornell University, Ithaca, New York 14853, United States",
+              "raw": "Department of Plant Pathology and Plant-Microbe Biology, Cornell University, Ithaca, New York 14853, United States",
               "ror": "05bnh6r87"
             },
             {
               "country": "US",
               "name": "Agricultural Research Service",
-              "raw": "Robert W. Holley\rCenter for Agriculture\rand Health, United States Department of Agriculture, Agricultural Research Service, Ithaca, New York, 14853",
-              "ror": "02d2m2044"
-            },
-            {
-              "country": "US",
-              "name": "Cornell University",
-              "raw": "Department of Plant Pathology#R#and Plant-Microbe Biology, Cornell University, Ithaca, New York 14853, United States",
-              "ror": "05bnh6r87"
-            },
-            {
-              "country": "US",
-              "name": "Agricultural Research Service",
-              "raw": "Robert W. Holley#R#Center for Agriculture#R#and Health, United States Department of Agriculture, Agricultural Research Service, Ithaca, New York, 14853",
+              "raw": "Robert W. Holley Center for Agriculture and Health, United States Department of Agriculture, Agricultural Research Service, Ithaca, New York, 14853",
               "ror": "02d2m2044"
             }
           ],
@@ -264,5 +234,5 @@
     "included": true,
     "since": "2026-09-20"
   },
-  "updated": "2026-12-07"
+  "updated": "2026-12-12"
 }

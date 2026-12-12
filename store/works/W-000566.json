@@ -142,12 +142,6 @@
               "name": "University of Washington",
               "raw": "School of Aquatic and Fishery Sciences, University of Washington, Box 355020, Seattle, WA 98195, USA",
               "ror": "00cvxb145"
-            },
-            {
-              "country": "US",
-              "name": "University of Washington",
-              "raw": "1School of Aquatic and Fishery Sciences, University of Washington, Box 355020, Seattle, WA 98195, USA",
-              "ror": "00cvxb145"
             }
           ],
           "corresponding": true,
@@ -221,5 +215,5 @@
     "included": true,
     "since": "2026-09-20"
   },
-  "updated": "2026-12-07"
+  "updated": "2026-12-12"
 }

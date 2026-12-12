@@ -118,12 +118,6 @@
               "name": "University of Washington",
               "raw": "Department of Medicinal Chemistry, University of Washington, Box 357610, Seattle, Washington 98195, United States",
               "ror": "00cvxb145"
-            },
-            {
-              "country": "US",
-              "name": "University of Washington",
-              "raw": "Department#R#of Medicinal Chemistry, University of Washington, Box 357610, Seattle, Washington#R#98195, United States",
-              "ror": "00cvxb145"
             }
           ],
           "corresponding": false,
@@ -138,12 +132,6 @@
               "country": "US",
               "name": "University of Georgia",
               "raw": "Pharmaceutical and Biomedical Sciences, University of Georgia, Athens, Georgia 30605, United States",
-              "ror": "00te3t702"
-            },
-            {
-              "country": "US",
-              "name": "University of Georgia",
-              "raw": "Pharmaceutical and Biomedical#R#Sciences, University of Georgia, Athens,#R#Georgia 30605, United States",
               "ror": "00te3t702"
             }
           ],
@@ -160,12 +148,6 @@
               "name": null,
               "raw": "Biochemistry and Molecular Pharmacology, University of Massachusetts Medical School, Shrewsbury, Massachusetts 01545, United States",
               "ror": null
-            },
-            {
-              "country": null,
-              "name": null,
-              "raw": "Biochemistry#R#and Molecular Pharmacology, University of Massachusetts Medical School, Shrewsbury,#R#Massachusetts 01545, United States",
-              "ror": null
             }
           ],
           "corresponding": false,
@@ -180,12 +162,6 @@
               "country": "US",
               "name": "University of Washington",
               "raw": "Department of Medicinal Chemistry, University of Washington, Box 357610, Seattle, Washington 98195, United States",
-              "ror": "00cvxb145"
-            },
-            {
-              "country": "US",
-              "name": "University of Washington",
-              "raw": "Department#R#of Medicinal Chemistry, University of Washington, Box 357610, Seattle, Washington#R#98195, United States",
               "ror": "00cvxb145"
             }
           ],
@@ -202,12 +178,6 @@
               "name": null,
               "raw": "Microsoft Inc., 1 Microsoft Way, Redmond, Washington 98052, United States",
               "ror": null
-            },
-            {
-              "country": null,
-              "name": null,
-              "raw": "Microsoft Inc., 1 Microsoft Way, Redmond,#R#Washington 98052, United States",
-              "ror": null
             }
           ],
           "corresponding": false,
@@ -222,12 +192,6 @@
               "country": "US",
               "name": "University of Washington",
               "raw": "Department of Medicinal Chemistry, University of Washington, Box 357610, Seattle, Washington 98195, United States",
-              "ror": "00cvxb145"
-            },
-            {
-              "country": "US",
-              "name": "University of Washington",
-              "raw": "Department#R#of Medicinal Chemistry, University of Washington, Box 357610, Seattle, Washington#R#98195, United States",
               "ror": "00cvxb145"
             }
           ],
@@ -244,12 +208,6 @@
               "name": "University of Washington",
               "raw": "Department of Medicinal Chemistry, University of Washington, Box 357610, Seattle, Washington 98195, United States",
               "ror": "00cvxb145"
-            },
-            {
-              "country": "US",
-              "name": "University of Washington",
-              "raw": "Department#R#of Medicinal Chemistry, University of Washington, Box 357610, Seattle, Washington#R#98195, United States",
-              "ror": "00cvxb145"
             }
           ],
           "corresponding": false,
@@ -264,12 +222,6 @@
               "country": "US",
               "name": "University of Washington",
               "raw": "Department of Medicinal Chemistry, University of Washington, Box 357610, Seattle, Washington 98195, United States",
-              "ror": "00cvxb145"
-            },
-            {
-              "country": "US",
-              "name": "University of Washington",
-              "raw": "Department#R#of Medicinal Chemistry, University of Washington, Box 357610, Seattle, Washington#R#98195, United States",
               "ror": "00cvxb145"
             }
           ],
@@ -344,5 +296,5 @@
     "included": true,
     "since": "2026-09-20"
   },
-  "updated": "2026-12-07"
+  "updated": "2026-12-12"
 }

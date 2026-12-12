@@ -199,12 +199,6 @@
             {
               "country": null,
               "name": null,
-              "raw": "1Institute of Molecular Medicine, the University of Texas Health Science Center at Houston, Houston, TX 77030 USA",
-              "ror": null
-            },
-            {
-              "country": null,
-              "name": null,
               "raw": "Institute of Molecular Medicine, the University of Texas Health Science Center at Houston, Houston, TX, 77030, USA",
               "ror": null
             }
@@ -217,12 +211,6 @@
         },
         {
           "affiliations": [
-            {
-              "country": "US",
-              "name": "Baylor College of Medicine",
-              "raw": "2Division of Gastroenterology, Department of Medicine, Baylor College of Medicine, Houston, TX 77030 USA",
-              "ror": "02pttbw34"
-            },
             {
               "country": "US",
               "name": "Baylor College of Medicine",
@@ -241,12 +229,6 @@
             {
               "country": "US",
               "name": "University of Washington",
-              "raw": "3Division of Gastroenterology, Department of Medicine, The University of Washington, Seattle, WA 98195 USA",
-              "ror": "00cvxb145"
-            },
-            {
-              "country": "US",
-              "name": "University of Washington",
               "raw": "Division of Gastroenterology, Department of Medicine, The University of Washington, Seattle, WA, 98195, USA",
               "ror": "00cvxb145"
             }
@@ -259,12 +241,6 @@
         },
         {
           "affiliations": [
-            {
-              "country": "US",
-              "name": "University of Washington",
-              "raw": "4Proteomics Resource, The University of Washington, Seattle, WA 98109 USA",
-              "ror": "00cvxb145"
-            },
             {
               "country": "US",
               "name": "University of Washington",
@@ -283,12 +259,6 @@
             {
               "country": "US",
               "name": "Virginia Mason Medical Center",
-              "raw": "5Virginia Mason Medical Center, Seattle, WA 98101 USA",
-              "ror": "00cm2cb35"
-            },
-            {
-              "country": "US",
-              "name": "Virginia Mason Medical Center",
               "raw": "Virginia Mason Medical Center, Seattle, WA, 98101, USA",
               "ror": "00cm2cb35"
             }
@@ -301,12 +271,6 @@
         },
         {
           "affiliations": [
-            {
-              "country": null,
-              "name": null,
-              "raw": "1Institute of Molecular Medicine, the University of Texas Health Science Center at Houston, Houston, TX 77030 USA",
-              "ror": null
-            },
             {
               "country": null,
               "name": null,
@@ -385,5 +349,5 @@
     "included": true,
     "since": "2026-09-20"
   },
-  "updated": "2026-12-07"
+  "updated": "2026-12-12"
 }

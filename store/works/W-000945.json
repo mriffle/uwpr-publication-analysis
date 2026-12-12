@@ -1,0 +1,440 @@
+{
+  "aliases": [],
+  "canonical": "R-000951",
+  "created": "2026-12-12",
+  "discovery": [
+    {
+      "channel": "D2",
+      "first_seen": "2026-12-12",
+      "last_seen": "2026-12-12",
+      "record": "R-000951"
+    }
+  ],
+  "evidence": [
+    {
+      "criterion": 4,
+      "detail": {
+        "phrase": "Washington Proteomics Resource",
+        "query_date": "2026-12-12"
+      },
+      "excerpt": null,
+      "first_seen": "2026-12-12",
+      "label": "Phrase found in OpenAlex's full-text index of the paper",
+      "last_seen": "2026-12-12",
+      "record": "R-000951",
+      "rule": "R6",
+      "rule_version": "2026-09-26.1",
+      "section": "full-text index",
+      "source": {
+        "cache": null,
+        "name": "OpenAlex",
+        "retrieved": "2026-12-12",
+        "url": "https://api.openalex.org/works?filter=fulltext.search:%22Washington%20Proteomics%20Resource%22,doi:10.64898%2F2026.12.04.771448"
+      }
+    },
+    {
+      "criterion": 4,
+      "detail": {
+        "phrase": "Washington's Proteomics Resource",
+        "query_date": "2026-12-12"
+      },
+      "excerpt": null,
+      "first_seen": "2026-12-12",
+      "label": "Phrase found in OpenAlex's full-text index of the paper",
+      "last_seen": "2026-12-12",
+      "record": "R-000951",
+      "rule": "R6",
+      "rule_version": "2026-09-26.1",
+      "section": "full-text index",
+      "source": {
+        "cache": null,
+        "name": "OpenAlex",
+        "retrieved": "2026-12-12",
+        "url": "https://api.openalex.org/works?filter=fulltext.search:%22Washington%27s%20Proteomics%20Resource%22,doi:10.64898%2F2026.12.04.771448"
+      }
+    }
+  ],
+  "id": "W-000945",
+  "records": [
+    {
+      "abstract": null,
+      "authors": [
+        {
+          "affiliations": [
+            {
+              "country": "US",
+              "name": "University of Nebraska Medical Center",
+              "raw": "Department of Pharmaceutical Sciences, College of Pharmacy, University of Nebraska Medical Center, Omaha, NE, USA",
+              "ror": "00thqtb16"
+            }
+          ],
+          "corresponding": false,
+          "name": "Silas Acheampong Osei",
+          "openalex": "A5076417452",
+          "orcid": "0000-0003-0655-8710",
+          "staff": null
+        },
+        {
+          "affiliations": [
+            {
+              "country": null,
+              "name": null,
+              "raw": "Borch Department of Medicinal Chemistry and Molecular Pharmacology, College of Pharmacy, Purdue University, West Lafayette, IN, USA",
+              "ror": null
+            }
+          ],
+          "corresponding": false,
+          "name": "Isaac T. Frederique",
+          "openalex": "A5166599241",
+          "orcid": "0009-0003-7554-7692",
+          "staff": null
+        },
+        {
+          "affiliations": [
+            {
+              "country": null,
+              "name": null,
+              "raw": "Purdue Institute for Cancer Research, Purdue University, West Lafayette, IN, USA",
+              "ror": null
+            }
+          ],
+          "corresponding": false,
+          "name": "Nicolás M. Morato",
+          "openalex": "A5007656279",
+          "orcid": "0000-0003-0218-407X",
+          "staff": null
+        },
+        {
+          "affiliations": [
+            {
+              "country": null,
+              "name": null,
+              "raw": "Bindley Bioscience Center, Purdue University, West Lafayette, IN, USA",
+              "ror": null
+            },
+            {
+              "country": null,
+              "name": null,
+              "raw": "Department of Chemistry, Purdue University, West Lafayette, IN, USA",
+              "ror": null
+            }
+          ],
+          "corresponding": false,
+          "name": "Yunfei Feng",
+          "openalex": "A5071041689",
+          "orcid": "0000-0002-4694-2138",
+          "staff": null
+        },
+        {
+          "affiliations": [
+            {
+              "country": "SG",
+              "name": "Nanyang Technological University",
+              "raw": "School of Biological Sciences, Nanyang Technological University, Singapore, Singapore",
+              "ror": "02e7b5302"
+            }
+          ],
+          "corresponding": false,
+          "name": "Samuel Pažický",
+          "openalex": "A5004695848",
+          "orcid": "0000-0002-4674-9784",
+          "staff": null
+        },
+        {
+          "affiliations": [
+            {
+              "country": null,
+              "name": null,
+              "raw": "Borch Department of Medicinal Chemistry and Molecular Pharmacology, College of Pharmacy, Purdue University, West Lafayette, IN, USA",
+              "ror": null
+            }
+          ],
+          "corresponding": false,
+          "name": "Zane A. Lark",
+          "openalex": "A5166378063",
+          "orcid": null,
+          "staff": null
+        },
+        {
+          "affiliations": [
+            {
+              "country": null,
+              "name": null,
+              "raw": "Borch Department of Medicinal Chemistry and Molecular Pharmacology, College of Pharmacy, Purdue University, West Lafayette, IN, USA",
+              "ror": null
+            }
+          ],
+          "corresponding": false,
+          "name": "Nagabhushana C. Beeralingappa",
+          "openalex": "A5048616037",
+          "orcid": null,
+          "staff": null
+        },
+        {
+          "affiliations": [
+            {
+              "country": null,
+              "name": null,
+              "raw": "Department of Botany and Plant Pathology, Purdue University, West Lafayette, IN, USA",
+              "ror": null
+            },
+            {
+              "country": null,
+              "name": null,
+              "raw": "Purdue Proteomics Facility, Bindley Bioscience Center and Center for Plant Biology, West Lafayette, IN, USA",
+              "ror": null
+            }
+          ],
+          "corresponding": false,
+          "name": "Venkatesh P. Thirumalaikumar",
+          "openalex": "A5008846454",
+          "orcid": "0000-0002-5009-1460",
+          "staff": null
+        },
+        {
+          "affiliations": [
+            {
+              "country": "US",
+              "name": "University of Nebraska Medical Center",
+              "raw": "Department of Pathology, Microbiology, and Immunology, College of Medicine, University of Nebraska Medical Center, Omaha, NE, USA",
+              "ror": "00thqtb16"
+            }
+          ],
+          "corresponding": false,
+          "name": "Yangsheng Yu",
+          "openalex": "A5113959370",
+          "orcid": "0009-0006-5796-3926",
+          "staff": null
+        },
+        {
+          "affiliations": [
+            {
+              "country": "US",
+              "name": "University of Nebraska Medical Center",
+              "raw": "Department of Pathology, Microbiology, and Immunology, College of Medicine, University of Nebraska Medical Center, Omaha, NE, USA",
+              "ror": "00thqtb16"
+            }
+          ],
+          "corresponding": false,
+          "name": "Israt Poly",
+          "openalex": "A5166750940",
+          "orcid": "0009-0004-1877-3121",
+          "staff": null
+        },
+        {
+          "affiliations": [
+            {
+              "country": null,
+              "name": null,
+              "raw": "Borch Department of Medicinal Chemistry and Molecular Pharmacology, College of Pharmacy, Purdue University, West Lafayette, IN, USA",
+              "ror": null
+            }
+          ],
+          "corresponding": false,
+          "name": "Ryan D. Imhoff",
+          "openalex": "A5082208174",
+          "orcid": "0000-0002-8510-8437",
+          "staff": null
+        },
+        {
+          "affiliations": [
+            {
+              "country": "US",
+              "name": "University of Nebraska Medical Center",
+              "raw": "Department of Pathology, Microbiology, and Immunology, College of Medicine, University of Nebraska Medical Center, Omaha, NE, USA",
+              "ror": "00thqtb16"
+            }
+          ],
+          "corresponding": false,
+          "name": "Melissa R. Rosenthal",
+          "openalex": "A5074720345",
+          "orcid": "0000-0002-4490-6010",
+          "staff": null
+        },
+        {
+          "affiliations": [
+            {
+              "country": "US",
+              "name": "University of Nebraska Medical Center",
+              "raw": "Department of Pathology, Microbiology, and Immunology, College of Medicine, University of Nebraska Medical Center, Omaha, NE, USA",
+              "ror": "00thqtb16"
+            }
+          ],
+          "corresponding": false,
+          "name": "Alaina M. Mann",
+          "openalex": "A5166484087",
+          "orcid": null,
+          "staff": null
+        },
+        {
+          "affiliations": [
+            {
+              "country": null,
+              "name": null,
+              "raw": "Borch Department of Medicinal Chemistry and Molecular Pharmacology, College of Pharmacy, Purdue University, West Lafayette, IN, USA",
+              "ror": null
+            }
+          ],
+          "corresponding": false,
+          "name": "Anil Kumar Marapaka",
+          "openalex": "A5008016421",
+          "orcid": "0000-0001-8872-0552",
+          "staff": null
+        },
+        {
+          "affiliations": [
+            {
+              "country": null,
+              "name": null,
+              "raw": "Borch Department of Medicinal Chemistry and Molecular Pharmacology, College of Pharmacy, Purdue University, West Lafayette, IN, USA",
+              "ror": null
+            }
+          ],
+          "corresponding": false,
+          "name": "Prabhakara R. Tharra",
+          "openalex": "A5064435981",
+          "orcid": null,
+          "staff": null
+        },
+        {
+          "affiliations": [
+            {
+              "country": "SG",
+              "name": "Nanyang Technological University",
+              "raw": "School of Biological Sciences, Nanyang Technological University, Singapore, Singapore",
+              "ror": "02e7b5302"
+            }
+          ],
+          "corresponding": false,
+          "name": "Zbynek Bozdech",
+          "openalex": "A5020725714",
+          "orcid": "0000-0002-9830-8446",
+          "staff": null
+        },
+        {
+          "affiliations": [
+            {
+              "country": null,
+              "name": null,
+              "raw": "Borch Department of Medicinal Chemistry and Molecular Pharmacology, College of Pharmacy, Purdue University, West Lafayette, IN, USA",
+              "ror": null
+            },
+            {
+              "country": null,
+              "name": null,
+              "raw": "Purdue Institute for Cancer Research, Purdue University, West Lafayette, IN, USA",
+              "ror": null
+            },
+            {
+              "country": null,
+              "name": null,
+              "raw": "Purdue Institute for Drug Discovery, West Lafayette, IN, USA",
+              "ror": null
+            }
+          ],
+          "corresponding": true,
+          "name": "Daniel Patrick Flaherty",
+          "openalex": "A5054207395",
+          "orcid": "0000-0002-8305-0606",
+          "staff": null
+        },
+        {
+          "affiliations": [
+            {
+              "country": null,
+              "name": null,
+              "raw": "Department of Biology, University of Omaha, Omaha, NE, USA",
+              "ror": null
+            },
+            {
+              "country": "US",
+              "name": "University of Nebraska Medical Center",
+              "raw": "Department of Pathology, Microbiology, and Immunology, College of Medicine, University of Nebraska Medical Center, Omaha, NE, USA",
+              "ror": "00thqtb16"
+            },
+            {
+              "country": "US",
+              "name": "University of Nebraska Medical Center",
+              "raw": "Department of Pharmaceutical Sciences, College of Pharmacy, University of Nebraska Medical Center, Omaha, NE, USA",
+              "ror": "00thqtb16"
+            },
+            {
+              "country": "US",
+              "name": "University of Nebraska Medical Center",
+              "raw": "Global Center for Health Security, University of Nebraska Medical Center, Omaha, NE, USA",
+              "ror": "00thqtb16"
+            }
+          ],
+          "corresponding": false,
+          "name": "Caroline L. Ng",
+          "openalex": "A5069436445",
+          "orcid": "0000-0001-8267-8453",
+          "staff": null
+        }
+      ],
+      "fulltext": {
+        "cache": null,
+        "checked": "2026-12-12",
+        "recheck_after": "2027-03-12",
+        "status": "unavailable"
+      },
+      "id": "R-000951",
+      "ids": {
+        "doi": "10.64898/2026.12.04.771448",
+        "openalex": "W7244477935",
+        "pmcid": null,
+        "pmid": null
+      },
+      "kind": "preprint",
+      "oa": {
+        "license": "cc-by-nc-nd",
+        "status": "green",
+        "url": "https://doi.org/10.64898/2026.12.04.771448"
+      },
+      "published": "2026-12-05",
+      "retracted": false,
+      "sources": {
+        "openalex": "2026-12-12"
+      },
+      "title": "Covalent modification of a conserved cysteine for inhibition of Plasmodium PI4K enhances antimalarial profile",
+      "topics": [
+        {
+          "domain": "Health Sciences",
+          "field": "Medicine",
+          "score": 0.9961000084877014,
+          "subfield": "Public Health, Environmental and Occupational Health",
+          "topic": "Malaria Research and Control"
+        },
+        {
+          "domain": "Life Sciences",
+          "field": "Pharmacology, Toxicology and Pharmaceutics",
+          "score": 0.0006000000284984708,
+          "subfield": "Drug Discovery",
+          "topic": "Phytochemical compounds biological activities"
+        },
+        {
+          "domain": "Life Sciences",
+          "field": "Biochemistry, Genetics and Molecular Biology",
+          "score": 9.999999747378752e-05,
+          "subfield": "Molecular Biology",
+          "topic": "Biochemical and Molecular Research"
+        }
+      ],
+      "venue": {
+        "issn_l": null,
+        "name": "bioRxiv (Cold Spring Harbor Laboratory)",
+        "publisher": "openRxiv"
+      },
+      "version_link": null,
+      "year": 2026
+    }
+  ],
+  "rule_version": "2026-09-26.1",
+  "schema": 1,
+  "status": {
+    "basis": "rules",
+    "included": true,
+    "since": "2026-12-12"
+  },
+  "updated": "2026-12-12"
+}

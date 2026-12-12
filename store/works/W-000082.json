@@ -177,12 +177,6 @@
               "name": "University of Pittsburgh",
               "raw": "Department of Medicine, University of Pittsburgh, Pittsburgh, Pennsylvania 15260, United States",
               "ror": "01an3r305"
-            },
-            {
-              "country": "US",
-              "name": "University of Pittsburgh",
-              "raw": "Department of Medicine, University of Pittsburgh, Pittsburgh, Pennsylvania#R#15260, United States",
-              "ror": "01an3r305"
             }
           ],
           "corresponding": false,
@@ -197,12 +191,6 @@
               "country": "US",
               "name": "Canary Foundation",
               "raw": "Canary Foundation, Palo Alto, California 94304, United States",
-              "ror": "04zqh4p27"
-            },
-            {
-              "country": "US",
-              "name": "Canary Foundation",
-              "raw": "Canary Foundation, Palo Alto, California 94304, United#R#States",
               "ror": "04zqh4p27"
             }
           ],
@@ -240,12 +228,6 @@
               "name": null,
               "raw": "Fred Hutchinson Cancer Research Center, Seattle, Washington 98109, United States",
               "ror": null
-            },
-            {
-              "country": null,
-              "name": null,
-              "raw": "Fred Hutchinson Cancer Research Center, Seattle, Washington 98109, United#R#States",
-              "ror": null
             }
           ],
           "corresponding": false,
@@ -260,12 +242,6 @@
               "country": null,
               "name": null,
               "raw": "Fred Hutchinson Cancer Research Center, Seattle, Washington 98109, United States",
-              "ror": null
-            },
-            {
-              "country": null,
-              "name": null,
-              "raw": "Fred Hutchinson Cancer Research Center, Seattle, Washington 98109, United#R#States",
               "ror": null
             }
           ],
@@ -421,5 +397,5 @@
     "included": true,
     "since": "2026-09-20"
   },
-  "updated": "2026-12-07"
+  "updated": "2026-12-12"
 }

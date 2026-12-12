@@ -114,7 +114,7 @@
             {
               "country": "US",
               "name": "Institute for Systems Biology",
-              "raw": "Institute for Systems Biology, Seattle, USA#TAB#",
+              "raw": "Institute for Systems Biology, Seattle, USA",
               "ror": "02tpgw303"
             }
           ],
@@ -210,5 +210,5 @@
     "included": true,
     "since": "2026-09-20"
   },
-  "updated": "2026-12-07"
+  "updated": "2026-12-12"
 }

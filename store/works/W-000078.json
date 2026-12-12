@@ -167,13 +167,7 @@
             {
               "country": "US",
               "name": "Washington State University",
-              "raw": "Department\rof Chemistry, Washington State University, Pullman, Washington, 99164",
-              "ror": "05dk0ce17"
-            },
-            {
-              "country": "US",
-              "name": "Washington State University",
-              "raw": "Department#R#of Chemistry, Washington State University, Pullman, Washington, 99164",
+              "raw": "Department of Chemistry, Washington State University, Pullman, Washington, 99164",
               "ror": "05dk0ce17"
             }
           ],
@@ -293,5 +287,5 @@
     "included": true,
     "since": "2026-09-20"
   },
-  "updated": "2026-12-07"
+  "updated": "2026-12-12"
 }
