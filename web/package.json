@@ -46,7 +46,7 @@
     "@types/d3-array": "^3.2.2",
     "@types/d3-scale": "^4.0.9",
     "@types/node": "^24.19.0",
-    "@types/react": "^19.2.2",
+    "@types/react": "^19.3.3",
     "@types/react-dom": "^19.2.1",
     "@vitejs/plugin-react": "^6.1.1",
     "@vitest/coverage-v8": "^5.1.0",
