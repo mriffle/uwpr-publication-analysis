@@ -4,19 +4,48 @@
   "created": "2026-09-20",
   "discovery": [
     {
+      "channel": "A",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "record": "R-000689"
+    },
+    {
       "channel": "D1",
       "first_seen": "2026-09-20",
-      "last_seen": "2026-11-15",
+      "last_seen": "2026-12-19",
       "record": "R-000689"
     },
     {
       "channel": "D2",
       "first_seen": "2026-09-20",
-      "last_seen": "2026-11-21",
+      "last_seen": "2026-12-19",
       "record": "R-000689"
     }
   ],
   "evidence": [
+    {
+      "criterion": 1,
+      "detail": {
+        "first_seen": "2026-12-19",
+        "last_seen": "2026-12-19",
+        "list_key": "list:2025:a955bc21cef0",
+        "page": "2025"
+      },
+      "excerpt": null,
+      "first_seen": "2026-12-19",
+      "label": "Listed on UWPR's publications page",
+      "last_seen": "2026-12-19",
+      "record": "R-000689",
+      "rule": "R1",
+      "rule_version": "2026-09-26.1",
+      "section": "official list",
+      "source": {
+        "cache": null,
+        "name": "UWPR website",
+        "retrieved": "2026-12-19",
+        "url": "https://proteomicsresource.washington.edu/publications/2025/"
+      }
+    },
     {
       "criterion": 4,
       "detail": {},
@@ -205,7 +234,7 @@
       "published": "2025-09-30",
       "retracted": false,
       "sources": {
-        "openalex": "2026-11-21"
+        "openalex": "2026-12-19"
       },
       "title": "Type I interferons increase expression of endogenous retrovirus K102 and envelope protein in myeloid cells from patients with autoimmune disease",
       "topics": [
@@ -247,5 +276,5 @@
     "included": true,
     "since": "2026-09-20"
   },
-  "updated": "2026-12-07"
+  "updated": "2026-12-19"
 }

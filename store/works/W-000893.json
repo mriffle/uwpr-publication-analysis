@@ -4,43 +4,72 @@
   "created": "2026-10-24",
   "discovery": [
     {
+      "channel": "A",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "record": "R-000897"
+    },
+    {
       "channel": "B1",
       "first_seen": "2026-11-15",
-      "last_seen": "2026-11-15",
+      "last_seen": "2026-12-19",
       "record": "R-000897"
     },
     {
       "channel": "B2",
       "first_seen": "2026-10-24",
-      "last_seen": "2026-11-21",
+      "last_seen": "2026-12-19",
       "record": "R-000897"
     },
     {
       "channel": "C1",
       "first_seen": "2026-11-15",
-      "last_seen": "2026-11-15",
+      "last_seen": "2026-12-19",
       "record": "R-000897"
     },
     {
       "channel": "D1",
       "first_seen": "2026-11-15",
-      "last_seen": "2026-11-15",
+      "last_seen": "2026-12-19",
       "record": "R-000897"
     },
     {
       "channel": "F",
       "first_seen": "2026-10-24",
-      "last_seen": "2026-11-21",
+      "last_seen": "2026-12-19",
       "record": "R-000897"
     },
     {
       "channel": "G",
       "first_seen": "2026-10-24",
-      "last_seen": "2026-11-21",
+      "last_seen": "2026-12-19",
       "record": "R-000897"
     }
   ],
   "evidence": [
+    {
+      "criterion": 1,
+      "detail": {
+        "first_seen": "2026-12-19",
+        "last_seen": "2026-12-19",
+        "list_key": "list:2026:754bee03ab77",
+        "page": "2026"
+      },
+      "excerpt": null,
+      "first_seen": "2026-12-19",
+      "label": "Listed on UWPR's publications page",
+      "last_seen": "2026-12-19",
+      "record": "R-000897",
+      "rule": "R1",
+      "rule_version": "2026-09-26.1",
+      "section": "official list",
+      "source": {
+        "cache": null,
+        "name": "UWPR website",
+        "retrieved": "2026-12-19",
+        "url": "https://proteomicsresource.washington.edu/publications/"
+      }
+    },
     {
       "criterion": 2,
       "detail": {
@@ -69,7 +98,7 @@
       "excerpt": "UWPR95794",
       "first_seen": "2026-11-15",
       "label": "UWPR award code (UWPR95794) in the publication's funding metadata",
-      "last_seen": "2026-11-15",
+      "last_seen": "2026-12-19",
       "record": "R-000897",
       "rule": "R2",
       "rule_version": "2026-09-26.1",
@@ -77,7 +106,7 @@
       "source": {
         "cache": null,
         "name": "OpenAlex",
-        "retrieved": "2026-11-15",
+        "retrieved": "2026-12-19",
         "url": "https://api.openalex.org/works/W7222963189"
       }
     },
@@ -89,7 +118,7 @@
       "excerpt": "UWPR95794",
       "first_seen": "2026-10-24",
       "label": "UWPR award code (UWPR95794) in the publication's funding metadata",
-      "last_seen": "2026-11-21",
+      "last_seen": "2026-12-19",
       "record": "R-000897",
       "rule": "R2",
       "rule_version": "2026-09-26.1",
@@ -97,7 +126,7 @@
       "source": {
         "cache": null,
         "name": "Crossref",
-        "retrieved": "2026-11-21",
+        "retrieved": "2026-12-19",
         "url": "https://api.crossref.org/works/10.1021/jasms.6c00300"
       }
     },
@@ -161,7 +190,7 @@
       "excerpt": "University of Washington Proteomics Resource, Seattle, Washington, United States, 98195",
       "first_seen": "2026-11-21",
       "label": "An author's affiliation is the UW Proteomics Resource",
-      "last_seen": "2026-11-21",
+      "last_seen": "2026-12-19",
       "record": "R-000897",
       "rule": "R5",
       "rule_version": "2026-09-26.1",
@@ -169,7 +198,7 @@
       "source": {
         "cache": null,
         "name": "OpenAlex",
-        "retrieved": "2026-11-21",
+        "retrieved": "2026-12-19",
         "url": "https://api.openalex.org/works/W7222963189"
       }
     }
@@ -274,7 +303,7 @@
       "published": "2026-10-19",
       "retracted": false,
       "sources": {
-        "openalex": "2026-11-21"
+        "openalex": "2026-12-19"
       },
       "title": "Telescope: A Database Search Sandbox for Software Development",
       "topics": [
@@ -316,5 +345,5 @@
     "included": true,
     "since": "2026-10-24"
   },
-  "updated": "2026-12-07"
+  "updated": "2026-12-19"
 }

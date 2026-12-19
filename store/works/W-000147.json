@@ -6,7 +6,7 @@
     {
       "channel": "A",
       "first_seen": "2026-09-20",
-      "last_seen": "2026-11-21",
+      "last_seen": "2026-12-19",
       "record": "R-000147"
     }
   ],
@@ -15,14 +15,14 @@
       "criterion": 1,
       "detail": {
         "first_seen": "2026-09-20",
-        "last_seen": "2026-11-21",
+        "last_seen": "2026-12-19",
         "list_key": "list:older:972be1f32e95",
         "page": "older"
       },
       "excerpt": null,
       "first_seen": "2026-09-20",
       "label": "Listed on UWPR's publications page",
-      "last_seen": "2026-11-21",
+      "last_seen": "2026-12-19",
       "record": "R-000147",
       "rule": "R1",
       "rule_version": "2026-09-26.1",
@@ -30,7 +30,7 @@
       "source": {
         "cache": null,
         "name": "UWPR website",
-        "retrieved": "2026-11-21",
+        "retrieved": "2026-12-19",
         "url": "https://proteomicsresource.washington.edu/publications/older/"
       }
     }
@@ -86,7 +86,7 @@
             }
           ],
           "corresponding": false,
-          "name": "Graziella E. Ronsein",
+          "name": "Graziella Eliza Ronsein",
           "openalex": "A5078844747",
           "orcid": "0000-0002-2340-6770",
           "staff": null
@@ -189,7 +189,7 @@
       "published": "2015-12-16",
       "retracted": false,
       "sources": {
-        "openalex": "2026-11-21"
+        "openalex": "2026-12-19"
       },
       "title": "Proteomic analysis of HDL from inbred mouse strains implicates APOE associated with HDL in reduced cholesterol efflux capacity via the ABCA1 pathway",
       "topics": [
@@ -231,5 +231,5 @@
     "included": true,
     "since": "2026-09-20"
   },
-  "updated": "2026-12-07"
+  "updated": "2026-12-19"
 }

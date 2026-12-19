@@ -4,25 +4,54 @@
   "created": "2026-10-10",
   "discovery": [
     {
+      "channel": "A",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "record": "R-000876"
+    },
+    {
       "channel": "B1",
       "first_seen": "2026-10-10",
-      "last_seen": "2026-11-15",
+      "last_seen": "2026-12-19",
       "record": "R-000876"
     },
     {
       "channel": "B2",
       "first_seen": "2026-10-10",
-      "last_seen": "2026-11-15",
+      "last_seen": "2026-12-19",
       "record": "R-000876"
     },
     {
       "channel": "C1",
       "first_seen": "2026-10-17",
-      "last_seen": "2026-11-15",
+      "last_seen": "2026-12-19",
       "record": "R-000876"
     }
   ],
   "evidence": [
+    {
+      "criterion": 1,
+      "detail": {
+        "first_seen": "2026-12-19",
+        "last_seen": "2026-12-19",
+        "list_key": "list:2026:93f292aa9e91",
+        "page": "2026"
+      },
+      "excerpt": null,
+      "first_seen": "2026-12-19",
+      "label": "Listed on UWPR's publications page",
+      "last_seen": "2026-12-19",
+      "record": "R-000876",
+      "rule": "R1",
+      "rule_version": "2026-09-26.1",
+      "section": "official list",
+      "source": {
+        "cache": null,
+        "name": "UWPR website",
+        "retrieved": "2026-12-19",
+        "url": "https://proteomicsresource.washington.edu/publications/"
+      }
+    },
     {
       "criterion": 2,
       "detail": {
@@ -31,7 +60,7 @@
       "excerpt": "UWPR95794",
       "first_seen": "2026-10-10",
       "label": "UWPR award code (UWPR95794) in the publication's funding metadata",
-      "last_seen": "2026-11-15",
+      "last_seen": "2026-12-19",
       "record": "R-000876",
       "rule": "R2",
       "rule_version": "2026-09-26.1",
@@ -39,7 +68,7 @@
       "source": {
         "cache": null,
         "name": "OpenAlex",
-        "retrieved": "2026-11-15",
+        "retrieved": "2026-12-19",
         "url": "https://api.openalex.org/works/W7220928429"
       }
     },
@@ -51,7 +80,7 @@
       "excerpt": "UWPR95794",
       "first_seen": "2026-10-10",
       "label": "UWPR award code (UWPR95794) in the publication's funding metadata",
-      "last_seen": "2026-11-15",
+      "last_seen": "2026-12-19",
       "record": "R-000876",
       "rule": "R2",
       "rule_version": "2026-09-26.1",
@@ -59,7 +88,7 @@
       "source": {
         "cache": null,
         "name": "Crossref",
-        "retrieved": "2026-11-15",
+        "retrieved": "2026-12-19",
         "url": "https://api.crossref.org/works/10.1093/clinchem/hvag132"
       }
     }
@@ -317,7 +346,7 @@
       "published": "2026-10-07",
       "retracted": false,
       "sources": {
-        "openalex": "2026-11-15"
+        "openalex": "2026-12-19"
       },
       "title": "Reproducible Amyloid Typing by Data-Independent Acquisition Mass Spectrometry",
       "topics": [
@@ -359,5 +388,5 @@
     "included": true,
     "since": "2026-10-10"
   },
-  "updated": "2026-12-07"
+  "updated": "2026-12-19"
 }

@@ -6,31 +6,31 @@
     {
       "channel": "B1",
       "first_seen": "2026-11-15",
-      "last_seen": "2026-11-15",
+      "last_seen": "2026-12-19",
       "record": "R-000911"
     },
     {
       "channel": "C2",
       "first_seen": "2026-11-15",
-      "last_seen": "2026-11-15",
+      "last_seen": "2026-12-19",
       "record": "R-000911"
     },
     {
       "channel": "D2",
       "first_seen": "2026-11-15",
-      "last_seen": "2026-11-15",
+      "last_seen": "2026-12-19",
       "record": "R-000911"
     },
     {
       "channel": "F",
       "first_seen": "2026-11-15",
-      "last_seen": "2026-11-15",
+      "last_seen": "2026-12-19",
       "record": "R-000911"
     },
     {
       "channel": "G",
       "first_seen": "2026-11-15",
-      "last_seen": "2026-11-15",
+      "last_seen": "2026-12-19",
       "record": "R-000911"
     }
   ],
@@ -63,7 +63,7 @@
       "excerpt": "UWPR95794",
       "first_seen": "2026-11-15",
       "label": "UWPR award code (UWPR95794) in the publication's funding metadata",
-      "last_seen": "2026-11-15",
+      "last_seen": "2026-12-19",
       "record": "R-000911",
       "rule": "R2",
       "rule_version": "2026-09-26.1",
@@ -71,7 +71,7 @@
       "source": {
         "cache": null,
         "name": "OpenAlex",
-        "retrieved": "2026-11-15",
+        "retrieved": "2026-12-19",
         "url": "https://api.openalex.org/works/W7225200310"
       }
     },
@@ -99,7 +99,7 @@
       "excerpt": "Proteomics Resource, University of Washington",
       "first_seen": "2026-11-15",
       "label": "An author's affiliation is the UW Proteomics Resource",
-      "last_seen": "2026-11-15",
+      "last_seen": "2026-12-19",
       "record": "R-000911",
       "rule": "R5",
       "rule_version": "2026-09-26.1",
@@ -107,7 +107,7 @@
       "source": {
         "cache": null,
         "name": "OpenAlex",
-        "retrieved": "2026-11-15",
+        "retrieved": "2026-12-19",
         "url": "https://api.openalex.org/works/W7225200310"
       }
     },
@@ -311,7 +311,7 @@
       "published": "2026-11-03",
       "retracted": false,
       "sources": {
-        "openalex": "2026-11-15"
+        "openalex": "2026-12-19"
       },
       "title": "Improving real-time search through deep learning-enhanced fragment ion indexing",
       "topics": [
@@ -353,5 +353,5 @@
     "included": true,
     "since": "2026-11-15"
   },
-  "updated": "2026-12-12"
+  "updated": "2026-12-19"
 }

@@ -6,19 +6,19 @@
     {
       "channel": "A",
       "first_seen": "2026-09-20",
-      "last_seen": "2026-11-21",
+      "last_seen": "2026-12-19",
       "record": "R-000088"
     },
     {
       "channel": "D1",
       "first_seen": "2026-09-20",
-      "last_seen": "2026-11-15",
+      "last_seen": "2026-12-19",
       "record": "R-000088"
     },
     {
       "channel": "E",
       "first_seen": "2026-09-20",
-      "last_seen": "2026-11-15",
+      "last_seen": "2026-12-19",
       "record": "R-000088"
     }
   ],
@@ -27,14 +27,14 @@
       "criterion": 1,
       "detail": {
         "first_seen": "2026-09-20",
-        "last_seen": "2026-11-21",
+        "last_seen": "2026-12-19",
         "list_key": "list:older:c982de5277ef",
         "page": "older"
       },
       "excerpt": null,
       "first_seen": "2026-09-20",
       "label": "Listed on UWPR's publications page",
-      "last_seen": "2026-11-21",
+      "last_seen": "2026-12-19",
       "record": "R-000088",
       "rule": "R1",
       "rule_version": "2026-09-26.1",
@@ -42,7 +42,7 @@
       "source": {
         "cache": null,
         "name": "UWPR website",
-        "retrieved": "2026-11-21",
+        "retrieved": "2026-12-19",
         "url": "https://proteomicsresource.washington.edu/publications/older/"
       }
     },
@@ -205,28 +205,28 @@
       "published": "2012-06-01",
       "retracted": false,
       "sources": {
-        "openalex": "2026-11-21"
+        "openalex": "2026-12-19"
       },
-      "title": "Chemical cross‐linking, mass spectrometry, and in silico modeling of proteasomal 20 S core particles of the haloarchaeon H aloferax volcanii",
+      "title": "Chemical cross‐linking, mass spectrometry, and in silico modeling of proteasomal 20S core particles of the haloarchaeon Haloferax volcanii",
       "topics": [
         {
           "domain": "Life Sciences",
           "field": "Biochemistry, Genetics and Molecular Biology",
-          "score": 0.8163999915122986,
+          "score": 0.8008000254631042,
           "subfield": "Molecular Biology",
           "topic": "Ubiquitin and proteasome pathways"
         },
         {
           "domain": "Life Sciences",
           "field": "Biochemistry, Genetics and Molecular Biology",
-          "score": 0.04879999905824661,
+          "score": 0.05339999869465828,
           "subfield": "Structural Biology",
           "topic": "Enzyme Structure and Function"
         },
         {
           "domain": "Life Sciences",
           "field": "Biochemistry, Genetics and Molecular Biology",
-          "score": 0.03970000147819519,
+          "score": 0.04320000112056732,
           "subfield": "Molecular Biology",
           "topic": "Protein Structure and Dynamics"
         }
@@ -247,5 +247,5 @@
     "included": true,
     "since": "2026-09-20"
   },
-  "updated": "2026-12-07"
+  "updated": "2026-12-19"
 }

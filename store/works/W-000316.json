@@ -6,7 +6,7 @@
     {
       "channel": "A",
       "first_seen": "2026-09-20",
-      "last_seen": "2026-11-21",
+      "last_seen": "2026-12-19",
       "record": "R-000316"
     },
     {
@@ -18,19 +18,19 @@
     {
       "channel": "B2",
       "first_seen": "2026-09-20",
-      "last_seen": "2026-11-21",
+      "last_seen": "2026-12-19",
       "record": "R-000316"
     },
     {
       "channel": "C1",
       "first_seen": "2026-09-20",
-      "last_seen": "2026-11-15",
+      "last_seen": "2026-12-19",
       "record": "R-000316"
     },
     {
       "channel": "D1",
       "first_seen": "2026-09-20",
-      "last_seen": "2026-11-15",
+      "last_seen": "2026-12-19",
       "record": "R-000316"
     }
   ],
@@ -39,14 +39,14 @@
       "criterion": 1,
       "detail": {
         "first_seen": "2026-09-20",
-        "last_seen": "2026-11-21",
+        "last_seen": "2026-12-19",
         "list_key": "list:2025:999bc9032885",
         "page": "2025"
       },
       "excerpt": null,
       "first_seen": "2026-09-20",
       "label": "Listed on UWPR's publications page",
-      "last_seen": "2026-11-21",
+      "last_seen": "2026-12-19",
       "record": "R-000316",
       "rule": "R1",
       "rule_version": "2026-09-26.1",
@@ -54,7 +54,7 @@
       "source": {
         "cache": null,
         "name": "UWPR website",
-        "retrieved": "2026-11-21",
+        "retrieved": "2026-12-19",
         "url": "https://proteomicsresource.washington.edu/publications/2025/"
       }
     },
@@ -126,7 +126,7 @@
       "excerpt": "UWPR95794",
       "first_seen": "2026-09-20",
       "label": "UWPR award code (UWPR95794) in the publication's funding metadata",
-      "last_seen": "2026-11-21",
+      "last_seen": "2026-12-19",
       "record": "R-000316",
       "rule": "R2",
       "rule_version": "2026-09-26.1",
@@ -134,7 +134,7 @@
       "source": {
         "cache": null,
         "name": "Crossref",
-        "retrieved": "2026-11-21",
+        "retrieved": "2026-12-19",
         "url": "https://api.crossref.org/works/10.1073/pnas.2425061122"
       }
     },
@@ -344,7 +344,7 @@
       "published": "2025-05-16",
       "retracted": false,
       "sources": {
-        "openalex": "2026-11-21"
+        "openalex": "2026-12-19"
       },
       "title": "Activation mechanism of small heat shock protein HSPB5 revealed by disease-associated mutants",
       "topics": [
@@ -386,5 +386,5 @@
     "included": true,
     "since": "2026-09-20"
   },
-  "updated": "2026-12-07"
+  "updated": "2026-12-19"
 }

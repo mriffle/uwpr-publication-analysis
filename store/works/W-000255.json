@@ -8,13 +8,13 @@
     {
       "channel": "A",
       "first_seen": "2026-09-20",
-      "last_seen": "2026-11-21",
+      "last_seen": "2026-12-19",
       "record": "R-000255"
     },
     {
       "channel": "B1",
       "first_seen": "2026-11-15",
-      "last_seen": "2026-11-15",
+      "last_seen": "2026-12-19",
       "record": "R-000255"
     },
     {
@@ -26,7 +26,7 @@
     {
       "channel": "C1",
       "first_seen": "2026-09-20",
-      "last_seen": "2026-11-15",
+      "last_seen": "2026-12-19",
       "record": "R-000255"
     },
     {
@@ -44,7 +44,7 @@
     {
       "channel": "D1",
       "first_seen": "2026-09-20",
-      "last_seen": "2026-11-15",
+      "last_seen": "2026-12-19",
       "record": "R-000255"
     },
     {
@@ -65,14 +65,14 @@
       "criterion": 1,
       "detail": {
         "first_seen": "2026-09-20",
-        "last_seen": "2026-11-21",
+        "last_seen": "2026-12-19",
         "list_key": "list:older:60b60c419e02",
         "page": "older"
       },
       "excerpt": null,
       "first_seen": "2026-09-20",
       "label": "Listed on UWPR's publications page",
-      "last_seen": "2026-11-21",
+      "last_seen": "2026-12-19",
       "record": "R-000255",
       "rule": "R1",
       "rule_version": "2026-09-26.1",
@@ -80,7 +80,7 @@
       "source": {
         "cache": null,
         "name": "UWPR website",
-        "retrieved": "2026-11-21",
+        "retrieved": "2026-12-19",
         "url": "https://proteomicsresource.washington.edu/publications/older/"
       }
     },
@@ -112,7 +112,7 @@
       "excerpt": "UWPR95794",
       "first_seen": "2026-11-15",
       "label": "UWPR award code (UWPR95794) in the publication's funding metadata",
-      "last_seen": "2026-11-15",
+      "last_seen": "2026-12-19",
       "record": "R-000255",
       "rule": "R2",
       "rule_version": "2026-09-26.1",
@@ -120,7 +120,7 @@
       "source": {
         "cache": null,
         "name": "OpenAlex",
-        "retrieved": "2026-11-15",
+        "retrieved": "2026-12-19",
         "url": "https://api.openalex.org/works/W3177529432"
       }
     },
@@ -299,7 +299,7 @@
       "published": "2021-07-08",
       "retracted": false,
       "sources": {
-        "openalex": "2026-11-21"
+        "openalex": "2026-12-19"
       },
       "title": "Accurately Assigning Peptides to Spectra When Only a Subset of Peptides Are Relevant",
       "topics": [
@@ -470,5 +470,5 @@
     "included": true,
     "since": "2026-09-20"
   },
-  "updated": "2026-12-07"
+  "updated": "2026-12-19"
 }

@@ -6,25 +6,25 @@
     {
       "channel": "A",
       "first_seen": "2026-09-20",
-      "last_seen": "2026-11-21",
+      "last_seen": "2026-12-19",
       "record": "R-000324"
     },
     {
       "channel": "D1",
       "first_seen": "2026-09-20",
-      "last_seen": "2026-11-15",
+      "last_seen": "2026-12-19",
       "record": "R-000324"
     },
     {
       "channel": "F",
       "first_seen": "2026-09-20",
-      "last_seen": "2026-11-21",
+      "last_seen": "2026-12-19",
       "record": "R-000324"
     },
     {
       "channel": "G",
       "first_seen": "2026-09-20",
-      "last_seen": "2026-11-21",
+      "last_seen": "2026-12-19",
       "record": "R-000324"
     }
   ],
@@ -33,14 +33,14 @@
       "criterion": 1,
       "detail": {
         "first_seen": "2026-09-20",
-        "last_seen": "2026-11-21",
+        "last_seen": "2026-12-19",
         "list_key": "list:2025:528417776908",
         "page": "2025"
       },
       "excerpt": null,
       "first_seen": "2026-09-20",
       "label": "Listed on UWPR's publications page",
-      "last_seen": "2026-11-21",
+      "last_seen": "2026-12-19",
       "record": "R-000324",
       "rule": "R1",
       "rule_version": "2026-09-26.1",
@@ -48,7 +48,7 @@
       "source": {
         "cache": null,
         "name": "UWPR website",
-        "retrieved": "2026-11-21",
+        "retrieved": "2026-12-19",
         "url": "https://proteomicsresource.washington.edu/publications/2025/"
       }
     },
@@ -76,7 +76,7 @@
       "excerpt": "University of Washington Proteomics Resource, Seattle, United States",
       "first_seen": "2026-11-21",
       "label": "An author's affiliation is the UW Proteomics Resource",
-      "last_seen": "2026-11-21",
+      "last_seen": "2026-12-19",
       "record": "R-000324",
       "rule": "R5",
       "rule_version": "2026-09-26.1",
@@ -84,7 +84,7 @@
       "source": {
         "cache": null,
         "name": "OpenAlex",
-        "retrieved": "2026-11-21",
+        "retrieved": "2026-12-19",
         "url": "https://api.openalex.org/works/W4414162313"
       }
     },
@@ -94,7 +94,7 @@
       "excerpt": "University of Washington Proteomics Resource, Seattle, Washington 98195, United States",
       "first_seen": "2026-09-20",
       "label": "An author's affiliation is the UW Proteomics Resource",
-      "last_seen": "2026-11-21",
+      "last_seen": "2026-12-19",
       "record": "R-000324",
       "rule": "R5",
       "rule_version": "2026-09-26.1",
@@ -102,7 +102,7 @@
       "source": {
         "cache": null,
         "name": "OpenAlex",
-        "retrieved": "2026-11-21",
+        "retrieved": "2026-12-19",
         "url": "https://api.openalex.org/works/W4414162313"
       }
     },
@@ -276,7 +276,7 @@
       "published": "2025-09-12",
       "retracted": false,
       "sources": {
-        "openalex": "2026-11-21"
+        "openalex": "2026-12-19"
       },
       "title": "Real-Time Instrument Control across Multiple Orbitrap Platforms through a Single Software Interface",
       "topics": [
@@ -318,5 +318,5 @@
     "included": true,
     "since": "2026-09-20"
   },
-  "updated": "2026-12-07"
+  "updated": "2026-12-19"
 }

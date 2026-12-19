@@ -1,0 +1,223 @@
+{
+  "api": {
+    "biorxiv": {
+      "calls": 9,
+      "cost_usd": 0.0
+    },
+    "crossref": {
+      "calls": 37,
+      "cost_usd": 0.0
+    },
+    "europepmc": {
+      "calls": 22,
+      "cost_usd": 0.0
+    },
+    "ncbi": {
+      "calls": 5,
+      "cost_usd": 0.0
+    },
+    "nsf": {
+      "calls": 60,
+      "cost_usd": 0.0
+    },
+    "openalex": {
+      "calls": 70,
+      "cost_usd": 0.0151
+    },
+    "pride": {
+      "calls": 4,
+      "cost_usd": 0.0
+    },
+    "reporter": {
+      "calls": 59,
+      "cost_usd": 0.0
+    },
+    "usaspending": {
+      "calls": 26,
+      "cost_usd": 0.0
+    },
+    "uwpr_site": {
+      "calls": 6,
+      "cost_usd": 0.0
+    }
+  },
+  "changes": {
+    "added": [
+      "W-000949"
+    ],
+    "list_appeared": [
+      "list:2025:a955bc21cef0",
+      "list:2026:57392af782f3",
+      "list:2026:754bee03ab77",
+      "list:2026:91f4034e4070",
+      "list:2026:93f292aa9e91",
+      "list:2026:cc024d07e35c"
+    ],
+    "list_disappeared": [],
+    "merged": [],
+    "removed": []
+  },
+  "channels": {
+    "A": {
+      "errors": [],
+      "new": 0,
+      "nominated": 304,
+      "queries": 1
+    },
+    "B1": {
+      "errors": [],
+      "new": 0,
+      "nominated": 166,
+      "queries": 1
+    },
+    "B2": {
+      "errors": [],
+      "new": 0,
+      "nominated": 67,
+      "queries": 1
+    },
+    "C1": {
+      "errors": [],
+      "new": 0,
+      "nominated": 266,
+      "queries": 1
+    },
+    "C2": {
+      "errors": [],
+      "new": 0,
+      "nominated": 124,
+      "queries": 1
+    },
+    "D1": {
+      "errors": [],
+      "new": 0,
+      "nominated": 354,
+      "queries": 2
+    },
+    "D2": {
+      "errors": [],
+      "new": 0,
+      "nominated": 439,
+      "queries": 3
+    },
+    "D3": {
+      "errors": [],
+      "new": 0,
+      "nominated": 156,
+      "queries": 6
+    },
+    "E": {
+      "errors": [],
+      "new": 0,
+      "nominated": 128,
+      "queries": 9
+    },
+    "F": {
+      "errors": [],
+      "new": 0,
+      "nominated": 99,
+      "queries": 2
+    },
+    "G": {
+      "errors": [],
+      "new": 0,
+      "nominated": 256,
+      "queries": 5
+    },
+    "J": {
+      "errors": [],
+      "new": 0,
+      "nominated": 4,
+      "queries": 2
+    }
+  },
+  "code_version": "0.1.0",
+  "config_fingerprint": "sha256:53297aa9292c3bd99f21dc1d8f475567f1d08b224f5217eac6561b9e50cba5c5",
+  "degradations": [],
+  "ended": "2026-12-19T13:26:01Z",
+  "fixtures": {
+    "A": "pass",
+    "B": "known_miss",
+    "B2": "known_miss",
+    "C": "pass",
+    "D": "pass",
+    "E": "pass",
+    "F": "pass",
+    "G": "pass",
+    "H": "pass",
+    "I": "pass",
+    "J": "pass",
+    "neg-calculator": "pass",
+    "neg-comet-url": "pass",
+    "neg-core-only": "pass",
+    "neg-fred-hutch": "pass",
+    "neg-hunt-lab-guide": "pass",
+    "neg-isb": "pass",
+    "neg-nanospray": "pass",
+    "neg-panorama": "pass",
+    "neg-peer-review": "pass",
+    "neg-sawn": "pass"
+  },
+  "funding": {
+    "amount_usd": 46176428050,
+    "fingerprint": "sha256:f67575610a8f98b1571af8697732b73d7f7b656c05a76382bcd014317ade4d69",
+    "grants": 792,
+    "mode": "full",
+    "requests": {
+      "crossref": 9,
+      "nsf": 60,
+      "openalex": 41,
+      "pubmed": 2,
+      "reporter": 59,
+      "usaspending": 26
+    },
+    "version": "2026-09-27.1"
+  },
+  "mode": "live",
+  "note": "unmapped record type 'report'; treated as excluded | unmapped record type 'book'; treated as excluded | unmapped record type 'conference-paper'; treated as excluded | unmapped record type 'other'; treated as excluded | no metadata for pmcid:PMC10187017; skipped this run | no metadata for pmcid:PMC1033741; skipped this run | no metadata for pmcid:PMC1033976; skipped this run | no metadata for pmcid:PMC1044381; skipped this run | no metadata for pmcid:PMC1082671; skipped this run | no metadata for pmcid:PMC1290181; skipped this run | no metadata for pmcid:PMC7123294; skipped this run | no metadata for pmcid:PMC7167816; skipped this run | no metadata for pmid:36993219; skipped this run | no metadata for pmid:37961344; skipped this run | no metadata for pmid:38464296; skipped this run | no metadata for pmid:42951964; skipped this run | unmapped record type 'editorial'; treated as excluded | unmapped record type 'book-review'; treated as excluded | no metadata for doi:10.1101/2020.08.11.247395; skipped this run | no metadata for doi:10.1101/2023.09.21.558736; skipped this run | no metadata for doi:10.1101/2025.07.25.666826; skipped this run | unmapped record type 'conference-abstract'; treated as excluded | no metadata for doi:10.21203/rs.3.rs-9517980/v1; skipped this run | unmapped record type 'software'; treated as excluded",
+  "official_list_recall": {
+    "assessable": 267,
+    "with_evidence": 222
+  },
+  "overrides_fingerprint": "sha256:1192cda53fa572055bb488d04afcd1f5731bc34cc70cf3d3be55b534a15148f6",
+  "rule_version": "2026-09-26.1",
+  "rules": {
+    "R1": {
+      "new": 1,
+      "works": 312
+    },
+    "R2": {
+      "new": 0,
+      "works": 417
+    },
+    "R3": {
+      "new": 0,
+      "works": 193
+    },
+    "R3d": {
+      "new": 0,
+      "works": 2
+    },
+    "R4": {
+      "new": 0,
+      "works": 1
+    },
+    "R5": {
+      "new": 0,
+      "works": 69
+    },
+    "R6": {
+      "new": 0,
+      "works": 143
+    },
+    "R7": {
+      "new": 0,
+      "works": 22
+    }
+  },
+  "rules_fingerprint": "sha256:5113e791113befc50258ddadb5a531c8d9603f9fea7585b7fd4955ef960ffa47",
+  "run_id": "2026-12-19T13-21-live",
+  "schema": 1,
+  "started": "2026-12-19T13:21:42Z",
+  "status": "ok"
+}

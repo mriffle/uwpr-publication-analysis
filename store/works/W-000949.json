@@ -1,0 +1,76 @@
+{
+  "aliases": [],
+  "canonical": "R-000955",
+  "created": "2026-12-19",
+  "discovery": [],
+  "evidence": [
+    {
+      "criterion": 1,
+      "detail": {
+        "first_seen": "2026-12-19",
+        "last_seen": "2026-12-19",
+        "list_key": "list:2026:91f4034e4070",
+        "page": "2026"
+      },
+      "excerpt": null,
+      "first_seen": "2026-12-19",
+      "label": "Listed on UWPR's publications page",
+      "last_seen": "2026-12-19",
+      "record": "R-000955",
+      "rule": "R1",
+      "rule_version": "2026-09-26.1",
+      "section": "official list",
+      "source": {
+        "cache": null,
+        "name": "UWPR website",
+        "retrieved": "2026-12-19",
+        "url": "https://proteomicsresource.washington.edu/publications/"
+      }
+    }
+  ],
+  "id": "W-000949",
+  "records": [
+    {
+      "abstract": null,
+      "authors": [],
+      "fulltext": {
+        "cache": null,
+        "checked": "2026-12-19",
+        "recheck_after": "2027-03-19",
+        "status": "unavailable"
+      },
+      "id": "R-000955",
+      "ids": {
+        "doi": null,
+        "list": "list:2026:91f4034e4070",
+        "openalex": null,
+        "pmcid": null,
+        "pmid": "42951964"
+      },
+      "kind": "article",
+      "oa": {
+        "license": null,
+        "status": "unknown",
+        "url": null
+      },
+      "published": null,
+      "retracted": false,
+      "sources": {
+        "uwpr_site": "2026-12-19"
+      },
+      "title": "T and B cells recognize splicing-derived neutrophil neoantigens in lupus.",
+      "topics": [],
+      "venue": null,
+      "version_link": null,
+      "year": 2026
+    }
+  ],
+  "rule_version": "2026-09-26.1",
+  "schema": 1,
+  "status": {
+    "basis": "rules",
+    "included": true,
+    "since": "2026-12-19"
+  },
+  "updated": "2026-12-19"
+}

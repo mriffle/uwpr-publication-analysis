@@ -6,7 +6,7 @@
     {
       "channel": "A",
       "first_seen": "2026-09-20",
-      "last_seen": "2026-11-21",
+      "last_seen": "2026-12-19",
       "record": "R-000143"
     },
     {
@@ -18,13 +18,13 @@
     {
       "channel": "C1",
       "first_seen": "2026-09-20",
-      "last_seen": "2026-11-15",
+      "last_seen": "2026-12-19",
       "record": "R-000143"
     },
     {
       "channel": "D1",
       "first_seen": "2026-09-20",
-      "last_seen": "2026-11-15",
+      "last_seen": "2026-12-19",
       "record": "R-000143"
     }
   ],
@@ -33,14 +33,14 @@
       "criterion": 1,
       "detail": {
         "first_seen": "2026-09-20",
-        "last_seen": "2026-11-21",
+        "last_seen": "2026-12-19",
         "list_key": "list:older:e27f4673cca1",
         "page": "older"
       },
       "excerpt": null,
       "first_seen": "2026-09-20",
       "label": "Listed on UWPR's publications page",
-      "last_seen": "2026-11-21",
+      "last_seen": "2026-12-19",
       "record": "R-000143",
       "rule": "R1",
       "rule_version": "2026-09-26.1",
@@ -48,7 +48,7 @@
       "source": {
         "cache": null,
         "name": "UWPR website",
-        "retrieved": "2026-11-21",
+        "retrieved": "2026-12-19",
         "url": "https://proteomicsresource.washington.edu/publications/older/"
       }
     },
@@ -272,10 +272,10 @@
               "ror": "00cvxb145"
             },
             {
-              "country": "IN",
-              "name": "SRM University",
+              "country": null,
+              "name": null,
               "raw": "Department of Genetic Engineering, SRM University, Kattankulathur 603203, India",
-              "ror": "037skf023"
+              "ror": null
             },
             {
               "country": "US",
@@ -522,7 +522,7 @@
             }
           ],
           "corresponding": false,
-          "name": "C. Anthony Blau",
+          "name": "Carl Anthony Blau",
           "openalex": "A5044817889",
           "orcid": "0000-0001-8667-6068",
           "staff": null
@@ -688,7 +688,7 @@
       "published": "2015-11-16",
       "retracted": false,
       "sources": {
-        "openalex": "2026-11-21"
+        "openalex": "2026-12-19"
       },
       "title": "The metabolome regulates the epigenetic landscape during naive-to-primed human embryonic stem cell transition",
       "topics": [
@@ -730,5 +730,5 @@
     "included": true,
     "since": "2026-09-20"
   },
-  "updated": "2026-12-07"
+  "updated": "2026-12-19"
 }

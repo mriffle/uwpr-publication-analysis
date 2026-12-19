@@ -50,7 +50,6 @@
 {"code": "MOORE", "country": "US", "group": "us_nonfederal", "name": "Gordon and Betty Moore Foundation", "origin": "config", "parent": null, "schema": 1, "short_name": null}
 {"code": "MOST", "country": "CN", "group": "non_us", "name": "Ministry of Science and Technology of the People's Republic of China", "origin": "config", "parent": null, "schema": 1, "short_name": "MOST"}
 {"code": "MRC", "country": "GB", "group": "non_us", "name": "Medical Research Council", "origin": "config", "parent": "UKRI", "schema": 1, "short_name": "MRC"}
-{"code": "MSIT", "country": "KR", "group": "non_us", "name": "Ministry of Science and ICT", "origin": "config", "parent": null, "schema": 1, "short_name": "MSIT"}
 {"code": "MWK", "country": "DE", "group": "non_us", "name": "Ministerium für Wissenschaft, Forschung und Kunst Baden-Württemberg", "origin": "config", "parent": null, "schema": 1, "short_name": "MWK"}
 {"code": "NASA", "country": "US", "group": "us_federal", "name": "National Aeronautics and Space Administration", "origin": "config", "parent": null, "schema": 1, "short_name": "NASA"}
 {"code": "NCATS", "country": "US", "group": "us_federal", "name": "National Center for Advancing Translational Sciences", "origin": "reporter", "parent": "NIH", "schema": 1, "short_name": "NCATS"}

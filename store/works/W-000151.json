@@ -6,7 +6,7 @@
     {
       "channel": "A",
       "first_seen": "2026-09-20",
-      "last_seen": "2026-11-21",
+      "last_seen": "2026-12-19",
       "record": "R-000151"
     },
     {
@@ -18,37 +18,37 @@
     {
       "channel": "C1",
       "first_seen": "2026-09-20",
-      "last_seen": "2026-11-15",
+      "last_seen": "2026-12-19",
       "record": "R-000151"
     },
     {
       "channel": "C2",
       "first_seen": "2026-09-20",
-      "last_seen": "2026-11-21",
+      "last_seen": "2026-12-19",
       "record": "R-000151"
     },
     {
       "channel": "D1",
       "first_seen": "2026-09-20",
-      "last_seen": "2026-11-15",
+      "last_seen": "2026-12-19",
       "record": "R-000151"
     },
     {
       "channel": "D2",
       "first_seen": "2026-09-20",
-      "last_seen": "2026-11-21",
+      "last_seen": "2026-12-19",
       "record": "R-000151"
     },
     {
       "channel": "F",
       "first_seen": "2026-09-20",
-      "last_seen": "2026-11-21",
+      "last_seen": "2026-12-19",
       "record": "R-000151"
     },
     {
       "channel": "G",
       "first_seen": "2026-09-20",
-      "last_seen": "2026-11-21",
+      "last_seen": "2026-12-19",
       "record": "R-000151"
     }
   ],
@@ -57,14 +57,14 @@
       "criterion": 1,
       "detail": {
         "first_seen": "2026-09-20",
-        "last_seen": "2026-11-21",
+        "last_seen": "2026-12-19",
         "list_key": "list:older:f7b7dcaf772f",
         "page": "older"
       },
       "excerpt": null,
       "first_seen": "2026-09-20",
       "label": "Listed on UWPR's publications page",
-      "last_seen": "2026-11-21",
+      "last_seen": "2026-12-19",
       "record": "R-000151",
       "rule": "R1",
       "rule_version": "2026-09-26.1",
@@ -72,7 +72,7 @@
       "source": {
         "cache": null,
         "name": "UWPR website",
-        "retrieved": "2026-11-21",
+        "retrieved": "2026-12-19",
         "url": "https://proteomicsresource.washington.edu/publications/older/"
       }
     },
@@ -102,7 +102,7 @@
       "excerpt": "2 University of Washington Proteomics Resource, Seattle, WA 98109, USA",
       "first_seen": "2026-09-20",
       "label": "An author's affiliation is the UW Proteomics Resource",
-      "last_seen": "2026-11-21",
+      "last_seen": "2026-12-19",
       "record": "R-000151",
       "rule": "R5",
       "rule_version": "2026-09-26.1",
@@ -110,7 +110,7 @@
       "source": {
         "cache": null,
         "name": "OpenAlex",
-        "retrieved": "2026-11-21",
+        "retrieved": "2026-12-19",
         "url": "https://api.openalex.org/works/W2342572055"
       }
     },
@@ -118,12 +118,12 @@
       "criterion": 2,
       "detail": {
         "phrase": "UWPR95794",
-        "query_date": "2026-11-21"
+        "query_date": "2026-12-19"
       },
       "excerpt": null,
       "first_seen": "2026-09-20",
       "label": "Phrase found in OpenAlex's full-text index of the paper",
-      "last_seen": "2026-11-21",
+      "last_seen": "2026-12-19",
       "record": "R-000151",
       "rule": "R6",
       "rule_version": "2026-09-26.1",
@@ -131,7 +131,7 @@
       "source": {
         "cache": null,
         "name": "OpenAlex",
-        "retrieved": "2026-11-21",
+        "retrieved": "2026-12-19",
         "url": "https://api.openalex.org/works?filter=fulltext.search:UWPR95794,doi:10.1093%2Fbioinformatics%2Fbtw232"
       }
     },
@@ -139,12 +139,12 @@
       "criterion": 4,
       "detail": {
         "phrase": "Washington Proteomics Resource",
-        "query_date": "2026-11-15"
+        "query_date": "2026-12-19"
       },
       "excerpt": null,
       "first_seen": "2026-11-15",
       "label": "Phrase found in OpenAlex's full-text index of the paper",
-      "last_seen": "2026-11-15",
+      "last_seen": "2026-12-19",
       "record": "R-000151",
       "rule": "R6",
       "rule_version": "2026-09-26.1",
@@ -152,7 +152,7 @@
       "source": {
         "cache": null,
         "name": "OpenAlex",
-        "retrieved": "2026-11-15",
+        "retrieved": "2026-12-19",
         "url": "https://api.openalex.org/works?filter=fulltext.search:%22Washington%20Proteomics%20Resource%22,doi:10.1093%2Fbioinformatics%2Fbtw232"
       }
     },
@@ -160,12 +160,12 @@
       "criterion": 4,
       "detail": {
         "phrase": "Washington's Proteomics Resource",
-        "query_date": "2026-11-21"
+        "query_date": "2026-12-19"
       },
       "excerpt": null,
       "first_seen": "2026-09-20",
       "label": "Phrase found in OpenAlex's full-text index of the paper",
-      "last_seen": "2026-11-21",
+      "last_seen": "2026-12-19",
       "record": "R-000151",
       "rule": "R6",
       "rule_version": "2026-09-26.1",
@@ -173,7 +173,7 @@
       "source": {
         "cache": null,
         "name": "OpenAlex",
-        "retrieved": "2026-11-21",
+        "retrieved": "2026-12-19",
         "url": "https://api.openalex.org/works?filter=fulltext.search:%22Washington%27s%20Proteomics%20Resource%22,doi:10.1093%2Fbioinformatics%2Fbtw232"
       }
     }
@@ -311,7 +311,7 @@
       "published": "2016-04-29",
       "retracted": false,
       "sources": {
-        "openalex": "2026-11-21"
+        "openalex": "2026-12-19"
       },
       "title": "XLinkDB 2.0: integrated, large-scale structural analysis of protein crosslinking data",
       "topics": [
@@ -353,5 +353,5 @@
     "included": true,
     "since": "2026-09-20"
   },
-  "updated": "2026-12-07"
+  "updated": "2026-12-19"
 }

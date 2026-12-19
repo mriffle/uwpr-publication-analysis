@@ -6,43 +6,43 @@
     {
       "channel": "B1",
       "first_seen": "2026-11-15",
-      "last_seen": "2026-11-15",
+      "last_seen": "2026-12-19",
       "record": "R-000912"
     },
     {
       "channel": "B2",
       "first_seen": "2026-11-15",
-      "last_seen": "2026-11-15",
+      "last_seen": "2026-12-19",
       "record": "R-000912"
     },
     {
       "channel": "C1",
       "first_seen": "2026-11-15",
-      "last_seen": "2026-11-15",
+      "last_seen": "2026-12-19",
       "record": "R-000912"
     },
     {
       "channel": "C2",
       "first_seen": "2026-11-15",
-      "last_seen": "2026-11-15",
+      "last_seen": "2026-12-19",
       "record": "R-000912"
     },
     {
       "channel": "D1",
       "first_seen": "2026-11-15",
-      "last_seen": "2026-11-15",
+      "last_seen": "2026-12-19",
       "record": "R-000912"
     },
     {
       "channel": "D2",
       "first_seen": "2026-11-15",
-      "last_seen": "2026-11-15",
+      "last_seen": "2026-12-19",
       "record": "R-000912"
     },
     {
       "channel": "G",
       "first_seen": "2026-11-15",
-      "last_seen": "2026-11-15",
+      "last_seen": "2026-12-19",
       "record": "R-000912"
     }
   ],
@@ -55,7 +55,7 @@
       "excerpt": "UWPR95794",
       "first_seen": "2026-11-15",
       "label": "UWPR award code (UWPR95794) in the publication's funding metadata",
-      "last_seen": "2026-11-15",
+      "last_seen": "2026-12-19",
       "record": "R-000912",
       "rule": "R2",
       "rule_version": "2026-09-26.1",
@@ -63,7 +63,7 @@
       "source": {
         "cache": null,
         "name": "OpenAlex",
-        "retrieved": "2026-11-15",
+        "retrieved": "2026-12-19",
         "url": "https://api.openalex.org/works/W7225065916"
       }
     },
@@ -75,7 +75,7 @@
       "excerpt": "UWPR95794",
       "first_seen": "2026-11-15",
       "label": "UWPR award code (UWPR95794) in the publication's funding metadata",
-      "last_seen": "2026-11-15",
+      "last_seen": "2026-12-19",
       "record": "R-000912",
       "rule": "R2",
       "rule_version": "2026-09-26.1",
@@ -83,7 +83,7 @@
       "source": {
         "cache": null,
         "name": "Crossref",
-        "retrieved": "2026-11-15",
+        "retrieved": "2026-12-19",
         "url": "https://api.crossref.org/works/10.64898/2026.10.28.762630"
       }
     },
@@ -91,12 +91,12 @@
       "criterion": 2,
       "detail": {
         "phrase": "UWPR95794",
-        "query_date": "2026-11-15"
+        "query_date": "2026-12-19"
       },
       "excerpt": null,
       "first_seen": "2026-11-15",
       "label": "Phrase found in OpenAlex's full-text index of the paper",
-      "last_seen": "2026-11-15",
+      "last_seen": "2026-12-19",
       "record": "R-000912",
       "rule": "R6",
       "rule_version": "2026-09-26.1",
@@ -104,7 +104,7 @@
       "source": {
         "cache": null,
         "name": "OpenAlex",
-        "retrieved": "2026-11-15",
+        "retrieved": "2026-12-19",
         "url": "https://api.openalex.org/works?filter=fulltext.search:UWPR95794,doi:10.64898%2F2026.10.28.762630"
       }
     },
@@ -112,12 +112,12 @@
       "criterion": 4,
       "detail": {
         "phrase": "Washington Proteomics Resource",
-        "query_date": "2026-11-15"
+        "query_date": "2026-12-19"
       },
       "excerpt": null,
       "first_seen": "2026-11-15",
       "label": "Phrase found in OpenAlex's full-text index of the paper",
-      "last_seen": "2026-11-15",
+      "last_seen": "2026-12-19",
       "record": "R-000912",
       "rule": "R6",
       "rule_version": "2026-09-26.1",
@@ -125,7 +125,7 @@
       "source": {
         "cache": null,
         "name": "OpenAlex",
-        "retrieved": "2026-11-15",
+        "retrieved": "2026-12-19",
         "url": "https://api.openalex.org/works?filter=fulltext.search:%22Washington%20Proteomics%20Resource%22,doi:10.64898%2F2026.10.28.762630"
       }
     },
@@ -133,12 +133,12 @@
       "criterion": 4,
       "detail": {
         "phrase": "Washington's Proteomics Resource",
-        "query_date": "2026-11-15"
+        "query_date": "2026-12-19"
       },
       "excerpt": null,
       "first_seen": "2026-11-15",
       "label": "Phrase found in OpenAlex's full-text index of the paper",
-      "last_seen": "2026-11-15",
+      "last_seen": "2026-12-19",
       "record": "R-000912",
       "rule": "R6",
       "rule_version": "2026-09-26.1",
@@ -146,7 +146,7 @@
       "source": {
         "cache": null,
         "name": "OpenAlex",
-        "retrieved": "2026-11-15",
+        "retrieved": "2026-12-19",
         "url": "https://api.openalex.org/works?filter=fulltext.search:%22Washington%27s%20Proteomics%20Resource%22,doi:10.64898%2F2026.10.28.762630"
       }
     }
@@ -224,7 +224,7 @@
       "published": "2026-11-01",
       "retracted": false,
       "sources": {
-        "openalex": "2026-11-15"
+        "openalex": "2026-12-19"
       },
       "title": "The Findings Workflow: An agentic, collaborative, provenance-tracked framework for scientific data analysis with Claude Code",
       "topics": [
@@ -266,5 +266,5 @@
     "included": true,
     "since": "2026-11-15"
   },
-  "updated": "2026-12-12"
+  "updated": "2026-12-19"
 }
