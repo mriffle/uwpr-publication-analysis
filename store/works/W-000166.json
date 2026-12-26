@@ -184,8 +184,8 @@
           ],
           "corresponding": false,
           "name": "Ning Song",
-          "openalex": "A5100758367",
-          "orcid": "0009-0000-9010-9269",
+          "openalex": "A5100758362",
+          "orcid": "0000-0002-4399-2236",
           "staff": null
         },
         {
@@ -361,5 +361,5 @@
     "included": true,
     "since": "2026-09-20"
   },
-  "updated": "2026-12-19"
+  "updated": "2026-12-26"
 }

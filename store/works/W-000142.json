@@ -344,9 +344,9 @@
             }
           ],
           "corresponding": false,
-          "name": "Werner A. Kaminsky",
-          "openalex": "A5003368942",
-          "orcid": "0000-0002-9100-4909",
+          "name": "Werner Kaminsky",
+          "openalex": null,
+          "orcid": null,
           "staff": null
         },
         {
@@ -459,5 +459,5 @@
     "included": true,
     "since": "2026-09-20"
   },
-  "updated": "2026-12-19"
+  "updated": "2026-12-26"
 }

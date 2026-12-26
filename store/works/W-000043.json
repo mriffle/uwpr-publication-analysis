@@ -216,7 +216,7 @@
         "status": "hybrid",
         "url": "https://doi.org/10.1002/pmic.200900216"
       },
-      "published": "2009-10-01",
+      "published": "2009-10-12",
       "retracted": false,
       "sources": {
         "openalex": "2026-12-19"
@@ -261,5 +261,5 @@
     "included": true,
     "since": "2026-09-20"
   },
-  "updated": "2026-12-19"
+  "updated": "2026-12-26"
 }

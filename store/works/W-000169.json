@@ -213,7 +213,7 @@
           "corresponding": false,
           "name": "Robert J. Schuster",
           "openalex": "A5113803132",
-          "orcid": null,
+          "orcid": "0000-0002-3656-1112",
           "staff": null
         },
         {
@@ -345,7 +345,7 @@
           "corresponding": true,
           "name": "Jing Zhang",
           "openalex": null,
-          "orcid": "0000-0002-3656-1112",
+          "orcid": null,
           "staff": null
         }
       ],
@@ -399,7 +399,7 @@
       ],
       "venue": {
         "issn_l": "1862-8346",
-        "name": "PROTEOMICS - CLINICAL APPLICATIONS",
+        "name": "PROTEOMICS - Clinical Applications",
         "publisher": "Wiley"
       },
       "version_link": null,
@@ -413,5 +413,5 @@
     "included": true,
     "since": "2026-09-20"
   },
-  "updated": "2026-12-19"
+  "updated": "2026-12-26"
 }

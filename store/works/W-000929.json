@@ -381,7 +381,7 @@
             }
           ],
           "corresponding": false,
-          "name": "Lukas F. Milles",
+          "name": "Lukas Frederik Milles",
           "openalex": "A5041360677",
           "orcid": "0000-0001-8417-3205",
           "staff": null
@@ -763,5 +763,5 @@
     "included": true,
     "since": "2026-12-07"
   },
-  "updated": "2026-12-12"
+  "updated": "2026-12-26"
 }

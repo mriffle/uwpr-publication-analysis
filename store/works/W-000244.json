@@ -354,7 +354,7 @@
             }
           ],
           "corresponding": false,
-          "name": "Longping V. Tse",
+          "name": "Longping Victor Tse",
           "openalex": "A5012365482",
           "orcid": "0000-0001-7582-8396",
           "staff": null
@@ -822,7 +822,7 @@
             }
           ],
           "corresponding": false,
-          "name": "Sarah R. Leist",
+          "name": "Sarah Rebecca Leist",
           "openalex": "A5052239466",
           "orcid": "0000-0002-4989-5381",
           "staff": null
@@ -2113,5 +2113,5 @@
     "included": true,
     "since": "2026-09-20"
   },
-  "updated": "2026-12-19"
+  "updated": "2026-12-26"
 }

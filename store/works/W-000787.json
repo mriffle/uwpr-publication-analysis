@@ -245,6 +245,38 @@
           "openalex": "A5060458036",
           "orcid": null,
           "staff": null
+        },
+        {
+          "affiliations": [],
+          "corresponding": false,
+          "name": "Ioannis A Pikalov",
+          "openalex": "A5169663649",
+          "orcid": null,
+          "staff": null
+        },
+        {
+          "affiliations": [],
+          "corresponding": false,
+          "name": "Patrick T. Williams",
+          "openalex": "A5103450450",
+          "orcid": null,
+          "staff": null
+        },
+        {
+          "affiliations": [],
+          "corresponding": false,
+          "name": "William A. English",
+          "openalex": "A5026604216",
+          "orcid": null,
+          "staff": null
+        },
+        {
+          "affiliations": [],
+          "corresponding": false,
+          "name": "Corey J. Hilmas",
+          "openalex": "A5077968756",
+          "orcid": null,
+          "staff": null
         }
       ],
       "fulltext": {
@@ -311,5 +343,5 @@
     "included": true,
     "since": "2026-09-20"
   },
-  "updated": "2026-12-19"
+  "updated": "2026-12-26"
 }

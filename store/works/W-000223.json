@@ -282,7 +282,7 @@
             }
           ],
           "corresponding": false,
-          "name": "Jennifer Hyde",
+          "name": "Jennifer L. Hyde",
           "openalex": "A5015967724",
           "orcid": "0000-0001-8062-1672",
           "staff": null
@@ -421,5 +421,5 @@
     "included": true,
     "since": "2026-09-20"
   },
-  "updated": "2026-12-19"
+  "updated": "2026-12-26"
 }

@@ -285,7 +285,7 @@
         "status": "green",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2809935/"
       },
-      "published": "2009-11-01",
+      "published": "2009-11-09",
       "retracted": false,
       "sources": {
         "openalex": "2026-12-19"
@@ -316,7 +316,7 @@
       ],
       "venue": {
         "issn_l": "1862-8346",
-        "name": "PROTEOMICS - CLINICAL APPLICATIONS",
+        "name": "PROTEOMICS - Clinical Applications",
         "publisher": "Wiley"
       },
       "version_link": null,
@@ -330,5 +330,5 @@
     "included": true,
     "since": "2026-09-20"
   },
-  "updated": "2026-12-19"
+  "updated": "2026-12-26"
 }

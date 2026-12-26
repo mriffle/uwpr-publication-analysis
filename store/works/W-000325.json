@@ -290,9 +290,9 @@
             }
           ],
           "corresponding": false,
-          "name": "Chris E. Williams",
-          "openalex": "A5100846588",
-          "orcid": "0000-0001-5387-2863",
+          "name": "Carys Williams",
+          "openalex": "A5136062036",
+          "orcid": null,
           "staff": null
         },
         {
@@ -807,5 +807,5 @@
     "included": true,
     "since": "2026-09-20"
   },
-  "updated": "2026-12-19"
+  "updated": "2026-12-26"
 }

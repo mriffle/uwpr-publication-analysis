@@ -296,7 +296,7 @@
             }
           ],
           "corresponding": false,
-          "name": "Frank DiMaio",
+          "name": "Frank P. DiMaio",
           "openalex": "A5105925656",
           "orcid": "0000-0002-7524-8938",
           "staff": null
@@ -423,5 +423,5 @@
     "included": true,
     "since": "2026-09-20"
   },
-  "updated": "2026-12-19"
+  "updated": "2026-12-26"
 }

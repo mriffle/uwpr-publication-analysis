@@ -736,6 +736,7 @@
     "doi:10.21873/invivo.13120": "W-000741",
     "doi:10.2337/dc18-0699": "W-000195",
     "doi:10.2337/dc19-0772": "W-000220",
+    "doi:10.25345/c52b8vs9m": "W-000950",
     "doi:10.25923/mhk1-dt32": "W-000904",
     "doi:10.26434/chemrxiv-2022-3c75n": "W-000280",
     "doi:10.26434/chemrxiv-2024-33v24": "W-000298",
@@ -1849,6 +1850,7 @@
     "openalex:W7244477935": "W-000945",
     "openalex:W7250512550": "W-000939",
     "openalex:W7252533420": "W-000947",
+    "openalex:W7254150499": "W-000950",
     "openalex:W768464191": "W-000134",
     "openalex:W784462454": "W-000378",
     "openalex:W818589921": "W-000033",
@@ -3295,7 +3297,7 @@
     "work:W-000932": "W-000613",
     "work:W-000936": "W-000787"
   },
-  "generated_at": "2026-12-19T13:21:42Z",
+  "generated_at": "2026-12-26T14:17:05Z",
   "not_included": [
     {
       "id": "W-000001",
@@ -12310,6 +12312,25 @@
       "signal_labels": [],
       "signals": [],
       "title": "Polygenic Risk Scores for Pancreatic Cancer Risk Prediction and Early Detection: A Systematic Evidence Review of Clinical Utility",
+      "year": 2026
+    },
+    {
+      "id": "W-000950",
+      "ids": {
+        "doi": "10.25345/c52b8vs9m",
+        "openalex": "W7254150499",
+        "pmcid": null,
+        "pmid": null
+      },
+      "reason": "excluded_record_type",
+      "reason_label": "Not a publication type this project counts",
+      "signal_labels": [
+        "A UWPR staff member is a co-author, which on its own is not evidence"
+      ],
+      "signals": [
+        "staff_coauthor:hoopmann"
+      ],
+      "title": "MassIVE MSV000104555 - Magnum: Open Modification Search Guided by Precursor Isotope Signatures for Discovery of Drug-Protein Adducts",
       "year": 2026
     }
   ],

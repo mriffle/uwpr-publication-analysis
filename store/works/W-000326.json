@@ -318,7 +318,7 @@
             }
           ],
           "corresponding": false,
-          "name": "Jeremy Carver",
+          "name": "Jeremy J Carver",
           "openalex": "A5019398641",
           "orcid": "0000-0003-0384-8130",
           "staff": null
@@ -637,5 +637,5 @@
     "included": true,
     "since": "2026-09-20"
   },
-  "updated": "2026-12-19"
+  "updated": "2026-12-26"
 }
