@@ -154,7 +154,7 @@
             {
               "country": "US",
               "name": "University of Washington",
-              "raw": "† Department of Medicine and ⊥ Department of Medicinal Chemistry, University of Washington, Seattle, Washington 98195, United States",
+              "raw": "Department of Medicine and ⊥ Department of Medicinal Chemistry, University of Washington, Seattle, Washington 98195, United States",
               "ror": "00cvxb145"
             },
             {
@@ -205,7 +205,7 @@
             {
               "country": "US",
               "name": "University of Washington",
-              "raw": "† Department of Medicine and ⊥ Department of Medicinal Chemistry, University of Washington, Seattle, Washington 98195, United States",
+              "raw": "Department of Medicine and ⊥ Department of Medicinal Chemistry, University of Washington, Seattle, Washington 98195, United States",
               "ror": "00cvxb145"
             },
             {
@@ -255,32 +255,8 @@
           "affiliations": [
             {
               "country": "US",
-              "name": "Canary Foundation",
-              "raw": "Canary Foundation, Palo Alto, California 94304, United States",
-              "ror": "04zqh4p27"
-            },
-            {
-              "country": null,
-              "name": null,
-              "raw": "Cell Signaling Technology, Inc., Danvers, Massachusetts 01915, United States",
-              "ror": null
-            },
-            {
-              "country": "US",
-              "name": "University of Pittsburgh",
-              "raw": "Department of Medicine, University of Pittsburgh, Pittsburgh, Pennsylvania 15260, United States",
-              "ror": "01an3r305"
-            },
-            {
-              "country": null,
-              "name": null,
-              "raw": "Fred Hutchinson Cancer Research Center, Seattle, Washington 98109, United States",
-              "ror": null
-            },
-            {
-              "country": "US",
               "name": "University of Washington",
-              "raw": "† Department of Medicine and ⊥ Department of Medicinal Chemistry, University of Washington, Seattle, Washington 98195, United States",
+              "raw": "Department of Medicine and ⊥ Department of Medicinal Chemistry, University of Washington, Seattle, Washington 98195, United States",
               "ror": "00cvxb145"
             },
             {
@@ -316,7 +292,7 @@
             {
               "country": "US",
               "name": "University of Washington",
-              "raw": "† Department of Medicine and ⊥ Department of Medicinal Chemistry, University of Washington, Seattle, Washington 98195, United States",
+              "raw": "Department of Medicine and ⊥ Department of Medicinal Chemistry, University of Washington, Seattle, Washington 98195, United States",
               "ror": "00cvxb145"
             },
             {
@@ -397,5 +373,5 @@
     "included": true,
     "since": "2026-09-20"
   },
-  "updated": "2026-12-19"
+  "updated": "2026-12-31"
 }

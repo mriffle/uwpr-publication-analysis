@@ -133,13 +133,7 @@
             {
               "country": "US",
               "name": "University of Washington",
-              "raw": "From the Departments of Pathology (W.S.D., J.T., C.L.W., E.W.R.) and Medicine (T.V.), Division of Metabolism, Endocrinology, and Nutrition, University of Washington School of Medicine, Seattle, WA",
-              "ror": "00cvxb145"
-            },
-            {
-              "country": "US",
-              "name": "University of Washington",
-              "raw": "Will S. Driscoll From the Departments of Pathology (W.S.D., J.T., C.L.W., E.W.R.) and Medicine (T.V.), Division of Metabolism, Endocrinology, and Nutrition, University of Washington School of Medicine, Seattle, WA",
+              "raw": "Departments of Pathology, Division of Metabolism, Endocrinology, and Nutrition, University of Washington School of Medicine, Seattle, WA",
               "ror": "00cvxb145"
             }
           ],
@@ -154,13 +148,7 @@
             {
               "country": "US",
               "name": "University of Washington",
-              "raw": "From the Departments of Pathology (W.S.D., J.T., C.L.W., E.W.R.) and Medicine (T.V.), Division of Metabolism, Endocrinology, and Nutrition, University of Washington School of Medicine, Seattle, WA",
-              "ror": "00cvxb145"
-            },
-            {
-              "country": "US",
-              "name": "University of Washington",
-              "raw": "Tomas Vaisar From the Departments of Pathology (W.S.D., J.T., C.L.W., E.W.R.) and Medicine (T.V.), Division of Metabolism, Endocrinology, and Nutrition, University of Washington School of Medicine, Seattle, WA",
+              "raw": "Medicine, Division of Metabolism, Endocrinology, and Nutrition, University of Washington School of Medicine, Seattle, WA",
               "ror": "00cvxb145"
             }
           ],
@@ -175,13 +163,7 @@
             {
               "country": "US",
               "name": "University of Washington",
-              "raw": "From the Departments of Pathology (W.S.D., J.T., C.L.W., E.W.R.) and Medicine (T.V.), Division of Metabolism, Endocrinology, and Nutrition, University of Washington School of Medicine, Seattle, WA",
-              "ror": "00cvxb145"
-            },
-            {
-              "country": "US",
-              "name": "University of Washington",
-              "raw": "Jingjing Tang From the Departments of Pathology (W.S.D., J.T., C.L.W., E.W.R.) and Medicine (T.V.), Division of Metabolism, Endocrinology, and Nutrition, University of Washington School of Medicine, Seattle, WA",
+              "raw": "Departments of Pathology, Division of Metabolism, Endocrinology, and Nutrition, University of Washington School of Medicine, Seattle, WA",
               "ror": "00cvxb145"
             }
           ],
@@ -196,13 +178,7 @@
             {
               "country": "US",
               "name": "University of Washington",
-              "raw": "From the Departments of Pathology (W.S.D., J.T., C.L.W., E.W.R.) and Medicine (T.V.), Division of Metabolism, Endocrinology, and Nutrition, University of Washington School of Medicine, Seattle, WA",
-              "ror": "00cvxb145"
-            },
-            {
-              "country": "US",
-              "name": "University of Washington",
-              "raw": "Carole L. Wilson From the Departments of Pathology (W.S.D., J.T., C.L.W., E.W.R.) and Medicine (T.V.), Division of Metabolism, Endocrinology, and Nutrition, University of Washington School of Medicine, Seattle, WA",
+              "raw": "Departments of Pathology, Division of Metabolism, Endocrinology, and Nutrition, University of Washington School of Medicine, Seattle, WA",
               "ror": "00cvxb145"
             }
           ],
@@ -217,13 +193,7 @@
             {
               "country": "US",
               "name": "University of Washington",
-              "raw": "From the Departments of Pathology (W.S.D., J.T., C.L.W., E.W.R.) and Medicine (T.V.), Division of Metabolism, Endocrinology, and Nutrition, University of Washington School of Medicine, Seattle, WA",
-              "ror": "00cvxb145"
-            },
-            {
-              "country": "US",
-              "name": "University of Washington",
-              "raw": "Elaine W. Raines From the Departments of Pathology (W.S.D., J.T., C.L.W., E.W.R.) and Medicine (T.V.), Division of Metabolism, Endocrinology, and Nutrition, University of Washington School of Medicine, Seattle, WA",
+              "raw": "Departments of Pathology, Division of Metabolism, Endocrinology, and Nutrition, University of Washington School of Medicine, Seattle, WA",
               "ror": "00cvxb145"
             }
           ],
@@ -298,5 +268,5 @@
     "included": true,
     "since": "2026-09-20"
   },
-  "updated": "2026-12-19"
+  "updated": "2026-12-31"
 }

@@ -527,21 +527,9 @@
             },
             {
               "country": "US",
-              "name": "National Heart, Lung, and Blood Institute",
-              "raw": "Laboratory of Computational Biology, National Heart, Lung, and Blood Institute (M.P.,",
-              "ror": "012pb6c26"
-            },
-            {
-              "country": "US",
               "name": "University of Pittsburgh",
               "raw": "University of Pittsburgh, PA (T.C.). Depart-ment of Pathology and Laboratory Medicine, University of Cincinnati College of Medicine, OH (W.S.D.)",
               "ror": "01an3r305"
-            },
-            {
-              "country": "US",
-              "name": "Vanderbilt University Medical Center",
-              "raw": "Vanderbilt University Medical Center, Nashville, TN",
-              "ror": "05dq2gs74"
             }
           ],
           "corresponding": true,
@@ -1014,5 +1002,5 @@
     "included": true,
     "since": "2026-09-20"
   },
-  "updated": "2026-12-19"
+  "updated": "2026-12-31"
 }

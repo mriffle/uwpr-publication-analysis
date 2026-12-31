@@ -117,7 +117,7 @@
             {
               "country": "US",
               "name": "University of Washington",
-              "raw": "University of Washington, Department of Genome Sciences, Seattle, Washington 98195, and University of Washington, Proteomics Resource, Seattle, Washington 98195",
+              "raw": "University of Washington, Department of Genome Sciences, Seattle, WA, 98195 USA",
               "ror": "00cvxb145"
             }
           ],
@@ -132,7 +132,7 @@
             {
               "country": "US",
               "name": "University of Washington",
-              "raw": "University of Washington, Department of Genome Sciences, Seattle, Washington 98195, and University of Washington, Proteomics Resource, Seattle, Washington 98195",
+              "raw": "University of Washington, Department of Genome Sciences, Seattle, WA, 98195 USA",
               "ror": "00cvxb145"
             }
           ],
@@ -147,7 +147,13 @@
             {
               "country": "US",
               "name": "University of Washington",
-              "raw": "University of Washington, Department of Genome Sciences, Seattle, Washington 98195, and University of Washington, Proteomics Resource, Seattle, Washington 98195",
+              "raw": "University of Washington, Department of Genome Sciences, Seattle, WA, 98195 USA",
+              "ror": "00cvxb145"
+            },
+            {
+              "country": "US",
+              "name": "University of Washington",
+              "raw": "University of Washington, Proteomics Resource, Seattle, WA, 98195 USA",
               "ror": "00cvxb145"
             }
           ],
@@ -162,7 +168,13 @@
             {
               "country": "US",
               "name": "University of Washington",
-              "raw": "University of Washington, Department of Genome Sciences, Seattle, Washington 98195, and University of Washington, Proteomics Resource, Seattle, Washington 98195",
+              "raw": "University of Washington, Department of Genome Sciences, Seattle, WA, 98195 USA",
+              "ror": "00cvxb145"
+            },
+            {
+              "country": "US",
+              "name": "University of Washington",
+              "raw": "University of Washington, Proteomics Resource, Seattle, WA, 98195 USA",
               "ror": "00cvxb145"
             }
           ],
@@ -237,5 +249,5 @@
     "included": true,
     "since": "2026-09-20"
   },
-  "updated": "2026-12-19"
+  "updated": "2026-12-31"
 }

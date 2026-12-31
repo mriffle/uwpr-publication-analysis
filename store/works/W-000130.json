@@ -43,10 +43,10 @@
         {
           "affiliations": [
             {
-              "country": "US",
-              "name": "University of Washington",
-              "raw": "Diabetes and Obesity Center of Excellence and ‡Kidney Research\rInstitute, Department\rof Medicine, University of Washington, 850 Republican Street, Seattle, Washington 98195, United States",
-              "ror": "00cvxb145"
+              "country": null,
+              "name": null,
+              "raw": "Diabetes and Obesity Center of Excellence, University of Washington, 850 Republican Street, Seattle, Washington 98195, United States",
+              "ror": null
             }
           ],
           "corresponding": true,
@@ -60,7 +60,7 @@
             {
               "country": "US",
               "name": "University of Washington",
-              "raw": "Diabetes and Obesity Center of Excellence and ‡Kidney Research\rInstitute, Department\rof Medicine, University of Washington, 850 Republican Street, Seattle, Washington 98195, United States",
+              "raw": "Kidney Research Institute, Department of Medicine, University of Washington, 850 Republican Street, Seattle, Washington 98195, United States",
               "ror": "00cvxb145"
             }
           ],
@@ -73,10 +73,10 @@
         {
           "affiliations": [
             {
-              "country": "US",
-              "name": "University of Washington",
-              "raw": "Diabetes and Obesity Center of Excellence and ‡Kidney Research\rInstitute, Department\rof Medicine, University of Washington, 850 Republican Street, Seattle, Washington 98195, United States",
-              "ror": "00cvxb145"
+              "country": null,
+              "name": null,
+              "raw": "Diabetes and Obesity Center of Excellence, University of Washington, 850 Republican Street, Seattle, Washington 98195, United States",
+              "ror": null
             }
           ],
           "corresponding": false,
@@ -88,10 +88,10 @@
         {
           "affiliations": [
             {
-              "country": "US",
-              "name": "University of Washington",
-              "raw": "Diabetes and Obesity Center of Excellence and ‡Kidney Research\rInstitute, Department\rof Medicine, University of Washington, 850 Republican Street, Seattle, Washington 98195, United States",
-              "ror": "00cvxb145"
+              "country": null,
+              "name": null,
+              "raw": "Diabetes and Obesity Center of Excellence, University of Washington, 850 Republican Street, Seattle, Washington 98195, United States",
+              "ror": null
             }
           ],
           "corresponding": false,
@@ -105,7 +105,7 @@
             {
               "country": "US",
               "name": "University of Washington",
-              "raw": "Diabetes and Obesity Center of Excellence and ‡Kidney Research\rInstitute, Department\rof Medicine, University of Washington, 850 Republican Street, Seattle, Washington 98195, United States",
+              "raw": "Kidney Research Institute, Department of Medicine, University of Washington, 850 Republican Street, Seattle, Washington 98195, United States",
               "ror": "00cvxb145"
             }
           ],
@@ -120,7 +120,7 @@
             {
               "country": "US",
               "name": "University of Washington",
-              "raw": "Diabetes and Obesity Center of Excellence and ‡Kidney Research\rInstitute, Department\rof Medicine, University of Washington, 850 Republican Street, Seattle, Washington 98195, United States",
+              "raw": "Kidney Research Institute, Department of Medicine, University of Washington, 850 Republican Street, Seattle, Washington 98195, United States",
               "ror": "00cvxb145"
             }
           ],
@@ -133,10 +133,10 @@
         {
           "affiliations": [
             {
-              "country": "US",
-              "name": "University of Washington",
-              "raw": "Diabetes and Obesity Center of Excellence and ‡Kidney Research\rInstitute, Department\rof Medicine, University of Washington, 850 Republican Street, Seattle, Washington 98195, United States",
-              "ror": "00cvxb145"
+              "country": null,
+              "name": null,
+              "raw": "Diabetes and Obesity Center of Excellence, University of Washington, 850 Republican Street, Seattle, Washington 98195, United States",
+              "ror": null
             }
           ],
           "corresponding": false,
@@ -150,7 +150,7 @@
             {
               "country": "US",
               "name": "University of Washington",
-              "raw": "Diabetes and Obesity Center of Excellence and ‡Kidney Research\rInstitute, Department\rof Medicine, University of Washington, 850 Republican Street, Seattle, Washington 98195, United States",
+              "raw": "Kidney Research Institute, Department of Medicine, University of Washington, 850 Republican Street, Seattle, Washington 98195, United States",
               "ror": "00cvxb145"
             }
           ],
@@ -225,5 +225,5 @@
     "included": true,
     "since": "2026-09-20"
   },
-  "updated": "2026-12-19"
+  "updated": "2026-12-31"
 }

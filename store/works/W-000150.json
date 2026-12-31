@@ -151,6 +151,24 @@
     {
       "criterion": 3,
       "detail": {},
+      "excerpt": "Department of Genome Sciences and ‡ University of Washington Proteomics Resource, University of Washington School of Medicine, Seattle, Washington 98195, United States",
+      "first_seen": "2026-12-31",
+      "label": "An author's affiliation is the UW Proteomics Resource",
+      "last_seen": "2026-12-31",
+      "record": "R-000150",
+      "rule": "R5",
+      "rule_version": "2026-09-26.1",
+      "section": "affiliation",
+      "source": {
+        "cache": null,
+        "name": "OpenAlex",
+        "retrieved": "2026-12-31",
+        "url": "https://api.openalex.org/works/W2337170947"
+      }
+    },
+    {
+      "criterion": 3,
+      "detail": {},
       "excerpt": "University of Washington Proteomics Resource, University of Washington School of Medicine, Seattle, WA 98195, USA",
       "first_seen": "2026-09-20",
       "label": "An author's affiliation is the UW Proteomics Resource",
@@ -195,7 +213,7 @@
             {
               "country": "US",
               "name": "University of Washington",
-              "raw": "† Department of Genome Sciences and ‡ University of Washington Proteomics Resource, University of Washington School of Medicine, Seattle, Washington 98195, United States",
+              "raw": "Department of Genome Sciences and ‡ University of Washington Proteomics Resource, University of Washington School of Medicine, Seattle, Washington 98195, United States",
               "ror": "00cvxb145"
             },
             {
@@ -216,7 +234,7 @@
             {
               "country": "US",
               "name": "University of Washington",
-              "raw": "† Department of Genome Sciences and ‡ University of Washington Proteomics Resource, University of Washington School of Medicine, Seattle, Washington 98195, United States",
+              "raw": "Department of Genome Sciences and ‡ University of Washington Proteomics Resource, University of Washington School of Medicine, Seattle, Washington 98195, United States",
               "ror": "00cvxb145"
             },
             {
@@ -237,7 +255,7 @@
             {
               "country": "US",
               "name": "University of Washington",
-              "raw": "† Department of Genome Sciences and ‡ University of Washington Proteomics Resource, University of Washington School of Medicine, Seattle, Washington 98195, United States",
+              "raw": "Department of Genome Sciences and ‡ University of Washington Proteomics Resource, University of Washington School of Medicine, Seattle, Washington 98195, United States",
               "ror": "00cvxb145"
             },
             {
@@ -258,7 +276,7 @@
             {
               "country": "US",
               "name": "University of Washington",
-              "raw": "† Department of Genome Sciences and ‡ University of Washington Proteomics Resource, University of Washington School of Medicine, Seattle, Washington 98195, United States",
+              "raw": "Department of Genome Sciences and ‡ University of Washington Proteomics Resource, University of Washington School of Medicine, Seattle, Washington 98195, United States",
               "ror": "00cvxb145"
             },
             {
@@ -279,7 +297,7 @@
             {
               "country": "US",
               "name": "University of Washington",
-              "raw": "† Department of Genome Sciences and ‡ University of Washington Proteomics Resource, University of Washington School of Medicine, Seattle, Washington 98195, United States",
+              "raw": "Department of Genome Sciences and ‡ University of Washington Proteomics Resource, University of Washington School of Medicine, Seattle, Washington 98195, United States",
               "ror": "00cvxb145"
             },
             {
@@ -298,15 +316,9 @@
         {
           "affiliations": [
             {
-              "country": "HK",
-              "name": "Hong Kong University of Science and Technology",
-              "raw": "Department of Chemical and Biomolcular Engineering, Hong Kong University of Science and Technology, Clear Water Bay, Kowloon, Hong Kong, China",
-              "ror": "00q4vv597"
-            },
-            {
               "country": "US",
               "name": "University of Washington",
-              "raw": "† Department of Genome Sciences and ‡ University of Washington Proteomics Resource, University of Washington School of Medicine, Seattle, Washington 98195, United States",
+              "raw": "Department of Genome Sciences and ‡ University of Washington Proteomics Resource, University of Washington School of Medicine, Seattle, Washington 98195, United States",
               "ror": "00cvxb145"
             },
             {
@@ -342,7 +354,7 @@
             {
               "country": "US",
               "name": "University of Washington",
-              "raw": "† Department of Genome Sciences and ‡ University of Washington Proteomics Resource, University of Washington School of Medicine, Seattle, Washington 98195, United States",
+              "raw": "Department of Genome Sciences and ‡ University of Washington Proteomics Resource, University of Washington School of Medicine, Seattle, Washington 98195, United States",
               "ror": "00cvxb145"
             },
             {
@@ -423,5 +435,5 @@
     "included": true,
     "since": "2026-09-20"
   },
-  "updated": "2026-12-19"
+  "updated": "2026-12-31"
 }

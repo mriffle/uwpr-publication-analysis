@@ -95,32 +95,8 @@
           "affiliations": [
             {
               "country": "TW",
-              "name": "Taipei City Hospital",
-              "raw": "Clinical Biotechnology Research Center, Taipei City Hospital, Taipei, Taiwan, Republic of China",
-              "ror": "02gzfb532"
-            },
-            {
-              "country": "US",
-              "name": "University of Washington",
-              "raw": "Department of Medicinal Chemistry, University of Washington, Seattle, Washington 98195, United States",
-              "ror": "00cvxb145"
-            },
-            {
-              "country": "CN",
-              "name": "Zhejiang University",
-              "raw": "Systems Biology Division, Zhejiang-California Nanosystems Institute, Zhejiang University, Hangzhou 310029, People's Republic of China",
-              "ror": "00a2xv884"
-            },
-            {
-              "country": "US",
-              "name": "University of Washington",
-              "raw": "UW Proteomics Resource, University of Washington, Seattle, Washington 98109, United States",
-              "ror": "00cvxb145"
-            },
-            {
-              "country": "TW",
               "name": "National Yang Ming University",
-              "raw": "‡ Institute of Biotechnology in Medicine, ∥ Institute of Biomedical Informatics, and ¶ Department of Biotechnology and Laboratory Science in Medicine, National Yang Ming University, Taipei, Taiwan, Republic of China",
+              "raw": "Institute of Biotechnology in Medicine, ∥ Institute of Biomedical Informatics, and ¶ Department of Biotechnology and Laboratory Science in Medicine, National Yang Ming University, Taipei, Taiwan, Republic of China",
               "ror": "009h5ks85"
             },
             {
@@ -176,32 +152,8 @@
           "affiliations": [
             {
               "country": "TW",
-              "name": "Taipei City Hospital",
-              "raw": "Clinical Biotechnology Research Center, Taipei City Hospital, Taipei, Taiwan, Republic of China",
-              "ror": "02gzfb532"
-            },
-            {
-              "country": "US",
-              "name": "University of Washington",
-              "raw": "Department of Medicinal Chemistry, University of Washington, Seattle, Washington 98195, United States",
-              "ror": "00cvxb145"
-            },
-            {
-              "country": "CN",
-              "name": "Zhejiang University",
-              "raw": "Systems Biology Division, Zhejiang-California Nanosystems Institute, Zhejiang University, Hangzhou 310029, People's Republic of China",
-              "ror": "00a2xv884"
-            },
-            {
-              "country": "US",
-              "name": "University of Washington",
-              "raw": "UW Proteomics Resource, University of Washington, Seattle, Washington 98109, United States",
-              "ror": "00cvxb145"
-            },
-            {
-              "country": "TW",
               "name": "National Yang Ming University",
-              "raw": "‡ Institute of Biotechnology in Medicine, ∥ Institute of Biomedical Informatics, and ¶ Department of Biotechnology and Laboratory Science in Medicine, National Yang Ming University, Taipei, Taiwan, Republic of China",
+              "raw": "Institute of Biotechnology in Medicine, ∥ Institute of Biomedical Informatics, and ¶ Department of Biotechnology and Laboratory Science in Medicine, National Yang Ming University, Taipei, Taiwan, Republic of China",
               "ror": "009h5ks85"
             },
             {
@@ -399,5 +351,5 @@
     "included": true,
     "since": "2026-09-20"
   },
-  "updated": "2026-12-19"
+  "updated": "2026-12-31"
 }

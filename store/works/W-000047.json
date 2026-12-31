@@ -142,9 +142,9 @@
           "affiliations": [
             {
               "country": "US",
-              "name": "University of Washington",
-              "raw": "Department of Chemistry, Washington State University, Pullman, Washington 99164, Department of Genome Sciences, University of Washington, Seattle, Washington 98109, and University of Washington Proteomics Resource, Seattle, Washington 98109",
-              "ror": "00cvxb145"
+              "name": "Washington State University",
+              "raw": "Department of Chemistry, Washington State University, Pullman, Washington, 99164",
+              "ror": "05dk0ce17"
             }
           ],
           "corresponding": false,
@@ -158,7 +158,7 @@
             {
               "country": "US",
               "name": "University of Washington",
-              "raw": "Department of Chemistry, Washington State University, Pullman, Washington 99164, Department of Genome Sciences, University of Washington, Seattle, Washington 98109, and University of Washington Proteomics Resource, Seattle, Washington 98109",
+              "raw": "Department of Genome Sciences, University of Washington, Seattle, Washington, 98109",
               "ror": "00cvxb145"
             }
           ],
@@ -173,7 +173,7 @@
             {
               "country": "US",
               "name": "University of Washington",
-              "raw": "Department of Chemistry, Washington State University, Pullman, Washington 99164, Department of Genome Sciences, University of Washington, Seattle, Washington 98109, and University of Washington Proteomics Resource, Seattle, Washington 98109",
+              "raw": "Department of Genome Sciences, University of Washington, Seattle, Washington, 98109",
               "ror": "00cvxb145"
             }
           ],
@@ -187,9 +187,9 @@
           "affiliations": [
             {
               "country": "US",
-              "name": "University of Washington",
-              "raw": "Department of Chemistry, Washington State University, Pullman, Washington 99164, Department of Genome Sciences, University of Washington, Seattle, Washington 98109, and University of Washington Proteomics Resource, Seattle, Washington 98109",
-              "ror": "00cvxb145"
+              "name": "Washington State University",
+              "raw": "Department of Chemistry, Washington State University, Pullman, Washington, 99164",
+              "ror": "05dk0ce17"
             }
           ],
           "corresponding": false,
@@ -203,7 +203,7 @@
             {
               "country": "US",
               "name": "University of Washington",
-              "raw": "Department of Chemistry, Washington State University, Pullman, Washington 99164, Department of Genome Sciences, University of Washington, Seattle, Washington 98109, and University of Washington Proteomics Resource, Seattle, Washington 98109",
+              "raw": "University of Washington Proteomics Resource, Seattle, Washington, 98109",
               "ror": "00cvxb145"
             }
           ],
@@ -218,7 +218,7 @@
             {
               "country": "US",
               "name": "University of Washington",
-              "raw": "Department of Chemistry, Washington State University, Pullman, Washington 99164, Department of Genome Sciences, University of Washington, Seattle, Washington 98109, and University of Washington Proteomics Resource, Seattle, Washington 98109",
+              "raw": "University of Washington Proteomics Resource, Seattle, Washington, 98109",
               "ror": "00cvxb145"
             }
           ],
@@ -233,7 +233,7 @@
             {
               "country": "US",
               "name": "University of Washington",
-              "raw": "Department of Chemistry, Washington State University, Pullman, Washington 99164, Department of Genome Sciences, University of Washington, Seattle, Washington 98109, and University of Washington Proteomics Resource, Seattle, Washington 98109",
+              "raw": "Department of Genome Sciences, University of Washington, Seattle, Washington, 98109",
               "ror": "00cvxb145"
             }
           ],
@@ -248,7 +248,7 @@
             {
               "country": "US",
               "name": "University of Washington",
-              "raw": "Department of Chemistry, Washington State University, Pullman, Washington 99164, Department of Genome Sciences, University of Washington, Seattle, Washington 98109, and University of Washington Proteomics Resource, Seattle, Washington 98109",
+              "raw": "Department of Genome Sciences, University of Washington, Seattle, Washington, 98109",
               "ror": "00cvxb145"
             }
           ],
@@ -323,5 +323,5 @@
     "included": true,
     "since": "2026-09-20"
   },
-  "updated": "2026-12-19"
+  "updated": "2026-12-31"
 }

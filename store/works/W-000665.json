@@ -52,7 +52,7 @@
             {
               "country": "US",
               "name": "University of Washington",
-              "raw": "Department of Anesthesiology and Pain Medicine, Mitochondria and Metabolism Center and Department of Biochemistry, University of Washington, Seattle",
+              "raw": "Department of Anesthesiology and Pain Medicine, Mitochondria and Metabolism Center, University of Washington, Seattle",
               "ror": "00cvxb145"
             }
           ],
@@ -67,7 +67,7 @@
             {
               "country": "US",
               "name": "University of Washington",
-              "raw": "Department of Anesthesiology and Pain Medicine, Mitochondria and Metabolism Center and Department of Biochemistry, University of Washington, Seattle",
+              "raw": "Department of Anesthesiology and Pain Medicine, Mitochondria and Metabolism Center, University of Washington, Seattle",
               "ror": "00cvxb145"
             }
           ],
@@ -82,7 +82,7 @@
             {
               "country": "US",
               "name": "University of Washington",
-              "raw": "Department of Anesthesiology and Pain Medicine, Mitochondria and Metabolism Center and Department of Biochemistry, University of Washington, Seattle",
+              "raw": "Department of Anesthesiology and Pain Medicine, Mitochondria and Metabolism Center, University of Washington, Seattle",
               "ror": "00cvxb145"
             }
           ],
@@ -97,7 +97,7 @@
             {
               "country": "US",
               "name": "University of Washington",
-              "raw": "Department of Anesthesiology and Pain Medicine, Mitochondria and Metabolism Center and Department of Biochemistry, University of Washington, Seattle",
+              "raw": "Department of Anesthesiology and Pain Medicine, Mitochondria and Metabolism Center, University of Washington, Seattle",
               "ror": "00cvxb145"
             }
           ],
@@ -157,7 +157,7 @@
             {
               "country": "US",
               "name": "University of Washington",
-              "raw": "Department of Anesthesiology and Pain Medicine, Mitochondria and Metabolism Center and Department of Biochemistry, University of Washington, Seattle",
+              "raw": "Department of Biochemistry, University of Washington, Seattle",
               "ror": "00cvxb145"
             },
             {
@@ -178,7 +178,7 @@
             {
               "country": "US",
               "name": "University of Washington",
-              "raw": "Department of Anesthesiology and Pain Medicine, Mitochondria and Metabolism Center and Department of Biochemistry, University of Washington, Seattle",
+              "raw": "Department of Anesthesiology and Pain Medicine, Mitochondria and Metabolism Center, University of Washington, Seattle",
               "ror": "00cvxb145"
             }
           ],
@@ -253,5 +253,5 @@
     "included": true,
     "since": "2026-09-20"
   },
-  "updated": "2026-12-19"
+  "updated": "2026-12-31"
 }

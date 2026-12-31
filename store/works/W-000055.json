@@ -94,9 +94,9 @@
           "affiliations": [
             {
               "country": "US",
-              "name": "Broad Institute",
-              "raw": "Department of Genome Sciences, University of Washington, Seattle, Washington, United States, Broad Institute of MIT and Harvard, Cambridge, Massachusetts, United States, and Fred Hutchinson Cancer Research Center, Seattle, Washington, United States",
-              "ror": "05a0ya142"
+              "name": "University of Washington",
+              "raw": "Department of Genome Sciences, University of Washington, Seattle, WA, USA",
+              "ror": "00cvxb145"
             }
           ],
           "corresponding": false,
@@ -109,9 +109,9 @@
           "affiliations": [
             {
               "country": "US",
-              "name": "Broad Institute",
-              "raw": "Department of Genome Sciences, University of Washington, Seattle, Washington, United States, Broad Institute of MIT and Harvard, Cambridge, Massachusetts, United States, and Fred Hutchinson Cancer Research Center, Seattle, Washington, United States",
-              "ror": "05a0ya142"
+              "name": "University of Washington",
+              "raw": "Department of Genome Sciences, University of Washington, Seattle, WA, USA",
+              "ror": "00cvxb145"
             }
           ],
           "corresponding": false,
@@ -125,7 +125,7 @@
             {
               "country": "US",
               "name": "Broad Institute",
-              "raw": "Department of Genome Sciences, University of Washington, Seattle, Washington, United States, Broad Institute of MIT and Harvard, Cambridge, Massachusetts, United States, and Fred Hutchinson Cancer Research Center, Seattle, Washington, United States",
+              "raw": "Broad Institute of MIT and Harvard, Cambridge, MA, USA",
               "ror": "05a0ya142"
             }
           ],
@@ -138,10 +138,10 @@
         {
           "affiliations": [
             {
-              "country": "US",
-              "name": "Broad Institute",
-              "raw": "Department of Genome Sciences, University of Washington, Seattle, Washington, United States, Broad Institute of MIT and Harvard, Cambridge, Massachusetts, United States, and Fred Hutchinson Cancer Research Center, Seattle, Washington, United States",
-              "ror": "05a0ya142"
+              "country": null,
+              "name": null,
+              "raw": "Fred Hutchinson Cancer Research Center, Seattle, WA, USA",
+              "ror": null
             }
           ],
           "corresponding": false,
@@ -153,10 +153,10 @@
         {
           "affiliations": [
             {
-              "country": "US",
-              "name": "Broad Institute",
-              "raw": "Department of Genome Sciences, University of Washington, Seattle, Washington, United States, Broad Institute of MIT and Harvard, Cambridge, Massachusetts, United States, and Fred Hutchinson Cancer Research Center, Seattle, Washington, United States",
-              "ror": "05a0ya142"
+              "country": null,
+              "name": null,
+              "raw": "Fred Hutchinson Cancer Research Center, Seattle, WA, USA",
+              "ror": null
             }
           ],
           "corresponding": false,
@@ -168,10 +168,10 @@
         {
           "affiliations": [
             {
-              "country": "US",
-              "name": "Broad Institute",
-              "raw": "Department of Genome Sciences, University of Washington, Seattle, Washington, United States, Broad Institute of MIT and Harvard, Cambridge, Massachusetts, United States, and Fred Hutchinson Cancer Research Center, Seattle, Washington, United States",
-              "ror": "05a0ya142"
+              "country": null,
+              "name": null,
+              "raw": "Fred Hutchinson Cancer Research Center, Seattle, WA, USA",
+              "ror": null
             }
           ],
           "corresponding": false,
@@ -185,7 +185,7 @@
             {
               "country": "US",
               "name": "Broad Institute",
-              "raw": "Department of Genome Sciences, University of Washington, Seattle, Washington, United States, Broad Institute of MIT and Harvard, Cambridge, Massachusetts, United States, and Fred Hutchinson Cancer Research Center, Seattle, Washington, United States",
+              "raw": "Broad Institute of MIT and Harvard, Cambridge, MA, USA",
               "ror": "05a0ya142"
             }
           ],
@@ -199,9 +199,9 @@
           "affiliations": [
             {
               "country": "US",
-              "name": "Broad Institute",
-              "raw": "Department of Genome Sciences, University of Washington, Seattle, Washington, United States, Broad Institute of MIT and Harvard, Cambridge, Massachusetts, United States, and Fred Hutchinson Cancer Research Center, Seattle, Washington, United States",
-              "ror": "05a0ya142"
+              "name": "University of Washington",
+              "raw": "Department of Genome Sciences, University of Washington, Seattle, WA, USA",
+              "ror": "00cvxb145"
             }
           ],
           "corresponding": true,
@@ -275,5 +275,5 @@
     "included": true,
     "since": "2026-09-20"
   },
-  "updated": "2026-12-26"
+  "updated": "2026-12-31"
 }

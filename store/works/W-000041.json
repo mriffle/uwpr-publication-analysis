@@ -143,7 +143,7 @@
             {
               "country": "US",
               "name": "University of Washington",
-              "raw": "Departments of Medicinal Chemistry, Microbiology, and Medicine and Proteomics Resource, University of Washington, Seattle, Washington 98195",
+              "raw": "Department of Medicinal Chemistry, University of Washington, Seattle, WA",
               "ror": "00cvxb145"
             }
           ],
@@ -158,7 +158,7 @@
             {
               "country": "US",
               "name": "University of Washington",
-              "raw": "Departments of Medicinal Chemistry, Microbiology, and Medicine and Proteomics Resource, University of Washington, Seattle, Washington 98195",
+              "raw": "Department of Medicinal Chemistry, University of Washington, Seattle, WA",
               "ror": "00cvxb145"
             }
           ],
@@ -173,7 +173,7 @@
             {
               "country": "US",
               "name": "University of Washington",
-              "raw": "Departments of Medicinal Chemistry, Microbiology, and Medicine and Proteomics Resource, University of Washington, Seattle, Washington 98195",
+              "raw": "Department of Medicinal Chemistry, University of Washington, Seattle, WA",
               "ror": "00cvxb145"
             }
           ],
@@ -188,7 +188,7 @@
             {
               "country": "US",
               "name": "University of Washington",
-              "raw": "Departments of Medicinal Chemistry, Microbiology, and Medicine and Proteomics Resource, University of Washington, Seattle, Washington 98195",
+              "raw": "Proteomics Resource, University of Washington, Seattle, WA",
               "ror": "00cvxb145"
             }
           ],
@@ -203,7 +203,7 @@
             {
               "country": "US",
               "name": "University of Washington",
-              "raw": "Departments of Medicinal Chemistry, Microbiology, and Medicine and Proteomics Resource, University of Washington, Seattle, Washington 98195",
+              "raw": "Department of Microbiology, University of Washington, Seattle, WA",
               "ror": "00cvxb145"
             }
           ],
@@ -218,7 +218,13 @@
             {
               "country": "US",
               "name": "University of Washington",
-              "raw": "Departments of Medicinal Chemistry, Microbiology, and Medicine and Proteomics Resource, University of Washington, Seattle, Washington 98195",
+              "raw": "Department of Microbiology, University of Washington, Seattle, WA",
+              "ror": "00cvxb145"
+            },
+            {
+              "country": "US",
+              "name": "University of Washington",
+              "raw": "Department of Medicine, University of Washington, Seattle, WA",
               "ror": "00cvxb145"
             }
           ],
@@ -233,7 +239,7 @@
             {
               "country": "US",
               "name": "University of Washington",
-              "raw": "Departments of Medicinal Chemistry, Microbiology, and Medicine and Proteomics Resource, University of Washington, Seattle, Washington 98195",
+              "raw": "Department of Medicinal Chemistry, University of Washington, Seattle, WA",
               "ror": "00cvxb145"
             }
           ],
@@ -308,5 +314,5 @@
     "included": true,
     "since": "2026-09-20"
   },
-  "updated": "2026-12-19"
+  "updated": "2026-12-31"
 }

@@ -363,9 +363,9 @@
             }
           ],
           "corresponding": false,
-          "name": "Douglas Galasko",
-          "openalex": "A5058792684",
-          "orcid": null,
+          "name": "Douglas R Galasko",
+          "openalex": "A5072592799",
+          "orcid": "0000-0001-6195-3241",
           "staff": null
         },
         {
@@ -478,5 +478,5 @@
     "included": true,
     "since": "2026-09-20"
   },
-  "updated": "2026-12-19"
+  "updated": "2026-12-31"
 }

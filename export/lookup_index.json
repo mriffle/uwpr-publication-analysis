@@ -878,6 +878,8 @@
     "doi:10.64898/2026.10.27.762387": "W-000907",
     "doi:10.64898/2026.10.28.762630": "W-000908",
     "doi:10.64898/2026.12.04.771448": "W-000945",
+    "doi:10.64898/2026.12.16.772652": "W-000951",
+    "doi:10.64898/2026.12.26.776899": "W-000952",
     "doi:10.70675/bec7ad29z0494z4e18z8685zf3f9e26114e5": "W-000869",
     "doi:10.7150/thno.14394": "W-000830",
     "doi:10.7287/peerj.14158v0.1/reviews/1": "W-000831",
@@ -1851,6 +1853,8 @@
     "openalex:W7250512550": "W-000939",
     "openalex:W7252533420": "W-000947",
     "openalex:W7254150499": "W-000950",
+    "openalex:W7255199965": "W-000951",
+    "openalex:W7255270841": "W-000952",
     "openalex:W768464191": "W-000134",
     "openalex:W784462454": "W-000378",
     "openalex:W818589921": "W-000033",
@@ -3297,7 +3301,7 @@
     "work:W-000932": "W-000613",
     "work:W-000936": "W-000787"
   },
-  "generated_at": "2026-12-26T14:17:05Z",
+  "generated_at": "2026-12-31T21:50:04Z",
   "not_included": [
     {
       "id": "W-000001",
@@ -3608,8 +3612,8 @@
         "pmcid": null,
         "pmid": null
       },
-      "reason": "no_rule_fired",
-      "reason_label": "No evidence of UWPR support was found in this paper",
+      "reason": "excluded_record_type",
+      "reason_label": "Not a publication type this project counts",
       "signal_labels": [],
       "signals": [],
       "title": "Looking backward or foreward? The relevance of Ellen Keys’ teaching ideas in the society of today",
@@ -12071,7 +12075,7 @@
       "reason_label": "Published before 2006, where the project's search window opens",
       "signal_labels": [],
       "signals": [],
-      "title": "From the Cover: Shaking up glycolysis: Sustained, high lactate flux during aerobic rattling",
+      "title": "Shaking up glycolysis: Sustained, high lactate flux during aerobic rattling",
       "year": 2000
     },
     {
@@ -12331,6 +12335,40 @@
         "staff_coauthor:hoopmann"
       ],
       "title": "MassIVE MSV000104555 - Magnum: Open Modification Search Guided by Precursor Isotope Signatures for Discovery of Drug-Protein Adducts",
+      "year": 2026
+    },
+    {
+      "id": "W-000951",
+      "ids": {
+        "doi": "10.64898/2026.12.16.772652",
+        "openalex": "W7255199965",
+        "pmcid": null,
+        "pmid": null
+      },
+      "reason": "no_rule_fired",
+      "reason_label": "No evidence of UWPR support was found in this paper",
+      "signal_labels": [],
+      "signals": [],
+      "title": "Neuronal FLVCR1 loss drives ataxia through impaired choline transport",
+      "year": 2026
+    },
+    {
+      "id": "W-000952",
+      "ids": {
+        "doi": "10.64898/2026.12.26.776899",
+        "openalex": "W7255270841",
+        "pmcid": null,
+        "pmid": null
+      },
+      "reason": "no_rule_fired",
+      "reason_label": "No evidence of UWPR support was found in this paper",
+      "signal_labels": [
+        "A UWPR staff member is a co-author, which on its own is not evidence"
+      ],
+      "signals": [
+        "staff_coauthor:sharma"
+      ],
+      "title": "Reconsidering Unit Resolution: High-Performance DIA on an Ion Trap MS",
       "year": 2026
     }
   ],

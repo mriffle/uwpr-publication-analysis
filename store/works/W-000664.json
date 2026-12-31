@@ -54,30 +54,6 @@
               "name": "University of Washington",
               "raw": "Diabetes and Obesity Center of Excellence, University of Washington School of Medicine, Seattle",
               "ror": "00cvxb145"
-            },
-            {
-              "country": "US",
-              "name": "University of Washington",
-              "raw": "Andrew N. Hoofnagle From the Department of Laboratory Medicine (A.N.H. and J.O.B.), University of Washington School of Medicine, Seattle",
-              "ror": "00cvxb145"
-            },
-            {
-              "country": null,
-              "name": null,
-              "raw": "Veteran Affairs Puget Sound Health Care System, Seattle, Wash (S.E.K.)",
-              "ror": null
-            },
-            {
-              "country": "US",
-              "name": "University of Washington",
-              "raw": "the Department of Biostatistics (E.M.W.), University of Washington School of Medicine, Seattle",
-              "ror": "00cvxb145"
-            },
-            {
-              "country": "US",
-              "name": "University of Oklahoma Health Sciences Center",
-              "raw": "the Harold Hamm Oklahoma Diabetes Center and Section of Endocrinology and Diabetes (M.W., A.K.G., and T.J.L.), University of Oklahoma Health Sciences Center, Oklahoma, City",
-              "ror": "0457zbj98"
             }
           ],
           "corresponding": true,
@@ -96,26 +72,8 @@
             },
             {
               "country": "US",
-              "name": "University of Washington",
-              "raw": "Mingyuan Wu From the Department of Laboratory Medicine (A.N.H. and J.O.B.), University of Washington School of Medicine, Seattle",
-              "ror": "00cvxb145"
-            },
-            {
-              "country": null,
-              "name": null,
-              "raw": "Veteran Affairs Puget Sound Health Care System, Seattle, Wash (S.E.K.)",
-              "ror": null
-            },
-            {
-              "country": "US",
-              "name": "University of Washington",
-              "raw": "the Department of Biostatistics (E.M.W.), University of Washington School of Medicine, Seattle",
-              "ror": "00cvxb145"
-            },
-            {
-              "country": "US",
               "name": "University of Oklahoma Health Sciences Center",
-              "raw": "the Harold Hamm Oklahoma Diabetes Center and Section of Endocrinology and Diabetes (M.W., A.K.G., and T.J.L.), University of Oklahoma Health Sciences Center, Oklahoma, City",
+              "raw": "Harold Hamm Oklahoma Diabetes Center and Section of Endocrinology and Diabetes, University of Oklahoma Health Sciences Center, Oklahoma, City",
               "ror": "0457zbj98"
             }
           ],
@@ -135,26 +93,8 @@
             },
             {
               "country": "US",
-              "name": "University of Washington",
-              "raw": "Albina K. Gosmanova From the Department of Laboratory Medicine (A.N.H. and J.O.B.), University of Washington School of Medicine, Seattle",
-              "ror": "00cvxb145"
-            },
-            {
-              "country": null,
-              "name": null,
-              "raw": "Veteran Affairs Puget Sound Health Care System, Seattle, Wash (S.E.K.)",
-              "ror": null
-            },
-            {
-              "country": "US",
-              "name": "University of Washington",
-              "raw": "the Department of Biostatistics (E.M.W.), University of Washington School of Medicine, Seattle",
-              "ror": "00cvxb145"
-            },
-            {
-              "country": "US",
               "name": "University of Oklahoma Health Sciences Center",
-              "raw": "the Harold Hamm Oklahoma Diabetes Center and Section of Endocrinology and Diabetes (M.W., A.K.G., and T.J.L.), University of Oklahoma Health Sciences Center, Oklahoma, City",
+              "raw": "Harold Hamm Oklahoma Diabetes Center and Section of Endocrinology and Diabetes, University of Oklahoma Health Sciences Center, Oklahoma, City",
               "ror": "0457zbj98"
             }
           ],
@@ -171,18 +111,6 @@
               "name": "University of Washington",
               "raw": "Department of Laboratory Medicine, University of Washington School of Medicine, Seattle",
               "ror": "00cvxb145"
-            },
-            {
-              "country": null,
-              "name": null,
-              "raw": "Veteran Affairs Puget Sound Health Care System, Seattle, Wash (S.E.K.)",
-              "ror": null
-            },
-            {
-              "country": "US",
-              "name": "University of Oklahoma Health Sciences Center",
-              "raw": "the Harold Hamm Oklahoma Diabetes Center and Section of Endocrinology and Diabetes (M.W., A.K.G., and T.J.L.), University of Oklahoma Health Sciences Center, Oklahoma, City",
-              "ror": "0457zbj98"
             }
           ],
           "corresponding": false,
@@ -202,26 +130,8 @@
             {
               "country": "US",
               "name": "University of Washington",
-              "raw": "Ellen M. Wijsman From the Department of Laboratory Medicine (A.N.H. and J.O.B.), University of Washington School of Medicine, Seattle",
+              "raw": "Department of Biostatistics, University of Washington School of Medicine, Seattle",
               "ror": "00cvxb145"
-            },
-            {
-              "country": null,
-              "name": null,
-              "raw": "Veteran Affairs Puget Sound Health Care System, Seattle, Wash (S.E.K.)",
-              "ror": null
-            },
-            {
-              "country": "US",
-              "name": "University of Washington",
-              "raw": "the Department of Biostatistics (E.M.W.), University of Washington School of Medicine, Seattle",
-              "ror": "00cvxb145"
-            },
-            {
-              "country": "US",
-              "name": "University of Oklahoma Health Sciences Center",
-              "raw": "the Harold Hamm Oklahoma Diabetes Center and Section of Endocrinology and Diabetes (M.W., A.K.G., and T.J.L.), University of Oklahoma Health Sciences Center, Oklahoma, City",
-              "ror": "0457zbj98"
             }
           ],
           "corresponding": false,
@@ -237,30 +147,6 @@
               "name": "University of Washington",
               "raw": "Department of Medicine, University of Washington School of Medicine, Seattle",
               "ror": "00cvxb145"
-            },
-            {
-              "country": "US",
-              "name": "University of Washington",
-              "raw": "John D. Brunzell From the Department of Laboratory Medicine (A.N.H. and J.O.B.), University of Washington School of Medicine, Seattle",
-              "ror": "00cvxb145"
-            },
-            {
-              "country": null,
-              "name": null,
-              "raw": "Veteran Affairs Puget Sound Health Care System, Seattle, Wash (S.E.K.)",
-              "ror": null
-            },
-            {
-              "country": "US",
-              "name": "University of Washington",
-              "raw": "the Department of Biostatistics (E.M.W.), University of Washington School of Medicine, Seattle",
-              "ror": "00cvxb145"
-            },
-            {
-              "country": "US",
-              "name": "University of Oklahoma Health Sciences Center",
-              "raw": "the Harold Hamm Oklahoma Diabetes Center and Section of Endocrinology and Diabetes (M.W., A.K.G., and T.J.L.), University of Oklahoma Health Sciences Center, Oklahoma, City",
-              "ror": "0457zbj98"
             }
           ],
           "corresponding": false,
@@ -278,28 +164,10 @@
               "ror": "00cvxb145"
             },
             {
-              "country": "US",
-              "name": "University of Washington",
-              "raw": "Steven E. Kahn From the Department of Laboratory Medicine (A.N.H. and J.O.B.), University of Washington School of Medicine, Seattle",
-              "ror": "00cvxb145"
-            },
-            {
               "country": null,
               "name": null,
-              "raw": "Veteran Affairs Puget Sound Health Care System, Seattle, Wash (S.E.K.)",
+              "raw": "Veteran Affairs Puget Sound Health Care System, Seattle, Wash",
               "ror": null
-            },
-            {
-              "country": "US",
-              "name": "University of Washington",
-              "raw": "the Department of Biostatistics (E.M.W.), University of Washington School of Medicine, Seattle",
-              "ror": "00cvxb145"
-            },
-            {
-              "country": "US",
-              "name": "University of Oklahoma Health Sciences Center",
-              "raw": "the Harold Hamm Oklahoma Diabetes Center and Section of Endocrinology and Diabetes (M.W., A.K.G., and T.J.L.), University of Oklahoma Health Sciences Center, Oklahoma, City",
-              "ror": "0457zbj98"
             }
           ],
           "corresponding": false,
@@ -315,30 +183,6 @@
               "name": "University of Washington",
               "raw": "Department of Medicine, University of Washington School of Medicine, Seattle",
               "ror": "00cvxb145"
-            },
-            {
-              "country": "US",
-              "name": "University of Washington",
-              "raw": "Robert H. Knopp From the Department of Laboratory Medicine (A.N.H. and J.O.B.), University of Washington School of Medicine, Seattle",
-              "ror": "00cvxb145"
-            },
-            {
-              "country": null,
-              "name": null,
-              "raw": "Veteran Affairs Puget Sound Health Care System, Seattle, Wash (S.E.K.)",
-              "ror": null
-            },
-            {
-              "country": "US",
-              "name": "University of Washington",
-              "raw": "the Department of Biostatistics (E.M.W.), University of Washington School of Medicine, Seattle",
-              "ror": "00cvxb145"
-            },
-            {
-              "country": "US",
-              "name": "University of Oklahoma Health Sciences Center",
-              "raw": "the Harold Hamm Oklahoma Diabetes Center and Section of Endocrinology and Diabetes (M.W., A.K.G., and T.J.L.), University of Oklahoma Health Sciences Center, Oklahoma, City",
-              "ror": "0457zbj98"
             }
           ],
           "corresponding": false,
@@ -357,26 +201,8 @@
             },
             {
               "country": "US",
-              "name": "University of Washington",
-              "raw": "Timothy J. Lyons From the Department of Laboratory Medicine (A.N.H. and J.O.B.), University of Washington School of Medicine, Seattle",
-              "ror": "00cvxb145"
-            },
-            {
-              "country": null,
-              "name": null,
-              "raw": "Veteran Affairs Puget Sound Health Care System, Seattle, Wash (S.E.K.)",
-              "ror": null
-            },
-            {
-              "country": "US",
-              "name": "University of Washington",
-              "raw": "the Department of Biostatistics (E.M.W.), University of Washington School of Medicine, Seattle",
-              "ror": "00cvxb145"
-            },
-            {
-              "country": "US",
               "name": "University of Oklahoma Health Sciences Center",
-              "raw": "the Harold Hamm Oklahoma Diabetes Center and Section of Endocrinology and Diabetes (M.W., A.K.G., and T.J.L.), University of Oklahoma Health Sciences Center, Oklahoma, City",
+              "raw": "Harold Hamm Oklahoma Diabetes Center and Section of Endocrinology and Diabetes, University of Oklahoma Health Sciences Center, Oklahoma, City",
               "ror": "0457zbj98"
             }
           ],
@@ -399,30 +225,6 @@
               "name": "University of Washington",
               "raw": "Diabetes and Obesity Center of Excellence, University of Washington School of Medicine, Seattle",
               "ror": "00cvxb145"
-            },
-            {
-              "country": "US",
-              "name": "University of Washington",
-              "raw": "Jay W. Heinecke From the Department of Laboratory Medicine (A.N.H. and J.O.B.), University of Washington School of Medicine, Seattle",
-              "ror": "00cvxb145"
-            },
-            {
-              "country": null,
-              "name": null,
-              "raw": "Veteran Affairs Puget Sound Health Care System, Seattle, Wash (S.E.K.)",
-              "ror": null
-            },
-            {
-              "country": "US",
-              "name": "University of Washington",
-              "raw": "the Department of Biostatistics (E.M.W.), University of Washington School of Medicine, Seattle",
-              "ror": "00cvxb145"
-            },
-            {
-              "country": "US",
-              "name": "University of Oklahoma Health Sciences Center",
-              "raw": "the Harold Hamm Oklahoma Diabetes Center and Section of Endocrinology and Diabetes (M.W., A.K.G., and T.J.L.), University of Oklahoma Health Sciences Center, Oklahoma, City",
-              "ror": "0457zbj98"
             }
           ],
           "corresponding": false,
@@ -496,5 +298,5 @@
     "included": true,
     "since": "2026-09-20"
   },
-  "updated": "2026-12-26"
+  "updated": "2026-12-31"
 }
