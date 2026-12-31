@@ -1,4 +1,4 @@
-"""The run report's Funding section, and the total-drop alert's arithmetic (docs/09 §9.5, §9.6).
+"""The run report's Funding section, and the total alerts' arithmetic (docs/09 §9.5, §9.6).
 
 The section is written for the person who reads the weekly report: what the stage did, what the
 grants now come to and how that moved, and — the part that needs a person — every new string
@@ -90,23 +90,53 @@ def drop_alert(
     nothing about funding, and silencing the alert for it would lose a real fall for good: the
     next run compares with this run's already lower total.
     """
-    amount = (now or {}).get("amount_usd")
     degraded = any(
         item["source"] == STAGE_DEGRADATION
         or (item["source"].startswith(SOURCE_DEGRADATION) and item["cause"].startswith(FUNDING_CAUSE))
         for item in degradations
     )
-    if amount is None or degraded:
+    totals = None if degraded else _last_and_now(runs, now)
+    if totals is None:
         return None
+    last, before, amount = totals
+    fallen = total_drop(before, amount, threshold)
+    if fallen is None:
+        return None
+    return f"the funding total fell {fallen:.1%} since {last}, from {usd(before)} to {usd(amount)}"
+
+
+def rise_alert(
+    runs: Iterable[Mapping[str, Any]], now: Mapping[str, Any] | None, threshold: float
+) -> str | None:
+    """§9.5's other alert, or None: the total rose by more than `threshold` since the last run.
+
+    A source that changes the unit of its amounts shows up here: OpenAlex began converting ANID's
+    thousands of pesos while the configuration still did too, and the total rose 473% in a run
+    that raised nothing (December 2026). Unlike a fall, a rise is reported in a degraded run as
+    well: a source that is down cannot raise the total, and the next run would compare with this
+    run's already higher one.
+    """
+    totals = _last_and_now(runs, now)
+    if totals is None:
+        return None
+    last, before, amount = totals
+    risen = total_rise(before, amount, threshold)
+    if risen is None:
+        return None
+    return f"the funding total rose {risen:.1%} since {last}, from {usd(before)} to {usd(amount)}"
+
+
+def _last_and_now(
+    runs: Iterable[Mapping[str, Any]], now: Mapping[str, Any] | None
+) -> tuple[str, int, int] | None:
+    """The last run that decided funding, its total and this run's; None where either has none."""
+    amount = (now or {}).get("amount_usd")
     decided = [run for run in runs if (run.get("funding") or {}).get("mode")]
-    if not decided:
+    if amount is None or not decided:
         return None
     last = max(decided, key=lambda run: str(run["run_id"]))
     before = last["funding"].get("amount_usd")
-    fallen = total_drop(before, amount, threshold) if isinstance(before, int) else None
-    if fallen is None:
-        return None
-    return f"the funding total fell {fallen:.1%} since {last['run_id']}, from {usd(before)} to {usd(amount)}"
+    return (str(last["run_id"]), before, amount) if isinstance(before, int) else None
 
 
 def total_drop(before: int, now: int, threshold: float) -> Decimal | None:
@@ -119,6 +149,17 @@ def total_drop(before: int, now: int, threshold: float) -> Decimal | None:
         return None
     fallen = Decimal(before - now) / Decimal(before)
     return fallen if fallen > Decimal(str(threshold)) else None
+
+
+def total_rise(before: int, now: int, threshold: float) -> Decimal | None:
+    """The share the total rose by, when that is more than `threshold`; else None (§9.5).
+
+    Exact, as `total_drop` is. From a total of 0 there is no share to give.
+    """
+    if before <= 0 or now <= before:
+        return None
+    risen = Decimal(now - before) / Decimal(before)
+    return risen if risen > Decimal(str(threshold)) else None
 
 
 def _works(keys: Iterable[WorkId]) -> str:

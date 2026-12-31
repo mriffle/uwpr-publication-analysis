@@ -1013,6 +1013,24 @@ plan. [08](08-implementation.md) records them as they are built.
     were corrected. `by_first_year` is still computed, exported and cross-checked, its tests now
     on the summary. The built JavaScript is byte-identical, and Vite's advisory is set aside
     (§16 item 16). No view, figure or export changed.
+- *2026-12-31, §5.4, §7.1 and §9.5 — ANID's amounts are no longer multiplied by 1,000, and a rise in
+  the total alerts.* OpenAlex began converting ANID's thousands of pesos to pesos itself, between
+  the runs of 2026-12-07 and 2026-12-19 (`ANID:1210644`: 244,723, then 244,723,000). ANID's own
+  file still states "Miles de pesos (M$)" and the same numbers. The full refresh of 2026-12-19 read
+  the new amounts and multiplied them again, so the headline went from $5,305,773,861 to
+  $30,275,527,350, of which ANID was $24,929,254,436 where it should have been $24.9M.
+  - **The correction is removed** (`corrections: []`). The mechanism and the `amount_corrected` flag
+    stay, for a source that needs one; no grant carries the flag now.
+  - **`BASAL` is one of ANID's prefixes.** From 2026-12-07 OpenAlex also wrote the Basal centre
+    `FB210008` as `ANID/BASAL FB210008` and `BASAL FB210008`, which keyed a second grant,
+    `ANID:BASALFB210008`, counted beside the first and not marked institution-wide.
+  - **`total_rise_alert`, 5%** (§9.5). The run report said "+472.6%", but only a fall alerted. The
+    largest ordinary week's rise so far was 1.4%. It alerts in a degraded run too: a source that is
+    down cannot raise the total.
+  - **What it cannot see:** a unit change too small to move the whole total by 5%. ANID's going
+    *back* to thousands would take $26M off $8.1 billion, which is 0.3%.
+  - `funding_version` is `2026-12-31.1`, so the next run in RePORTER's window is a full refresh.
+    The total will fall by more than 5% in it, and the drop alert will say so, once.
 
 ---
 
@@ -1635,8 +1653,10 @@ IDs: `/funders` has no `id:` filter and answers one with HTTP 400 (B6).
   amount is NIHR's `NF-SI-0512-10105`, stated as 0.)
 - **DFG's `gepris` amounts are excluded.** GEPRIS is now a JavaScript-only site, and OpenAlex's
   amounts from it look invented: two unrelated grants carry the identical €109,941.6654.
-- **ANID's amounts are multiplied by 1,000.** ANID's CSV states its currency as "Miles de pesos
-  (M$)"; OpenAlex labels the same numbers CLP, which makes them 1,000 times too small.
+- **ANID's amounts are used as OpenAlex gives them.** ANID's CSV states its currency as "Miles de
+  pesos (M$)". Until December 2026 OpenAlex labelled the same numbers CLP, 1,000 times too small, and
+  they were multiplied by 1,000 here; since then OpenAlex converts them itself. *(Changed
+  2026-12-31; the appendices' ANID figures are in pesos, and stand.)*
 - **EU amounts from CORDIS are the EU contribution,** not `totalCost` (for one IMI project, €21.2M
   against €50.3M). Measured: OpenAlex's three CORDIS amounts equal the EU contribution.
 
@@ -1943,7 +1963,7 @@ NIH's centre mechanisms, for review.
 | NIH task order | Σ `award_amount` over that task order's rows only | `reporter_task_order` |
 | NSF | Expired: `fundsObligatedAmt`. Active: the larger of `estimatedTotalAmt` and `fundsObligatedAmt` | `nsf_obligated` or `nsf_estimated` (whichever was used) |
 | Other US federal | USAspending `total_obligation` from the award record | `usaspending_obligation` |
-| Everyone else | The OpenAlex award's `amount` in its `currency`; `gepris` excluded; `anid_github` × 1,000 | `openalex_amount` |
+| Everyone else | The OpenAlex award's `amount` in its `currency`; `gepris` excluded *(and `anid_github` × 1,000 until 2026-12-31, §5.4)* | `openalex_amount` |
 
 **An agency source outranks OpenAlex.** Where both exist, the agency's is used. Where the agency's
 figure is a lifetime total, as OpenAlex's is — `nsf_obligated`, `nsf_estimated` or
@@ -2211,9 +2231,10 @@ agencies:                           # {code, name, group, country, openalex_fund
 facility_contracts: [{number, tails, reason}, …]   # plus the DE-AC pattern
 institution_wide: {keys: [{key, reason}, …], nsf_programmes: [GRFP, STC]}
 not_grants: [{pattern | string, reason}, …]
-openalex_amounts: {exclude_provenance: [gepris], corrections: [{provenance: anid_github, multiply: 1000, reason}]}
+openalex_amounts: {exclude_provenance: [gepris], corrections: []}   # {provenance, multiply, reason}
 large_award_review_usd: 20000000
 total_drop_alert: 0.05
+total_rise_alert: 0.05
 ```
 `UWPR95794` is read from `rules.r2.code`, never duplicated here.
 
@@ -2338,6 +2359,8 @@ protects hand-started runs.
 - RePORTER answers **HTTP 403**: "possible IP block — RUNBOOK".
 - The **total drops by more than 5%** in a run with no funding degradation. *(The store's lifetime
   sum, the manifest's `amount_usd`: not F17's counted headline, which this alert does not watch.)*
+- The same **total rises by more than 5%**, degraded or not: a source may have changed the unit of
+  its amounts. *(Added 2026-12-31.)*
 - An override's NIH grant is unknown to RePORTER.
 - The stage carried forward after an error or a failed self-validation.
 - The export exceeds **500 KiB gzipped** at level 9 (stage 11; it alerts, never fails, on size).
@@ -2508,8 +2531,8 @@ it — with `cited_as: ["P01 HL09296"]`, the form in its JATS text, PubMed and O
 **Flags:** `starts_before_fy1985` — NIH amounts begin FY1985, earlier years missing;
 `starts_before_fy2008` — a USAspending award begun before FY2008, whose earlier obligations may be
 missing (not measured); `no_amount_reported` — the source holds the grant and reports no amount
-(VA, `N01HV028179`); `amount_not_found` — no v1 source has an amount; `amount_corrected` — ANID's
-×1,000; the rest as named.
+(VA, `N01HV028179`); `amount_not_found` — no v1 source has an amount; `amount_corrected` — multiplied
+under `corrections` (ANID's were until 2026-12-31; none is now); the rest as named.
 
 **Categories.** `center` covers centres, program projects and resource grants; the rest are as
 named. NIH, by activity code (the table is configuration; this is its starting point):

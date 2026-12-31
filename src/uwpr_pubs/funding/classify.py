@@ -117,6 +117,7 @@ class FundingRules:
     openalex_multipliers: Mapping[str, Decimal] = field(default_factory=dict)
     large_award_review_usd: int = 20_000_000
     total_drop_alert: float = 0.05
+    total_rise_alert: float = 0.05
 
     @classmethod
     def from_config(cls, funding: Mapping[str, Any], resource_code: str) -> "FundingRules":
@@ -176,6 +177,7 @@ class FundingRules:
             },
             large_award_review_usd=int(funding["large_award_review_usd"]),
             total_drop_alert=float(funding["total_drop_alert"]),
+            total_rise_alert=float(funding["total_rise_alert"]),
         )
 
 

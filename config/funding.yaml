@@ -6,7 +6,7 @@
 # which is never a grant (F1), is rules.yaml's r2.code and is not repeated here. Patterns are Python
 # regexes, case-sensitive unless they start with (?i).
 schema: 1
-funding_version: "2026-09-27.1"
+funding_version: "2026-12-31.1"
 enabled: true                          # since the seed (B9); false means the stage is skipped
 
 refresh:
@@ -281,7 +281,7 @@ agencies:
      country: "CL", amount_source: openalex, openalex_funders: [F4320331146, F4320338073, F4320338206],
      crossref_funder_dois: [10.13039/501100020884, 10.13039/501100002850, 10.13039/501100018735],
      pubmed_agency_patterns: ['\b(?:ANID|FONDECYT|FONDAP)\b'],
-     number_prefixes: [ANID/BASAL/, ANID PhD fellowship awards, ANID PhD fellowship award, FONDECYT, FONDAP, ANID],
+     number_prefixes: [ANID/BASAL/, BASAL, ANID PhD fellowship awards, ANID PhD fellowship award, FONDECYT, FONDAP, ANID],
      number_pattern: null, year_prefix: false}
   - {code: ANR, name: Agence Nationale de la Recherche, short_name: ANR, group: non_us, country: "FR",
      amount_source: openalex, openalex_funders: [F4320320883], crossref_funder_dois: [10.13039/501100001665],
@@ -564,7 +564,9 @@ not_grants:
 # --- Amounts (§7) --------------------------------------------------------------------------------
 openalex_amounts:
   exclude_provenance: [gepris]         # DFG's GEPRIS: two unrelated grants carry an identical €109,941.6654
-  corrections:
-    - {provenance: anid_github, multiply: 1000, reason: "ANID states thousands of pesos (M$); OpenAlex labels them pesos"}
+  # {provenance, multiply, reason}: a source whose amounts OpenAlex carries in the wrong unit. None now:
+  # ANID's was here (x1000) until OpenAlex began converting its thousands of pesos itself, December 2026.
+  corrections: []
 large_award_review_usd: 20000000      # untagged awards this large are listed for review (§6.15)
 total_drop_alert: 0.05                # alert when the total falls by more than this, undegraded (§9.5)
+total_rise_alert: 0.05                # alert when it rises by more than this, degraded or not (§9.5)

@@ -233,8 +233,10 @@ UWPR_EXPORT_DIR=$PWD/../export npm test -- --run               # the unit suite 
     `exclude_subprojects: true`.
   - **USAspending:** the amount is `total_obligation`, not `total_funding`; `award_ids` match
     exactly; mixing award-type groups is HTTP 422. TLS verifies under httpx; never `verify=False`.
-  - **OpenAlex award amounts:** DFG's `gepris` amounts are refused (they look invented); ANID's
-    are multiplied by 1,000 (thousands of pesos, labelled CLP).
+  - **OpenAlex award amounts:** DFG's `gepris` amounts are refused (they look invented). ANID's
+    are used as given: OpenAlex has converted its thousands of pesos since December 2026, and our own
+    ×1,000 on top put $25 billion in the headline. Never add a unit correction without a check that
+    notices when the source fixes itself.
   - **G.5A quotes AUD, EUR, NZD and GBP as dollars per unit** and the rest as units per dollar.
     Rates are stored as dollars per unit, the inverted ones rounded to ten significant digits.
   - **Any edit to `config/funding.yaml` must bump `funding_version`**, or stage 0 refuses the run.

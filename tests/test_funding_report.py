@@ -1,4 +1,4 @@
-"""The run report's Funding section and the total-drop alert, as arithmetic (docs/09 §9.5, §9.6).
+"""The run report's Funding section and the total alerts, as arithmetic (docs/09 §9.5, §9.6).
 
 Snapshots are built by hand, shaped as the stage writes them, so each case says exactly what
 moved between the store a run started from and the funding it hands on.
@@ -18,7 +18,9 @@ from uwpr_pubs.funding.report import (
     large_untagged,
     only_beside,
     reporter_candidates,
+    rise_alert,
     total_drop,
+    total_rise,
 )
 from uwpr_pubs.store.models import (
     Degradation,
@@ -159,7 +161,7 @@ EXACT = grant("NIH:R01GM086688", 601_000)
 BASE = snapshot([line("W-000001", string("R01 GM086688", "NIH:R01GM086688"))], [EXACT])
 
 
-# --- the total-drop alert (§9.5) ---------------------------------------------------------------
+# --- the total alerts (§9.5) -------------------------------------------------------------------
 
 
 def test_the_total_drop_counts_only_a_fall_of_more_than_the_threshold() -> None:
@@ -210,6 +212,31 @@ def test_the_alert_needs_a_total_now_and_one_before() -> None:
     assert drop_alert([manifest("2026-10-03T12-00-live", mode=None)], {"amount_usd": 1}, [], 0.05) is None
     assert drop_alert([manifest("2026-10-03T12-00-live", 1_000)], None, [], 0.05) is None  # disabled
     assert drop_alert([], {"amount_usd": 1}, [], 0.05) is None
+
+
+def test_the_total_rise_counts_only_a_rise_of_more_than_the_threshold() -> None:
+    assert total_rise(100, 106, 0.05) == Decimal("0.06")
+    assert total_rise(100, 105, 0.05) is None  # exactly 5% is not more than 5%
+    assert total_rise(1_000_000_000, 1_050_000_001, 0.05) is not None
+    assert total_rise(100, 80, 0.05) is None
+    assert total_rise(0, 100, 0.05) is None  # no share of nothing
+
+
+def test_the_run_that_counted_anid_a_thousand_times_over_would_have_alerted() -> None:
+    """The totals of 2026-12-12 and 2026-12-19, as their manifests hold them."""
+    runs = [manifest("2026-12-12T23-11-live", 8_063_675_651)]
+    assert rise_alert(runs, {"amount_usd": 46_176_428_050}, 0.05) == (
+        "the funding total rose 472.6% since 2026-12-12T23-11-live, from $8,063,675,651 to $46,176,428,050"
+    )
+    # The largest ordinary week's rise so far, 2026-12-07's 1.4%, raises nothing.
+    runs = [manifest("2026-11-21T15-26-live", 7_918_818_622)]
+    assert rise_alert(runs, {"amount_usd": 8_032_600_930}, 0.05) is None
+
+
+def test_the_rise_alert_needs_a_total_now_and_one_before() -> None:
+    assert rise_alert([manifest("2026-10-03T12-00-live", mode=None)], {"amount_usd": 1}, 0.05) is None
+    assert rise_alert([manifest("2026-10-03T12-00-live", 1_000)], None, 0.05) is None  # disabled
+    assert rise_alert([], {"amount_usd": 1}, 0.05) is None
 
 
 # --- the section's figures ----------------------------------------------------------------------

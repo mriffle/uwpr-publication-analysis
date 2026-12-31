@@ -7,7 +7,7 @@
 | NIH task order | Σ over that task order's rows only | `reporter_task_order` |
 | NSF | obligated when expired; the larger of estimated and obligated when active | `nsf_*` |
 | Other US federal | USAspending's `total_obligation` | `usaspending_obligation` |
-| Everyone else | OpenAlex's award amount, gepris excluded, ANID times 1,000 | `openalex_amount` |
+| Everyone else | OpenAlex's award amount, gepris excluded, corrections applied | `openalex_amount` |
 
 **Parent rows only (F6).** A multi-project grant's parent row already includes its sub-projects,
 so any row with a `subproject_id` is dropped here, whatever the query asked: P30DK017047's parent
@@ -233,10 +233,10 @@ def openalex_amount(
 ) -> Valuation | None:
     """An OpenAlex award's amount, in US dollars at its start year's rate, or None.
 
-    `gepris` amounts are excluded (§5.4); ANID's are multiplied by 1,000 and flagged
-    `amount_corrected`. A stated 0 is no amount. When several of a grant's awards carry an
-    amount, the one with the lowest ID is used: OpenAlex mints one award per funder and string,
-    and they carry the same figure.
+    `gepris` amounts are excluded, and a provenance the configuration corrects is multiplied by its
+    factor and flagged `amount_corrected`; none is now (§5.4). A stated 0 is no amount. When
+    several of a grant's awards carry an amount, the one with the lowest ID is used: OpenAlex mints
+    one award per funder and string, and they carry the same figure.
     """
     usable = [
         award

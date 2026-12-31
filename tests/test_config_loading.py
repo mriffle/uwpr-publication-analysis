@@ -287,7 +287,7 @@ def test_exchange_rates_are_outside_the_funding_fingerprint(config_dir: Path) ->
 def test_the_projects_funding_config_loads_switched_on() -> None:
     config = load_config(ROOT / "config")  # the committed files, not the copy tests run with
     assert config.funding["enabled"] is True
-    assert config.funding_version == "2026-09-27.1"
+    assert config.funding_version == "2026-12-31.1"
     assert "UWPR95794" not in (ROOT / "config" / "funding.yaml").read_text(encoding="utf-8")
 
 

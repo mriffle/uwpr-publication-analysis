@@ -192,6 +192,7 @@ of the report names the reason and the suggested action. The usual causes:
 | The data could not be committed | The run wrote the store but git refused | Commit `store/` and `export/` by hand, then check the repository state |
 | NIH RePORTER answered HTTP 403: possible IP block | RePORTER may have blocked the address | Stop and wait: §15, "NIH RePORTER answered 403" |
 | The funding total fell more than 5% | Grants left in a run where every funding source answered | Read the Funding section's grants no longer listed: §15 |
+| The funding total rose more than 5% | A source may have changed the unit of its amounts; or one very large grant is new | Read the Funding section's new grants and its untagged awards of $20M or more: §15 |
 | A grant override names an NIH grant RePORTER does not hold | A typo in the override's `grant` | Check the number in RePORTER, then correct `overrides.yaml`: §15 |
 | The funding stage failed, or refused its own output | A funding bug; the stored funding was carried forward and the publication data updated as usual | The cause is under Degradations; fix the stage. Funding never holds up the week |
 | The export is over its data budget | `export/uwpr_publications.json` passed 500 KiB gzipped | It was published anyway; docs/09 §13.5 has the budget and the headroom |
@@ -482,6 +483,11 @@ It follows the works' changes in the report (§3):
   listing it leaves — an exclusion, a rule change, a merge — and the list names the papers. To see
   what the store held before, `git show HEAD~1:store/funding/grants.jsonl | grep '"NIH:R21AI123456"'`.
   A fall in a degraded run raises nothing, because a source that is down never removes anything.
+  **It rising by more than 5% raises an alert too**, in any run: look for one agency's grants all
+  larger by the same factor (`git diff HEAD~1 -- store/funding/grants.jsonl`), and compare one with
+  the funder's own record. In December 2026 OpenAlex corrected the unit of ANID's amounts while
+  `config/funding.yaml` still did too, and $25 billion was added. The remedy is `openalex_amounts` in
+  that file, and a `funding_version` bump.
 - **strings excluded** — counted, never funding: things that are not grants (an antibody name, a
   year, a funder's ID), the resource code `UWPR95794` (evidence the paper used UWPR, never a
   grant), and DOE facility contracts.

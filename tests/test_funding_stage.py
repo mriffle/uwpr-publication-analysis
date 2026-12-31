@@ -561,6 +561,14 @@ class Runner:
         return [sent for sent in self.world.sent if host in sent[1]]
 
 
+def only_the_rise_alerts(result: RunResult) -> bool:
+    """The one alert is that the total rose (§9.5): in a world of a few grants, resolving one more
+    raises the total by far more than 5%, as it would not in the real store."""
+    alerts = result.report.split("## Alerts\n")[1].split("\n## ")[0]
+    lines = [line for line in alerts.splitlines() if line.startswith("- ")]
+    return len(lines) == 1 and lines[0].startswith("- **the funding total rose ")
+
+
 @pytest.fixture
 def run(tmp_path: Path) -> Runner:
     return Runner(tmp_path)
@@ -640,7 +648,7 @@ def test_a_grant_override_resolves_a_typo(tmp_path: Path) -> None:
         tmp_path, override(runner.work(C), "grant", "  raw: U19AG02312\n  grant: NIH:U19AG023122\n")
     )
     result = runner(WEEK_LATER, funding="full")
-    assert result.status == "ok", result.errors
+    assert result.status == "alert" and only_the_rise_alerts(result), result.report
     string = runner.strings(C)["U19AG02312"]
     assert (string["outcome"], string["method"], string["grants"]) == (
         "grant",
@@ -805,7 +813,8 @@ def test_an_overridden_strings_openalex_awards_are_read_the_first_time(tmp_path:
     runner.overrides = overrides_file(
         tmp_path, override(runner.work(C), "grant", "  raw: U19AG02312\n  grant: NIH:U19AG023122\n")
     )
-    assert runner(WEEK_LATER, funding="full").status == "ok"
+    result = runner(WEEK_LATER, funding="full")
+    assert result.status == "alert" and only_the_rise_alerts(result), result.report
     grant = runner.grants()["NIH:U19AG023122"]
     assert (grant["openalex_awards"], [a["id"] for a in grant["facts"]["openalex"]]) == (["G10"], ["G10"])
 
@@ -1211,6 +1220,18 @@ def test_a_fall_in_a_degraded_run_raises_no_total_drop_alert(seeded: Runner) -> 
     result = seeded(WEEK_LATER)
     assert result.status == "degraded", result.report
     assert "the funding total fell" not in result.report
+
+
+def test_a_total_far_above_the_last_runs_alerts(seeded: Runner) -> None:
+    """The last run's total is written down to a hundredth, as if a source had since changed the
+    unit of its amounts: the run finishes, writes its data, and asks for a person (§9.5)."""
+    (manifest,) = (seeded.store / "runs").glob("*.json")
+    run = json.loads(manifest.read_text(encoding="utf-8"))
+    run["funding"]["amount_usd"] //= 100
+    manifest.write_text(json.dumps(run), encoding="utf-8")
+    result = seeded(WEEK_LATER)
+    assert result.status == "alert" and result.written and only_the_rise_alerts(result), result.report
+    assert "a source may have changed the unit of its amounts" in result.report
 
 
 # --- explain (§9.6) -----------------------------------------------------------------------------------

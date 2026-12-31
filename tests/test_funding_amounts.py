@@ -3,6 +3,7 @@ corrections, the agency against OpenAlex, and conversion to US dollars."""
 
 import datetime as dt
 import json
+from dataclasses import replace
 from decimal import ROUND_HALF_EVEN, Context, Decimal
 from functools import cache
 from pathlib import Path
@@ -252,16 +253,33 @@ def award(
     return {"id": gid, "amount": amount, "currency": currency, "provenance": provenance, "start_year": start}
 
 
-def test_anid_amounts_are_thousands_of_pesos() -> None:
-    """ANID's CSV states "Miles de pesos"; OpenAlex labels the same numbers CLP (docs/09 §5.4)."""
-    valued = openalex_amount([award("263255", "CLP", "anid_github", 2019)], rules(), rates(), first_year=None)
+def test_anid_amounts_are_used_as_openalex_gives_them() -> None:
+    """ANID's CSV states thousands of pesos, and OpenAlex converts them to pesos (docs/09 §5.4).
+
+    `ANID:1191928` as OpenAlex has given it since December 2026. Multiplied by 1,000 again, as it
+    was until 2026-12-31, this $375,000 grant counted as $375 million.
+    """
+    valued = openalex_amount(
+        [award("263255000", "CLP", "anid_github", 2019)], rules(), rates(), first_year=None
+    )
     assert valued is not None and valued.amount is not None
     assert valued.amount["original"] == "263255000"
     assert valued.amount["currency"] == "CLP"
     assert valued.amount["rate_year"] == 2019
     assert valued.amount["rate"] == rates().table["CLP"][2019]
-    assert valued.amount["usd"] == to_usd("263255000", rates().table["CLP"][2019])
+    assert valued.amount["usd"] == to_usd("263255000", rates().table["CLP"][2019]) == 374_528
+    assert valued.flags == ("amount_from_openalex",)
+
+
+def test_a_configured_correction_multiplies_its_provenance_alone() -> None:
+    corrected = replace(rules(), openalex_multipliers={"in_thousands": Decimal(1000)})
+    valued = openalex_amount([award("250", "USD", "in_thousands", 2019)], corrected, rates(), first_year=None)
+    assert valued is not None and valued.amount is not None
+    assert (valued.amount["original"], valued.amount["usd"]) == ("250000", 250_000)
     assert valued.flags == ("amount_from_openalex", "amount_corrected")
+    other = openalex_amount([award("250", "USD", "another", 2019)], corrected, rates(), first_year=None)
+    assert other is not None and other.amount is not None
+    assert (other.amount["usd"], other.flags) == (250, ("amount_from_openalex",))
 
 
 def test_gepris_amounts_are_excluded() -> None:

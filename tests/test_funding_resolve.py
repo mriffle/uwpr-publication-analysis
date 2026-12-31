@@ -102,6 +102,9 @@ def test_agency_numbers() -> None:
     assert expand_year("16/00696-3", 2026) == "2016/00696-3"
     assert agency_number("NNX16AO69A:0061", data_year=2026, drop_sub_award=True) == "NNX16AO69A"
     assert agency_number("NSFC grant 31200105", ["NSFC"], data_year=2026) == "31200105"
+    anid = next(a for a in load_config().funding["agencies"] if a["code"] == "ANID")["number_prefixes"]
+    for written in ("ANID/BASAL/FB210008", "ANID/BASAL FB210008", "BASAL FB210008", "FB210008"):
+        assert agency_number(written, anid, data_year=2026) == "FB210008", written
     assert agency_number("ALTF 933-2015", data_year=2026) == "ALTF9332015"
     assert nsf_number("NSF OCE-0939564", ["NSF"]) == "0939564"
     assert nsf_number("OPP 144374") is None

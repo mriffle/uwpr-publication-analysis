@@ -6,7 +6,8 @@
   "type": "object",
   "additionalProperties": false,
   "required": ["schema", "funding_version", "enabled", "refresh", "reporter", "nih", "agencies", "facility_contracts",
-               "institution_wide", "not_grants", "openalex_amounts", "large_award_review_usd", "total_drop_alert"],
+               "institution_wide", "not_grants", "openalex_amounts", "large_award_review_usd", "total_drop_alert",
+               "total_rise_alert"],
   "properties": {
     "schema": {"const": 1},
     "funding_version": {
@@ -174,7 +175,8 @@
       }
     },
     "large_award_review_usd": {"type": "integer", "minimum": 0},
-    "total_drop_alert": {"type": "number", "exclusiveMinimum": 0, "maximum": 1}
+    "total_drop_alert": {"type": "number", "exclusiveMinimum": 0, "maximum": 1},
+    "total_rise_alert": {"type": "number", "exclusiveMinimum": 0}
   },
   "$defs": {
     "activityCode": {"type": "string", "pattern": "^[A-Z][A-Z0-9]{2}$"},

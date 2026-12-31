@@ -38,7 +38,7 @@ from uwpr_pubs.fulltext import (
     recheck_after,
 )
 from uwpr_pubs.funding.export import FundingInput
-from uwpr_pubs.funding.report import FundingReport, disabled_line, drop_alert, skipped_line
+from uwpr_pubs.funding.report import FundingReport, disabled_line, drop_alert, rise_alert, skipped_line
 from uwpr_pubs.http import HttpClient, HttpError, Mode
 from uwpr_pubs.match import (
     TITLE_SIMILARITY,
@@ -2069,7 +2069,7 @@ class Pipeline:
                 *trends(channel_counts, trailing_average(runs, "channels", "nominated"), "nominated"),
             ]
         self._alert_on_repeated_degradation(runs)
-        self._alert_on_funding_drop(runs)
+        self._alert_on_funding_total(runs)
 
     def _alert_on_repeated_degradation(self, runs: Sequence[Any]) -> None:
         """A source that has failed in three runs running needs a person, not another retry (§9).
@@ -2095,10 +2095,19 @@ class Pipeline:
                     "check the source: nothing has been removed, but its data is going stale",
                 )
 
-    def _alert_on_funding_drop(self, runs: Sequence[Any]) -> None:
-        """docs/09 §9.5: the funding total fell by more than `total_drop_alert`, undegraded."""
-        threshold = float(self.config.funding["total_drop_alert"])
-        reason = drop_alert(runs, self.recorder.funding_run, self.recorder.degradations, threshold)
+    def _alert_on_funding_total(self, runs: Sequence[Any]) -> None:
+        """docs/09 §9.5: the funding total fell by more than `total_drop_alert`, undegraded, or
+        rose by more than `total_rise_alert`."""
+        funding = self.config.funding
+        now = self.recorder.funding_run
+        reason = rise_alert(runs, now, float(funding["total_rise_alert"]))
+        if reason is not None:
+            self.recorder.alert(
+                reason,
+                "check the report's new grants and its untagged awards of $20M or more: a source may"
+                " have changed the unit of its amounts (RUNBOOK §15)",
+            )
+        reason = drop_alert(runs, now, self.recorder.degradations, float(funding["total_drop_alert"]))
         if reason is not None:
             self.recorder.alert(
                 reason,

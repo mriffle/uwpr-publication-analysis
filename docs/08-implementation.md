@@ -4,7 +4,7 @@
 updated 2026-09-27 (Phase 9, funding impact, built and live: §1, §2, §3.8, §4, §5 and §8; then
 F17, grant funding counted from 2006 through the latest listing publication: §1, §3.8, §4 and §5;
 then 2026-12-07, a list entry matched to another work, which had stopped two weekly runs: §3.9,
-§4 and §5)
+§4 and §5; then 2026-12-31, ANID's amounts counted a thousand times over: §3.10 and §5)
 **Purpose:** everything needed to pick this work up: what was built, what was measured, what was
 decided along the way, and the approved plan in full (§6).
 **Depends on:** the frozen specs [01](01-discovery-strategy.md), [01a](01a-discovery-calibration.md),
@@ -725,6 +725,27 @@ resource code as funding. Nothing in any source links them, and the automatic ru
 that share an identifier, or a preprint and its article, never two articles. `overrides.yaml` has
 a merge on `[W-000787, W-000936]`: W-000787 survives and W-000936 becomes its alias.
 
+### 3.10 ANID counted a thousand times over, 2026-12-31 (UTC)
+
+**The failure.** The site's funding headline went from $5,305,773,861 (run `2026-12-12T23-11-live`)
+to $30,275,527,350 (`2026-12-19T13-21-live`), and stayed there on 2026-12-26. All of it but ordinary
+movement was ANID's: $24,929,257 counted before, $24,929,254,436 after. The two works that list its
+grants, W-000276 and W-000311, had been in the store since the seed.
+
+**What had happened.** `config/funding.yaml` multiplied ANID's OpenAlex amounts by 1,000, because
+OpenAlex labelled thousands of pesos as pesos. By 2026-12-19 OpenAlex converted them itself. ANID's
+file is unchanged in unit: six of the grants were compared across its revisions of 2026-09-01,
+2026-10-16 and 2026-12-16, and each amount is the same, in "Miles de pesos (M$)". The run of
+2026-12-19 was a full refresh, so it read all of them afresh.
+
+**The fix** is in docs/09's header, 2026-12-31: the correction removed, `BASAL` added to ANID's
+prefixes (`FB210008` had been counted twice since 2026-12-07), and an alert when the total rises by
+more than 5%.
+
+**Measured on a scratch copy of the store**, every grant valued again from its stored facts and the
+duplicate folded in: only ANID's 14 amounts change, and the headline is **$5,365,831,301**, with ANID at $19,558,387. There was no
+`.env` and no `cache/` in the working copy, so the first live run of the fix is `update.yml`'s.
+
 ## 4. Decisions taken during implementation
 
 Each is already reflected in the code, the config or a dated spec note. They are listed here
@@ -1016,8 +1037,11 @@ header, "Changes since agreement", unless another place is named):
   know is HTTP 200 with an empty list. A reply carries the abstract and the PI's and programme
   officer's e-mail addresses and telephone numbers, so the adapter keeps named fields only.
 - **Two of OpenAlex's amount provenances are wrong.** DFG's `gepris` amounts are refused: two
-  unrelated grants carry the identical €109,941.6654. ANID's are multiplied by 1,000: ANID states
-  its figures in "Miles de pesos", which OpenAlex labels CLP.
+  unrelated grants carry the identical €109,941.6654. ANID's were 1,000 times too small — ANID
+  states its figures in "Miles de pesos", which OpenAlex labelled CLP — and were multiplied by 1,000
+  until OpenAlex fixed it (§3.10).
+- **A correction for a source's mistake becomes the mistake when the source fixes it.** Nothing failed
+  and nothing degraded: the only sign was the size of the total, and only its fall was watched.
 - **OpenAlex's `institution_awarded` is a list.** B7a read it as a mapping, which would have left
   every OpenAlex-valued grant without an organisation. It was caught at merge by checking the
   stage's assumptions against B6's saved live replies, which is worth doing whenever code was
