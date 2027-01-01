@@ -40,7 +40,7 @@ jobs:
           # Full depth: the publish pushes a commit onto gh-pages from this checkout, and a
           # shallow repository can have its push refused ("shallow update not allowed").
           fetch-depth: 0
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version-file: web/.nvmrc
           cache: npm
